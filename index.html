@@ -164,8 +164,8 @@ section.shelf,#manha,#curadoria{scroll-margin-top:64px}
 .media{position:relative}
 .art-link{display:block}
 .art{aspect-ratio:1/1;display:grid;place-items:center;position:relative;background:#fff;overflow:hidden}
-.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;padding:6%;box-sizing:border-box;transition:transform .3s ease}
-.art-link:hover .art img{transform:scale(1.04)}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;padding:6%;box-sizing:border-box;object-position:var(--fx,50%) var(--fy,50%);transform:scale(var(--z,1));transform-origin:var(--fx,50%) var(--fy,50%);transition:transform .3s ease}
+.art-link:hover .art img{transform:scale(calc(var(--z,1) * 1.04))}
 .art.empty{background:color-mix(in srgb,var(--c,var(--ceu)) 45%,#fff)}
 .art.empty svg{width:34%;height:auto;color:var(--matcha);opacity:.7}
 .tags{position:absolute;top:8px;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:5px;pointer-events:none}
@@ -428,7 +428,9 @@ function pics(it){
 }
 const small = it => { const p = pics(it); return p ? p[0] : ""; };
 const fallback = it => { const src = photo(it); return src && (it.img_ml || it.img_shopee) ? ` onerror="this.onerror=null;this.removeAttribute('srcset');this.src='${localSmall(src)}'"` : ""; };
-const imgSet = (it, sizes) => { const [sm, lg] = pics(it); return `src="${sm}" srcset="${sm} 500w, ${lg} 1200w" sizes="${sizes}"${fallback(it)}`; };
+/* foco: "x% y% zoom" para aproximar o produto quando a foto da loja tem sobra ou texto nas bordas */
+const focoStyle = it => { if(!it.foco) return ""; const [x="50%", y="50%", z="1"] = String(it.foco).split(/\s+/); return ` style="--fx:${esc(x)};--fy:${esc(y)};--z:${esc(z)}"`; };
+const imgSet = (it, sizes) => { const [sm, lg] = pics(it); return `src="${sm}" srcset="${sm} 500w, ${lg} 1200w" sizes="${sizes}"${fallback(it)}${focoStyle(it)}`; };
 
 function sealSvg(){
   const id = "sp" + (++sealN);
