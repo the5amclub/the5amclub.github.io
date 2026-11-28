@@ -435,8 +435,10 @@ const imgSet = (it, sizes) => { const [sm, lg] = pics(it); return `src="${sm}" s
 function sealSvg(){
   const id = "sp" + (++sealN);
   return `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#CADB4E"/>
-    <defs><path id="${id}" d="M50 50 m-36 0 a36 36 0 1 1 72 0 a36 36 0 1 1 -72 0"/></defs>
-    <text font-family="DM Sans, sans-serif" font-weight="700" font-size="9.6" letter-spacing="1.6" fill="#1F3D2B"><textPath href="#${id}">APROVADO PELO CLUBE ✦ THE 5AM CLUB ✦ </textPath></text>
+    <defs><path id="${id}t" d="M14 50 A36 36 0 0 1 86 50"/><path id="${id}b" d="M8 50 A42 42 0 0 0 92 50"/></defs>
+    <text font-family="DM Sans, sans-serif" font-weight="700" font-size="10" letter-spacing="1.4" fill="#1F3D2B" text-anchor="middle"><textPath href="#${id}t" startOffset="50%">APROVADO PELO</textPath></text>
+    <text font-family="DM Sans, sans-serif" font-weight="700" font-size="10" letter-spacing="1.4" fill="#1F3D2B" text-anchor="middle"><textPath href="#${id}b" startOffset="50%">CLUB 5AM</textPath></text>
+    <text font-family="DM Sans, sans-serif" font-size="8" fill="#1F3D2B" text-anchor="middle"><tspan x="9" y="53">✦</tspan><tspan x="91" y="53">✦</tspan></text>
     <g transform="translate(35 38) scale(.3)"><path d="M14 34 A36 36 0 0 1 86 34 Z" fill="#F79A3E"/><rect x="6" y="38" width="88" height="6" fill="#F79A3E"/><rect x="2" y="49" width="96" height="6" fill="#F79A3E"/><rect x="0" y="60" width="100" height="5" rx="2" fill="#1F3D2B"/></g></svg>`;
 }
 
@@ -484,7 +486,7 @@ function card(it, cat){
       <a class="art-link" href="${esc(it.url)}" ${rel} aria-label="Ver ${esc(it.n)} ${storeIn(it)}"><div class="art">${photo(it)?`<img ${imgSet(it, "(min-width:640px) 260px, 50vw")} alt="${esc(it.n)}" loading="lazy" decoding="async" width="720" height="720">`:`<svg aria-hidden="true"><use href="#${cat.icon}"/></svg>`}</div></a>
       ${chips.length?`<div class="tags">${chips.join("")}</div>`:""}
       ${it.official?`<span class="official"><svg width="11" height="11"><use href="#i-check"/></svg>loja oficial</span>`:""}
-      <button class="seal" type="button" data-ficha="${id}" aria-label="Aprovado pelo clube: por que ${esc(it.n)} entrou">${sealSvg()}</button>
+      <button class="seal" type="button" data-ficha="${id}" aria-label="Aprovado pelo Club 5AM: por que ${esc(it.n)} entrou">${sealSvg()}</button>
     </div>
     <div class="body">
       <div class="meta"><span class="brand">${esc(it.marca || "")}</span>${storeBadge(it)}</div>
