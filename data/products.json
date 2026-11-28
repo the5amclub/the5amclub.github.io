@@ -85,36 +85,31 @@
      "n": "Whey Adaptogen Tasty 3W 900 g · Chocomaltine",
      "s": "24 g de proteína por dose. Nota 4,9, mais de 50 mil vendidos",
      "f": "Proteína",
-     "url": "https://meli.la/2QhYUWf",
+     "url": "https://meli.la/1jBchXw",
      "store": "Mercado Livre",
      "img": "assets/img/whey-tasty-chocomaltine.webp",
-     "price": 209.99,
-     "original_price": 299.0,
-     "price_note": "ou 3x de R$ 70 sem juros",
-     "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "price": 225,
+     "original_price": 320,
+     "price_note": "ou 3x de R$ 75 sem juros",
+     "event": "Black Friday",
+     "checked_at": "2026-11-28T21:49:15Z",
      "price_source": "navegador",
      "seen": [
       {
-       "t": "2026-11-22T18:38:00Z",
-       "p": 189.05
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 209.99
+       "t": "2026-11-28T21:49:15Z",
+       "p": 225
       }
      ],
-     "ref_high": 299,
+     "ref_high": 320,
      "curadoria": {
       "por_que": "",
       "testado": "",
       "notas": {},
       "checou": []
      },
-     "pix_price": null,
      "available": true,
-     "lowest_30d": false,
-     "img_ml": "658143-MLA117210276732_102026"
+     "img_ml": "729208-MLB89539135099_082025",
+     "official": true
     },
     {
      "n": "Whey Adaptogen Tasty 3W 912 g · Brigadeiro",
@@ -149,7 +144,8 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "756341-MLA99964932045_112025"
+     "img_ml": "756341-MLA99964932045_112025",
+     "official": true
     },
     {
      "n": "Whey JoyPro Shark Pro 900 g · Brigadeiro",
@@ -255,7 +251,8 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "652217-MLA117087009027_092026"
+     "img_ml": "652217-MLA117087009027_092026",
+     "official": true
     },
     {
      "n": "Whey isolado 900 g",
@@ -395,7 +392,8 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "866079-MLB72528733758_102023"
+     "img_ml": "866079-MLB72528733758_102023",
+     "official": true
     },
     {
      "n": "Tênis adidas Adizero Drive RC feminino",
@@ -430,7 +428,8 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "738239-MLB108435633107_032026"
+     "img_ml": "738239-MLB108435633107_032026",
+     "official": true
     },
     {
      "n": "Tênis adidas X_PLR Path feminino",
@@ -465,42 +464,39 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "613084-MLB114180590829_072026"
+     "img_ml": "613084-MLB114180590829_072026",
+     "official": true
     },
     {
-     "n": "Top Lupo Sport Seamless Max",
+     "n": "Top Lupo LSport Seamless Max",
      "s": "Sem costura, sustentação firme. Nota 4,9",
      "f": "Feminino",
-     "url": "https://meli.la/2hvnGJb",
+     "url": "https://meli.la/2Dh6fgg",
      "store": "Mercado Livre",
      "img": "assets/img/top-lupo.webp",
-     "price": 119.0,
-     "original_price": null,
-     "price_note": "ou 4x de R$ 29,75 sem juros",
-     "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "price": 72.1,
+     "original_price": 89.9,
+     "price_note": "ou 3x de R$ 25,30 sem juros",
+     "event": "Black Friday",
+     "checked_at": "2026-11-28T21:49:15Z",
      "price_source": "navegador",
      "seen": [
       {
-       "t": "2026-11-22T17:57:00Z",
-       "p": 113.05
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 119.0
+       "t": "2026-11-28T21:49:15Z",
+       "p": 72.1
       }
      ],
-     "ref_high": 119,
+     "ref_high": 90,
      "curadoria": {
       "por_que": "",
       "testado": "",
       "notas": {},
       "checou": []
      },
-     "pix_price": null,
      "available": true,
-     "lowest_30d": false,
-     "img_ml": "766668-MLB113675659004_072026"
+     "img_ml": "772493-MLA116445494809_082026",
+     "opcoes": "cores e tamanhos",
+     "official": true
     },
     {
      "n": "Legging de compressão",
@@ -565,7 +561,8 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "664208-MLA116663653779_082026"
+     "img_ml": "664208-MLA116663653779_082026",
+     "official": true
     },
     {
      "n": "Bola de pilates 65 cm com bomba",
@@ -971,65 +968,61 @@
      "n": "Creamy ácido mandélico 30 g",
      "s": "Uso noturno, reduz oleosidade e uniformiza o tom. Nota 4,9, mais de 10 mil vendidos",
      "f": "Tratamento",
-     "url": "https://meli.la/1LUhFwM",
+     "url": "https://meli.la/2nT9ikm",
      "store": "Mercado Livre",
      "img": "assets/img/creamy-mandelico.webp",
-     "price": 70,
+     "price": 93.99,
      "original_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 31,33 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:49:15Z",
      "price_source": "navegador",
      "seen": [
       {
-       "t": "2026-11-22T17:57:00Z",
-       "p": 70
+       "t": "2026-11-28T21:49:15Z",
+       "p": 93.99
       }
      ],
-     "ref_high": 81,
+     "ref_high": 94,
      "curadoria": {
       "por_que": "",
       "testado": "",
       "notas": {},
       "checou": []
      },
-     "available": false,
-     "img_ml": "976930-MLA118219301420_102026"
+     "available": true,
+     "img_ml": "704267-MLB92894995461_092025",
+     "official": true
     },
     {
      "n": "Medicube Deep Vitamin C 55 g",
      "s": "Hidratante facial com vitamina C e niacinamida. Nota 4,8, mais de 5 mil vendidos",
      "f": "Hidratação",
-     "url": "https://meli.la/1ABqUdu",
+     "url": "https://meli.la/1Z7eKPb",
      "store": "Mercado Livre",
      "img": "assets/img/medicube-vitc.webp",
-     "price": 99.0,
+     "price": 138.99,
      "original_price": null,
-     "price_note": "ou 3x de R$ 33 sem juros",
+     "price_note": "ou 3x de R$ 46,33 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:49:15Z",
      "price_source": "navegador",
      "seen": [
       {
-       "t": "2026-11-22T17:57:00Z",
-       "p": 78.74
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 99.0
+       "t": "2026-11-28T21:49:15Z",
+       "p": 138.99
       }
      ],
-     "ref_high": 99,
+     "ref_high": 139,
      "curadoria": {
       "por_que": "",
       "testado": "",
       "notas": {},
       "checou": []
      },
-     "pix_price": null,
      "available": true,
-     "lowest_30d": false,
-     "img_ml": "780649-MLA118128464529_092026"
+     "img_ml": "763786-MLA99393711732_112025",
+     "official": true
     },
     {
      "n": "Sallve firmador pró-colágeno 30 g",
@@ -1064,7 +1057,8 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "830533-MLA108801808596_032026"
+     "img_ml": "830533-MLA108801808596_032026",
+     "official": true
     },
     {
      "n": "Sallve bastão antioleosidade 15 g",
@@ -1322,7 +1316,8 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "908839-MLA114764933354_082026"
+     "img_ml": "908839-MLA114764933354_082026",
+     "official": true
     },
     {
      "n": "Xiaomi Smart Band 10",
@@ -1357,7 +1352,8 @@
      "pix_price": 291.64,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "834575-MLA121837736505_112026"
+     "img_ml": "834575-MLA121837736505_112026",
+     "official": true
     },
     {
      "n": "Samsung Galaxy Watch8 40 mm LTE",
@@ -1392,7 +1388,8 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "979475-MLA93401239999_092025"
+     "img_ml": "979475-MLA93401239999_092025",
+     "official": true
     },
     {
      "n": "Apple Watch Series 11 GPS 42 mm",
@@ -1427,7 +1424,8 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_ml": "773522-MLA96143327207_102025"
+     "img_ml": "773522-MLA96143327207_102025",
+     "official": true
     },
     {
      "n": "Strap e munhequeira",
@@ -1453,30 +1451,31 @@
      "n": "Balança Xiaomi Scale S400 com bioimpedância",
      "s": "Bluetooth 5.0, mostra peso e composição corporal no app. Nota 4,8, mais de mil vendidos",
      "f": "Tecnologia",
-     "url": "https://meli.la/1qC5jY7",
+     "url": "https://meli.la/2F4osq3",
      "store": "Mercado Livre",
      "img": "assets/img/balanca-xiaomi.webp",
-     "price": 222,
+     "price": 264,
      "original_price": null,
-     "price_note": "ou 3x de R$ 74 sem juros",
+     "price_note": "ou 3x de R$ 88 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:49:15Z",
      "price_source": "navegador",
      "seen": [
       {
-       "t": "2026-11-23T10:52:00Z",
-       "p": 222
+       "t": "2026-11-28T21:49:15Z",
+       "p": 264
       }
      ],
-     "ref_high": 222,
+     "ref_high": 264,
      "curadoria": {
       "por_que": "",
       "testado": "",
       "notas": {},
       "checou": []
      },
-     "available": false,
-     "img_ml": "754084-MLA117737434858_102026"
+     "available": true,
+     "img_ml": "687658-MLB121761887107_112026",
+     "official": true
     },
     {
      "n": "Balança de bioimpedância G-Tech 180 kg",
