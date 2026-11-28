@@ -95,7 +95,7 @@ h1,h2,h3{font-family:var(--display);font-weight:900;text-wrap:balance;margin:0;l
 .hero-art{position:relative;min-height:300px}
 .hero-art .bigsun{position:absolute;right:6%;top:4%;width:min(240px,64%);opacity:.95}
 .hero-art .shot{position:absolute;background:#fff;border-radius:24px;box-shadow:0 22px 40px -18px rgba(0,0,0,.45);overflow:hidden;aspect-ratio:1;display:grid;place-items:center}
-.hero-art .shot img{width:100%;height:100%;object-fit:contain}
+.hero-art .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8%;box-sizing:border-box}
 .hero-art .s1{width:46%;left:4%;bottom:-14px;transform:rotate(-5deg)}
 .hero-art .s2{width:40%;right:2%;bottom:-24px;transform:rotate(4deg)}
 .hero-art .s3{width:30%;left:36%;top:26%;transform:rotate(2deg)}
@@ -125,18 +125,18 @@ h1,h2,h3{font-family:var(--display);font-weight:900;text-wrap:balance;margin:0;l
 @media (min-width:861px){.rail{justify-content:space-between;margin:0;padding:4px 0 6px}.cat{width:150px}.cat .c{width:96px;height:96px}.cat .c svg{width:44px;height:44px}}
 
 /* Compre pela sua manhã */
-.times{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:2px 18px 8px;scroll-snap-type:x mandatory}
+.times{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:8px 18px 12px;scroll-padding:0 18px;scroll-snap-type:x mandatory}
 .times::-webkit-scrollbar{display:none}
 .tc{flex:none;width:150px;height:200px;border-radius:var(--r-lg);border:0;padding:14px;text-align:left;position:relative;overflow:hidden;cursor:pointer;scroll-snap-align:start;color:var(--matcha);transition:transform .2s}
 .tc:hover{transform:translateY(-2px)}
 .tc .h{font-family:var(--display);font-weight:900;font-size:32px;line-height:1;letter-spacing:-.02em;display:block}
 .tc .l{font-size:13px;font-weight:700;display:block;margin-top:4px;line-height:1.25}
 .tc .ph{position:absolute;left:50%;bottom:-16px;transform:translateX(-50%) rotate(-3deg);width:88px;height:88px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 12px 22px -12px rgba(31,61,43,.5)}
-.tc .ph img{width:100%;height:100%;object-fit:contain}
+.tc .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8%;box-sizing:border-box}
 .tc[aria-pressed="true"]{box-shadow:0 0 0 3px var(--bg),0 0 0 5.5px var(--matcha)}
 .tc[aria-pressed="true"]::after{content:"✦";position:absolute;right:12px;top:10px;font-size:18px}
 .bg-rosa{background:var(--rosa)} .bg-sunrise{background:var(--sunrise)} .bg-lima{background:var(--lima)} .bg-ceu{background:var(--ceu)}
-@media (min-width:861px){.times{margin:0;padding:2px 0 8px}.tc{flex:1;width:auto;height:200px}}
+@media (min-width:861px){.times{margin:0 -8px;padding:8px 8px 12px;scroll-padding:0 8px}.tc{flex:1;width:auto;height:200px}}
 .moment{margin-top:14px}
 .moment-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px}
 .moment-head p{margin:0;font-weight:500}
@@ -164,7 +164,7 @@ section.shelf,#manha,#curadoria{scroll-margin-top:64px}
 .media{position:relative}
 .art-link{display:block}
 .art{aspect-ratio:1/1;display:grid;place-items:center;position:relative;background:#fff;overflow:hidden}
-.art img{width:100%;height:100%;object-fit:contain;display:block;padding:6%;box-sizing:border-box;transition:transform .3s ease}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;padding:6%;box-sizing:border-box;transition:transform .3s ease}
 .art-link:hover .art img{transform:scale(1.04)}
 .art.empty{background:color-mix(in srgb,var(--c,var(--ceu)) 45%,#fff)}
 .art.empty svg{width:34%;height:auto;color:var(--matcha);opacity:.7}
@@ -250,7 +250,7 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
 .f-top{position:relative;background:var(--ceu);height:280px;display:grid;place-items:center}
 .f-top .arch{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:62%;height:84%;background:rgba(255,255,255,.45);border-radius:999px 999px 0 0}
 .f-top .pic{position:relative;width:200px;height:200px;background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 20px 34px -18px rgba(31,61,43,.55)}
-.f-top .pic img{width:100%;height:100%;object-fit:contain}
+.f-top .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6%;box-sizing:border-box}
 .f-top .sun{position:absolute;right:22%;top:20px;width:86px}
 .f-close{position:absolute;left:14px;top:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.9);display:grid;place-items:center;cursor:pointer;z-index:2}
 .f-seal{position:absolute;right:16px;bottom:-34px;width:92px;height:92px;filter:drop-shadow(0 6px 12px rgba(31,61,43,.25));z-index:2}
@@ -570,7 +570,7 @@ function renderManha(MANHA, CATS){
   if(!MANHA || !MANHA.length){ document.getElementById("manha").hidden = true; return; }
   const lists = MANHA.map(m=>momentItems(m, CATS));
   times.innerHTML = MANHA.map((m,i)=>{
-    const first = lists[i].find(x=>photo(x.it));
+    const first = lists[i].find(x=>photo(x.it) && x.it.available!==false);
     return `<button type="button" class="tc" style="background:${COLORS[m.cor]||"var(--lima)"}" data-m="${i}" aria-pressed="false">
       <span class="h">${esc(m.hora)}</span><span class="l">${esc(m.titulo)}</span>
       ${first?`<span class="ph"><img src="${small(first.it)}"${fallback(first.it)} alt="" loading="lazy" decoding="async"></span>`:""}</button>`;
@@ -588,7 +588,7 @@ function renderManha(MANHA, CATS){
 function renderHero(MANHA, CATS){
   const art = document.getElementById("heroArt");
   const picks = [];
-  for(const m of (MANHA||[])){ const x = momentItems(m, CATS).find(x=>photo(x.it) && !picks.includes(x.it)); if(x) picks.push(x.it); if(picks.length===3) break; }
+  for(const m of (MANHA||[])){ const x = momentItems(m, CATS).find(x=>photo(x.it) && x.it.available!==false && !picks.includes(x.it)); if(x) picks.push(x.it); if(picks.length===3) break; }
   art.insertAdjacentHTML("beforeend", picks.map((it,i)=>`<div class="shot s${i+1}"><img ${imgSet(it, "(min-width:761px) 260px, 45vw")} alt="" decoding="async"></div>`).join(""));
 }
 
