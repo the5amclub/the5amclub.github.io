@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T20:40:23Z",
+ "updated_at": "2026-11-28T21:51:39Z",
  "manha": [
   {
    "hora": "5:00",
@@ -88,16 +88,20 @@
      "url": "https://meli.la/1jBchXw",
      "store": "Mercado Livre",
      "img": "assets/img/whey-tasty-chocomaltine.webp",
-     "price": 225,
-     "original_price": 320,
+     "price": 225.0,
+     "original_price": 320.0,
      "price_note": "ou 3x de R$ 75 sem juros",
      "event": "Black Friday",
-     "checked_at": "2026-11-28T21:49:15Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-28T21:49:15Z",
        "p": 225
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 225.0
       }
      ],
      "ref_high": 320,
@@ -109,7 +113,9 @@
      },
      "available": true,
      "img_ml": "729208-MLB89539135099_082025",
-     "official": true
+     "official": true,
+     "pix_price": null,
+     "lowest_30d": false
     },
     {
      "n": "Whey Adaptogen Tasty 3W 912 g · Brigadeiro",
@@ -122,7 +128,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 72 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -131,6 +137,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 216.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 216.0
       }
      ],
@@ -158,7 +168,7 @@
      "original_price": 159.9,
      "price_note": "ou 3x de R$ 38,30 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -167,6 +177,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 114.9
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 114.9
       }
      ],
@@ -193,7 +207,7 @@
      "original_price": 154.9,
      "price_note": "ou 4x de R$ 29,25 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -202,6 +216,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 99.45
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 99.45
       }
      ],
@@ -229,7 +247,7 @@
      "original_price": 208.95,
      "price_note": "ou 3x de R$ 50,11 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -238,6 +256,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 150.34
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 150.34
       }
      ],
@@ -269,7 +291,7 @@
      "price": 41.0,
      "price_note": "ou 8x de R$ 5,79",
      "official": true,
-     "checked_at": "2026-11-28T20:40:23Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -278,6 +300,10 @@
       },
       {
        "t": "2026-11-28T20:40:23Z",
+       "p": 41.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 41.0
       }
      ],
@@ -334,7 +360,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -343,6 +369,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 28.4
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 28.4
       }
      ],
@@ -370,7 +400,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -379,6 +409,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 47.49
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 47.49
       }
      ],
@@ -406,7 +440,7 @@
      "original_price": 899.9,
      "price_note": "ou 3x de R$ 248,67 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -415,6 +449,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 746.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 746.0
       }
      ],
@@ -442,7 +480,7 @@
      "original_price": 499.99,
      "price_note": "ou 3x de R$ 126 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -451,6 +489,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 357.99
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 357.99
       }
      ],
@@ -478,11 +520,15 @@
      "original_price": 89.9,
      "price_note": "ou 3x de R$ 25,30 sem juros",
      "event": "Black Friday",
-     "checked_at": "2026-11-28T21:49:15Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-28T21:49:15Z",
+       "p": 72.1
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 72.1
       }
      ],
@@ -496,7 +542,9 @@
      "available": true,
      "img_ml": "772493-MLA116445494809_082026",
      "opcoes": "cores e tamanhos",
-     "official": true
+     "official": true,
+     "pix_price": null,
+     "lowest_30d": false
     },
     {
      "n": "Legging de compressão",
@@ -535,11 +583,11 @@
      "url": "https://meli.la/31M8xj2",
      "store": "Mercado Livre",
      "img": "assets/img/bike-kikos-s1200.webp",
-     "price": 1647.0,
+     "price": 1659.0,
      "original_price": null,
-     "price_note": "ou 3x de R$ 549,23 sem juros",
+     "price_note": "na opção de compra mais barata do anúncio",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -549,6 +597,10 @@
       {
        "t": "2026-11-28T20:35:00Z",
        "p": 1647.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 1526.0
       }
      ],
      "ref_high": 3699,
@@ -558,7 +610,7 @@
       "notas": {},
       "checou": []
      },
-     "pix_price": null,
+     "pix_price": 1526.0,
      "available": true,
      "lowest_30d": false,
      "img_ml": "664208-MLA116663653779_082026",
@@ -575,7 +627,7 @@
      "original_price": 69.9,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -584,6 +636,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 44.73
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 44.73
       }
      ],
@@ -611,7 +667,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 76 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -620,6 +676,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 228.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 228.0
       }
      ],
@@ -646,7 +706,7 @@
      "original_price": 389.0,
      "price_note": "ou 6x de R$ 51,87 sem juros",
      "event": "Black Friday",
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -655,6 +715,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 311.2
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 311.2
       }
      ],
@@ -682,7 +746,7 @@
      "original_price": 339.0,
      "price_note": "ou 6x de R$ 48,25 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -691,6 +755,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 289.49
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 289.49
       }
      ],
@@ -718,7 +786,7 @@
      "original_price": 389.0,
      "price_note": "ou 6x de R$ 52,25 sem juros",
      "event": "Black Friday",
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -727,6 +795,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 313.47
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 313.47
       }
      ],
@@ -754,7 +826,7 @@
      "original_price": 621.89,
      "price_note": "ou 9x de R$ 51,10 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -763,6 +835,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 459.9
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 459.9
       }
      ],
@@ -789,7 +865,7 @@
      "original_price": 632.19,
      "price_note": "ou 10x de R$ 55,43 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -798,6 +874,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 554.29
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 554.29
       }
      ],
@@ -824,7 +904,7 @@
      "original_price": 389.0,
      "price_note": "ou 6x de R$ 45,55 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -833,6 +913,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 273.32
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 273.32
       }
      ],
@@ -860,7 +944,7 @@
      "original_price": null,
      "price_note": "ou 12x de R$ 11,25",
      "event": null,
-     "checked_at": "2026-11-28T20:40:23Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -869,6 +953,10 @@
       },
       {
        "t": "2026-11-28T20:40:23Z",
+       "p": 110.2
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 110.2
       }
      ],
@@ -895,7 +983,7 @@
      "price_note": "a partir de: R$ 59,98 a R$ 89,98 conforme o peso",
      "event": null,
      "opcoes": "rosa ou azul, vários pesos",
-     "checked_at": "2026-11-28T20:40:23Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -904,6 +992,10 @@
       },
       {
        "t": "2026-11-28T20:40:23Z",
+       "p": 59.98
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 59.98
       }
      ],
@@ -975,11 +1067,15 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 31,33 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T21:49:15Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-28T21:49:15Z",
+       "p": 93.99
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 93.99
       }
      ],
@@ -992,7 +1088,9 @@
      },
      "available": true,
      "img_ml": "704267-MLB92894995461_092025",
-     "official": true
+     "official": true,
+     "pix_price": null,
+     "lowest_30d": false
     },
     {
      "n": "Medicube Deep Vitamin C 55 g",
@@ -1005,11 +1103,15 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 46,33 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T21:49:15Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-28T21:49:15Z",
+       "p": 138.99
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 138.99
       }
      ],
@@ -1022,7 +1124,9 @@
      },
      "available": true,
      "img_ml": "763786-MLA99393711732_112025",
-     "official": true
+     "official": true,
+     "pix_price": null,
+     "lowest_30d": false
     },
     {
      "n": "Sallve firmador pró-colágeno 30 g",
@@ -1035,7 +1139,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 46,63 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1044,6 +1148,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 139.9
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 139.9
       }
      ],
@@ -1071,7 +1179,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 24,97 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1080,6 +1188,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 74.9
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 74.9
       }
      ],
@@ -1107,7 +1219,7 @@
      "original_price": 137.0,
      "price_note": "ou 3x de R$ 26,33 sem juros",
      "event": "Black Friday",
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1116,6 +1228,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 78.99
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 78.99
       }
      ],
@@ -1187,7 +1303,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1196,6 +1312,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 28.12
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 28.12
       }
      ],
@@ -1223,7 +1343,7 @@
      "original_price": 78.9,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1232,6 +1352,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 49.9
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 49.9
       }
      ],
@@ -1258,7 +1382,7 @@
      "original_price": 23.22,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1267,6 +1391,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 20.2
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 20.2
       }
      ],
@@ -1294,7 +1422,7 @@
      "original_price": 28.5,
      "price_note": "",
      "event": "Oferta relâmpago",
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1303,6 +1431,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 16.59
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 16.59
       }
      ],
@@ -1330,7 +1462,7 @@
      "original_price": null,
      "price_note": "na opção de compra mais barata do anúncio",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1339,6 +1471,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 291.64
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 291.64
       }
      ],
@@ -1366,7 +1502,7 @@
      "original_price": 2499.0,
      "price_note": "ou 10x de R$ 149,90 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1375,6 +1511,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 1499.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 1499.0
       }
      ],
@@ -1402,7 +1542,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 1.056 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T20:35:00Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1411,6 +1551,10 @@
       },
       {
        "t": "2026-11-28T20:35:00Z",
+       "p": 3168.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 3168.0
       }
      ],
@@ -1454,16 +1598,20 @@
      "url": "https://meli.la/2F4osq3",
      "store": "Mercado Livre",
      "img": "assets/img/balanca-xiaomi.webp",
-     "price": 264,
+     "price": 264.0,
      "original_price": null,
      "price_note": "ou 3x de R$ 88 sem juros",
      "event": null,
-     "checked_at": "2026-11-28T21:49:15Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-28T21:49:15Z",
        "p": 264
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 264.0
       }
      ],
      "ref_high": 264,
@@ -1475,7 +1623,9 @@
      },
      "available": true,
      "img_ml": "687658-MLB121761887107_112026",
-     "official": true
+     "official": true,
+     "pix_price": null,
+     "lowest_30d": false
     },
     {
      "n": "Balança de bioimpedância G-Tech 180 kg",
@@ -1486,7 +1636,7 @@
      "img": "assets/img/balanca-gtech-v2.webp",
      "price": 129.9,
      "price_note": "ou 12x de R$ 12,60",
-     "checked_at": "2026-11-28T20:40:23Z",
+     "checked_at": "2026-11-28T21:51:39Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1495,6 +1645,10 @@
       },
       {
        "t": "2026-11-28T20:40:23Z",
+       "p": 123.41
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
        "p": 123.41
       }
      ],
