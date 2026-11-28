@@ -16,7 +16,8 @@ Formato de leituras.json (uma entrada por produto lido):
      "event": "Black Friday", "available": true},
     {"url": "https://s.shopee.com.br/7pv1WfxoBY", "available": false}
   ]
-Campos opcionais: original_price, pix_price, price_note, event, page_url.
+Campos opcionais: original_price, pix_price, price_note, event, page_url,
+img_ml (id da foto do Mercado Livre, ex.: "658143-MLA117210276732_102026") e img_shopee (id do arquivo da foto na Shopee).
 "price" é o preço à vista que a página mostra em destaque. Produto sem estoque: "available": false.
 """
 import json
@@ -85,6 +86,9 @@ def cmd_aplicar(path):
             continue
         if r.get("page_url"):
             it["page_url"] = r["page_url"]
+        for k in ("img_ml", "img_shopee"):  # foto principal do anúncio, lida pelo robô
+            if r.get(k):
+                it[k] = r[k]
         if r.get("available") is False:
             it["available"], it["checked_at"], it["price_source"] = False, t, "navegador"
             esgotados += 1

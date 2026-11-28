@@ -31,11 +31,19 @@ parcelamento e selo de evento). Numa aba do Mercado Livre, dá para abrir cada l
 (mesmo domínio depois do redirecionamento) e ler o card de todos os produtos com um único script,
 sem trocar de aba. Se o card mostrar "Outra opção de compra", usar o preço dessa opção quando for menor.
 "Anúncio pausado" = `available: false`.
+Do mesmo card, ler a foto (img com "mlstatic") e gravar só o id dela em `img_ml`
+(o trecho tipo `658143-MLA117210276732_102026` do endereço). O site monta a foto em 500 px e 1200 px
+a partir desse id, com a foto local como reserva. Assim, se o vendedor trocar a foto, o site acompanha.
 
 ## Shopee
 
 A Shopee só mostra o preço com a conta logada; sem login ela abre a verificação de tráfego.
 Nesse caso, pular a Shopee e avisar o Caio.
+
+## Fotos da Shopee
+
+As fotos da Shopee costumam ser banners com texto. Só preencher `img_shopee` quando a foto for o produto
+em fundo limpo; senão manter a foto local já enquadrada.
 
 ## Regras
 
