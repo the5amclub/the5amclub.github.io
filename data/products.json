@@ -791,9 +791,232 @@
      "f": "Feminino"
     },
     {
-     "n": "Tênis de treino",
-     "s": "Base estável pra musculação",
-     "f": "Tênis"
+     "n": "Tênis ASICS Novablast 5 feminino",
+     "marca": "ASICS",
+     "s": "Amortecimento macio para os treinos do dia a dia na corrida",
+     "f": "Tênis",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/18bepGW",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5304350391?pdp_filters=item_id:MLB7722347482&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "648778-MLB116899527644_092026",
+     "price": 658.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T19:05:31Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 658.0
+      }
+     ],
+     "ref_high": 658,
+     "vendidos": 4,
+     "comissao": 16,
+     "opcoes": "tamanhos",
+     "lowest_30d": false
+    },
+    {
+     "n": "Tênis Reebok Nano X5 Edge feminino",
+     "marca": "Reebok",
+     "s": "Base firme para musculação e funcional, aguenta pular corda e caixa",
+     "f": "Tênis",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2V2hEfq",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4998562955?pdp_filters=item_id:MLB5158620123&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "784390-MLB115488136800_082026",
+     "price": 769.3,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T19:05:31Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 769.3
+      }
+     ],
+     "ref_high": 770,
+     "vendidos": 4,
+     "comissao": 16,
+     "opcoes": "tamanhos",
+     "lowest_30d": false
+    },
+    {
+     "n": "Tênis adidas Dropset 4 Power Trainer feminino",
+     "marca": "adidas",
+     "s": "Salto baixo e estável para agachamento e levantamento",
+     "f": "Tênis",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1hX9S9i",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5154375112?pdp_filters=item_id:MLB7612347050&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "847856-MLB117414688669_092026",
+     "price": 749.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T19:05:31Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 749.9
+      }
+     ],
+     "ref_high": 750,
+     "vendidos": 25,
+     "comissao": 16,
+     "opcoes": "tamanhos",
+     "lowest_30d": false
+    },
+    {
+     "n": "Kit 3 pares de meias Lupo antiderrapantes",
+     "marca": "Lupo",
+     "s": "Sola que segura no reformer e no mat. Nota 4,8, mais de 500 vendidos",
+     "f": "Meias",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2AMqgcM",
+     "link": "https://produto.mercadolivre.com.br/MLB-4028672473-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "622799-MLB99850141870_122025",
+     "price": 75.04,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T19:05:31Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 75.04
+      }
+     ],
+     "ref_high": 76,
+     "vendidos": 500,
+     "comissao": 16,
+     "opcoes": "cores",
+     "lowest_30d": false
+    },
+    {
+     "n": "Meia Puket Pansock antiderrapante",
+     "marca": "Puket",
+     "s": "Sola emborrachada para Pilates e yoga. Nota 4,8, mais de mil vendidos",
+     "f": "Meias",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2XAqegx",
+     "link": "https://produto.mercadolivre.com.br/MLB-2666181659-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "792109-MLB50186050067_062022",
+     "price": 37.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T19:05:31Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 37.99
+      }
+     ],
+     "ref_high": 38,
+     "vendidos": 1000,
+     "comissao": 16,
+     "opcoes": "cores e tamanhos",
+     "lowest_30d": false
+    },
+    {
+     "n": "Meia sapatilha Trifil antiderrapante",
+     "marca": "Trifil",
+     "s": "Modelo sapatilha, com pontos antiderrapantes. Nota 4,7, mais de mil vendidos",
+     "f": "Meias",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1qKh2dn",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3967350586?pdp_filters=item_id:MLB6762163272&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "737436-MLB111594575931_052026",
+     "price": 23.6,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T19:05:31Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 23.6
+      }
+     ],
+     "ref_high": 24,
+     "vendidos": 1000,
+     "comissao": 16,
+     "opcoes": "cores",
+     "lowest_30d": false
     }
    ]
   },
