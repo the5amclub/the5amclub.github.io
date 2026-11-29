@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="The 5am Club: curadoria para o seu melhor horário">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://the5amclub.github.io/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The 5am Club","sameAs":["https://www.instagram.com/the5amclub.br/"],"url":"https://the5amclub.github.io/","inLanguage":"pt-BR","description":"Curadoria de skincare, moda fitness, suplementos, equipamentos de treino e acessórios para a rotina da manhã."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The 5am Club","sameAs":["https://www.instagram.com/the5amclub.br/"],"url":"https://the5amclub.github.io/","inLanguage":"pt-BR","potentialAction":{"@type":"SearchAction","target":"https://the5amclub.github.io/?q={search_term_string}","query-input":"required name=search_term_string"},"description":"Curadoria de skincare, moda fitness, suplementos, equipamentos de treino e acessórios para a rotina da manhã."}</script>
 <link rel="canonical" href="https://the5amclub.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -123,6 +123,24 @@ h1,h2,h3{font-family:var(--display);font-weight:900;text-wrap:balance;margin:0;l
 .cat:hover .c{transform:translateY(-2px);box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--matcha)}
 .cat small{display:block;color:var(--muted);font-size:11.5px;font-weight:400;margin-top:-4px}
 @media (min-width:861px){.rail{justify-content:space-between;margin:0;padding:4px 0 6px}.cat{width:150px}.cat .c{width:96px;height:96px}.cat .c svg{width:44px;height:44px}}
+
+/* Busca */
+.search{position:relative;margin:0 0 16px}
+.search input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--matcha);background:var(--card,#fff);border:1.5px solid var(--line);border-radius:999px;padding:13px 46px 13px 46px;outline:none;-webkit-appearance:none;appearance:none}
+.search input::placeholder{color:var(--muted)}
+.search input:focus{border-color:var(--matcha)}
+.search input::-webkit-search-cancel-button{display:none}
+.search .ico{position:absolute;left:17px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.search .clr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:var(--muted);font-size:20px;line-height:1;cursor:pointer}
+.search .clr:hover{background:var(--line)}
+.search-info{margin:-6px 0 10px;font-size:14px;color:var(--muted)}
+.search-info:empty{display:none}
+.searching #manha,.searching .rail,.searching .shelf .chips{display:none}
+.card.miss,.shelf.miss{display:none!important}
+.search-empty{padding:28px 0 8px;color:var(--muted)}
+.search-empty b{color:var(--matcha)}
+.nav .find{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;color:var(--matcha)}
+.nav .find:hover{background:var(--line)}
 
 /* Compre pela sua manhã */
 .times{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:8px 18px 12px;scroll-padding:0 18px;scroll-snap-type:x mandatory}
@@ -311,6 +329,7 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
       <li><a href="#acessorios">Acessórios</a></li>
     </ul>
     <span class="spacer"></span>
+    <a class="find" href="#busca" aria-label="Buscar produtos"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
     <a class="pill-btn" href="#manha">minha manhã</a>
   </div>
 </header>
@@ -337,6 +356,13 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
 
   <div class="wrap">
     <div class="sec-head"><h2>o que você procura?</h2></div>
+    <form class="search" role="search" action="./" onsubmit="return false">
+      <label for="busca" class="sr">Buscar produtos</label>
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <input type="search" id="busca" name="q" placeholder="busque por produto, marca ou tipo" autocomplete="off" enterkeyhint="search">
+      <button type="button" class="clr" id="buscaLimpar" aria-label="Limpar busca" hidden>×</button>
+    </form>
+    <p class="search-info" id="buscaInfo" role="status" aria-live="polite"></p>
     <nav class="rail" aria-label="Categorias">
       <a class="cat" href="#skincare"><span class="c bg-rosa"><svg><use href="#i-skin"/></svg></span>skincare</a>
       <a class="cat" href="#moda"><span class="c bg-lima"><svg><use href="#i-roupa"/></svg></span>moda fit</a>
@@ -628,6 +654,49 @@ function render(CATS){
   });
 }
 
+/* ---------- Busca ---------- */
+const norm = t => (t||"").toString().normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function setupSearch(CATS){
+  const input = document.getElementById("busca"), clr = document.getElementById("buscaLimpar"), info = document.getElementById("buscaInfo");
+  const shelves = document.getElementById("shelves");
+  // texto pesquisável de cada card, na mesma ordem em que foram desenhados
+  const idx = [];
+  CATS.forEach(c => c.items.forEach(it => idx.push(norm([it.n, it.s, it.f, it.marca, it.opcoes, c.title, c.sub, (it.curadoria||{}).por_que].join(" ")))));
+  const cards = [...shelves.querySelectorAll(".card")];
+  let t;
+  function run(push){
+    const q = norm(input.value.trim());
+    const words = q.split(/\s+/).filter(Boolean);
+    clr.hidden = !q;
+    document.body.classList.toggle("searching", !!q);
+    // limpa os filtros de cada prateleira enquanto busca
+    if(q) shelves.querySelectorAll(".shelf .chips .chip").forEach((b,i,arr)=>{ const first=b.parentNode.firstElementChild===b; b.setAttribute("aria-pressed", first); });
+    if(q) cards.forEach(cd=>cd.style.display="");
+    let n = 0;
+    cards.forEach((cd,i)=>{
+      const hit = !q || (cd.classList.contains("ghost") ? false : words.every(w => idx[i].includes(w)));
+      cd.classList.toggle("miss", !hit); if(hit && q) n++;
+    });
+    shelves.querySelectorAll(".shelf").forEach(sh=>sh.classList.toggle("miss", !!q && !sh.querySelector(".card:not(.miss)")));
+    let empty = document.getElementById("buscaVazia");
+    if(q && !n){
+      if(!empty){ shelves.insertAdjacentHTML("afterbegin", `<section class="search-empty" id="buscaVazia"><div class="wrap"></div></section>`); empty = document.getElementById("buscaVazia"); }
+      empty.firstElementChild.innerHTML = `Nada encontrado para <b>“${esc(input.value.trim())}”</b>. Tente outra palavra, como <i>whey</i>, <i>tênis</i> ou <i>halteres</i>.`;
+    } else if(empty) empty.remove();
+    info.textContent = q ? (n ? `${n} ${n===1?"produto encontrado":"produtos encontrados"}` : "") : "";
+    if(push!==false){
+      const u = new URL(location); q ? u.searchParams.set("q", input.value.trim()) : u.searchParams.delete("q"); u.hash = "";
+      history.replaceState(null, "", u);
+    }
+  }
+  input.addEventListener("input", ()=>{ clearTimeout(t); t = setTimeout(run, 120); });
+  input.addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); run(); input.blur(); } if(e.key==="Escape"){ input.value=""; run(); } });
+  clr.addEventListener("click", ()=>{ input.value=""; run(); input.focus(); });
+  document.querySelector(".nav .find").addEventListener("click", e=>{ e.preventDefault(); input.scrollIntoView({block:"center", behavior:"smooth"}); input.focus({preventScroll:true}); });
+  const q0 = new URLSearchParams(location.search).get("q");
+  if(q0){ input.value = q0; run(false); }
+}
+
 fetch("data/products.json", {cache:"no-store"}).then(r=>r.json()).then(d=>{
   if(d.fresh_hours) FRESH_HOURS = d.fresh_hours;
   const CATS = d.categories;
@@ -638,6 +707,7 @@ fetch("data/products.json", {cache:"no-store"}).then(r=>r.json()).then(d=>{
   renderHero(d.manha, CATS);
   renderManha(d.manha, CATS);
   render(CATS);
+  setupSearch(CATS);
   document.getElementById("shelves").removeAttribute("aria-busy");
   const h = decodeURIComponent(location.hash);
   if(h.startsWith("#ficha-")) openFicha(h.slice(7), false);
