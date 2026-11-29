@@ -67,6 +67,8 @@ def check_catalog():
             reais += 1
             if not re.match(r"^https://(meli\.la|s\.shopee\.com\.br|shopee\.com\.br|(www\.|produto\.)?mercadolivre\.com\.br)/", it["url"]):
                 err(f"{n}: link fora do Mercado Livre/Shopee: {it['url']}")
+            if it.get("link") and not (re.match(r"^https://(www\.|produto\.)?mercadolivre\.com\.br/", it["link"]) and "matt_word=" in it["link"] and "matt_tool=" in it["link"]):
+                err(f"{n}: link direto sem os códigos de afiliado (matt_word/matt_tool)")
             if it.get("store", "Mercado Livre") not in ("Mercado Livre", "Shopee"):
                 err(f"{n}: loja desconhecida '{it.get('store')}'")
             if ("shopee" in it["url"]) != (it.get("store") == "Shopee"):

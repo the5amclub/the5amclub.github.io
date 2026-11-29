@@ -415,6 +415,8 @@ const storeBadge = it => `<span class="store ${it.store==="Shopee"?"sh":"ml"}">$
 // Foto do produto. Quando a automação de foto regerada existir, basta preencher "img_clube" no products.json.
 // Linha escrita à mão no card: o "por que entrou" da curadoria; sem ele, a descrição sem a nota da loja (que vai pra ficha).
 const shortSpec = s => String(s||"").replace(/\.?\s*Nota\s+\d.*$/i,"").trim() || s;
+/* link que o cliente abre: direto no anúncio quando houver (it.link), senão o link de afiliado (it.url) */
+const go = it => it.link || it.url;
 const localPhoto = it => it.img_clube || it.img;
 const photo = it => localPhoto(it) || (it.img_ml ? `https://http2.mlstatic.com/D_NQ_NP_2X_${it.img_ml}-F.webp` : it.img_shopee ? `https://down-br.img.susercontent.com/file/${it.img_shopee}` : null);
 // versão pequena (360 px) gerada por robo/fotos.py em assets/img/sm/
@@ -465,33 +467,33 @@ function card(it, cat){
   if(outRecent){
     deal = `<div class="deal"><span class="lbl">indisponível no momento</span>
       <span class="seen">Anúncio pausado ou sem estoque na checagem ${ago(it.checked_at)}. Pode voltar a qualquer hora.</span></div>
-      <a class="buy" href="${esc(it.url)}" ${rel}>ver <span class="s-short">na loja</span><span class="s-long">${storeIn(it)}</span> ↗</a>`;
+      <a class="buy" href="${esc(go(it))}" ${rel}>ver <span class="s-short">na loja</span><span class="s-long">${storeIn(it)}</span> ↗</a>`;
   } else if(fresh){
     const note = it.pix_price ? `no Pix · ${brl(it.price)} em outros meios` : (it.price_note||"");
     deal = `<div class="deal"><div class="row1"><span class="now">${brl(best)}</span>${ref?`<span class="was">${brl(ref)}</span>`:""}</div>
       ${ref?`<span class="save">economize ${brl(ref-best)}</span>`:""}
       ${note?`<span class="pay">${esc(note)}</span>`:""}
       <span class="seen">${it.event?`Oferta ${esc(it.event)}. `:""}Preço atualizado ${ago(it.checked_at)}</span></div>
-      <a class="buy" href="${esc(it.url)}" ${rel}>ver <span class="s-short">na loja</span><span class="s-long">${storeIn(it)}</span> ↗</a>`;
+      <a class="buy" href="${esc(go(it))}" ${rel}>ver <span class="s-short">na loja</span><span class="s-long">${storeIn(it)}</span> ↗</a>`;
   } else if(rangeOk(it)){
     const lo = Math.floor(Math.min(...it.seen.map(x=>x.p))), hi = it.ref_high;
     const last = new Date(Math.max(...it.seen.map(x=>new Date(x.t).getTime())));
     deal = `<div class="deal"><span class="lbl">faixa de preço</span><span class="range">${brl0(lo)} <i>a</i> ${brl0(hi)}</span>
       <span class="seen">Referência de ${last.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})}. O preço muda com as promoções: confira o valor de hoje na loja.</span></div>
-      <a class="buy" href="${esc(it.url)}" ${rel}>preço de hoje <span class="s-long">${storeIn(it)}</span> ↗</a>`;
+      <a class="buy" href="${esc(go(it))}" ${rel}>preço de hoje <span class="s-long">${storeIn(it)}</span> ↗</a>`;
   } else {
-    deal = `<a class="buy" href="${esc(it.url)}" ${rel}>ver preço <span class="s-long">${storeIn(it)}</span> ↗</a>`;
+    deal = `<a class="buy" href="${esc(go(it))}" ${rel}>ver preço <span class="s-long">${storeIn(it)}</span> ↗</a>`;
   }
   return `<article class="card" data-f="${esc(it.f)}">
     <div class="media">
-      <a class="art-link" href="${esc(it.url)}" ${rel} aria-label="Ver ${esc(it.n)} ${storeIn(it)}"><div class="art">${photo(it)?`<img ${imgSet(it, "(min-width:640px) 260px, 50vw")} alt="${esc(it.n)}" loading="lazy" decoding="async" width="720" height="720">`:`<svg aria-hidden="true"><use href="#${cat.icon}"/></svg>`}</div></a>
+      <a class="art-link" href="${esc(go(it))}" ${rel} aria-label="Ver ${esc(it.n)} ${storeIn(it)}"><div class="art">${photo(it)?`<img ${imgSet(it, "(min-width:640px) 260px, 50vw")} alt="${esc(it.n)}" loading="lazy" decoding="async" width="720" height="720">`:`<svg aria-hidden="true"><use href="#${cat.icon}"/></svg>`}</div></a>
       ${chips.length?`<div class="tags">${chips.join("")}</div>`:""}
       ${it.official?`<span class="official"><svg width="11" height="11"><use href="#i-check"/></svg>loja oficial</span>`:""}
       <button class="seal" type="button" data-ficha="${id}" aria-label="Aprovado pelo The 5am Club: por que ${esc(it.n)} entrou">${sealSvg()}</button>
     </div>
     <div class="body">
       <div class="meta"><span class="brand">${esc(it.marca || "")}</span>${storeBadge(it)}</div>
-      <h3><a class="title-link" href="${esc(it.url)}" ${rel}>${esc(it.n)}</a></h3>
+      <h3><a class="title-link" href="${esc(go(it))}" ${rel}>${esc(it.n)}</a></h3>
       ${it.opcoes?`<p class="opts"><i aria-hidden="true"></i>mais opções: ${esc(it.opcoes)}</p>`:""}
       <p class="why">${esc(cur.por_que || shortSpec(it.s))}</p>
       <button class="open-ficha" type="button" data-ficha="${id}">ver ficha do clube</button>
@@ -550,7 +552,7 @@ function openFicha(id, push=true){
         ${fresh?`<div class="p"><b>${brl(best)}</b>${ref?`<s>${brl(ref)}</s>`:""}</div>`:""}
       </div>
       ${fresh?`<div class="note2">Preço atualizado ${ago(it.checked_at)}. Pode mudar na loja.</div>`:`<div class="note2">O preço muda com as promoções: confira o valor de hoje na loja.</div>`}
-      <a class="btn" href="${esc(it.url)}" target="_blank" rel="nofollow sponsored noopener">comprar ${storeIn(it)} ↗</a>
+      <a class="btn" href="${esc(go(it))}" target="_blank" rel="nofollow sponsored noopener">comprar ${storeIn(it)} ↗</a>
     </div>
   </div>`;
   if(!ficha.open) ficha.showModal();
