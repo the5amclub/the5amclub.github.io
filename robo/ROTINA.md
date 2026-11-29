@@ -52,3 +52,6 @@ em fundo limpo; senão manter a foto local já enquadrada.
   e avisar o Caio no celular para ele resolver no PC.
 - Abrir os anúncios com calma (alguns segundos entre um e outro) para não parecer robô.
 - Se o PC não responder, não fazer nada: o site cai sozinho para a faixa de preço até a próxima rodada.
+
+## Link direto (desde 29/11/2026)
+Os produtos do Mercado Livre têm o campo `link`: a página do anúncio com `matt_word=prendinicaio&matt_tool=34589480` (e `pdp_filters=item_id:MLB…` quando o meli.la traz). O site usa `link` no clique; o `url` (meli.la) continua sendo a chave do robô de preços. Produto novo do ML: abrir o meli.la, pegar o href do botão "Ir para produto" (caminho + `pdp_filters`) e gravar o `link` nesse formato. Nunca publicar link de produto sem os dois códigos.
