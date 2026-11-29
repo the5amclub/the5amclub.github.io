@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T15:17:10Z",
+ "updated_at": "2026-11-29T21:45:55Z",
  "manha": [
   {
    "hora": "5:00",
@@ -98,7 +98,7 @@
      "original_price": 320.0,
      "price_note": "ou 3x de R$ 75 sem juros",
      "event": "Black Friday",
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -115,6 +115,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 202.5
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 202.5
       }
      ],
@@ -140,10 +144,10 @@
       "price": 307.99,
       "original_price": null,
       "pix_price": 292.6,
-      "price_note": "ou 12x de R$ 29,89",
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T15:17:10Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
@@ -152,6 +156,10 @@
        },
        {
         "t": "2026-11-29T15:17:10Z",
+        "p": 292.6
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
         "p": 292.6
        }
       ],
@@ -172,7 +180,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 72 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -194,6 +202,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 216.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 216.0
       }
      ],
      "ref_high": 249,
@@ -205,7 +217,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "756341-MLA99964932045_112025",
      "official": true,
      "link": "https://www.mercadolivre.com.br/p/MLB53586075?pdp_filters=item_id:MLB4487302227&matt_word=prendinicaio&matt_tool=34589480",
@@ -220,10 +232,10 @@
      "store": "Mercado Livre",
      "img": "assets/img/whey-joypro.webp",
      "price": 114.9,
-     "original_price": 159.9,
+     "original_price": null,
      "price_note": "ou 3x de R$ 38,30 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -245,6 +257,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 114.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 108.01
       }
      ],
      "ref_high": 160,
@@ -254,7 +270,7 @@
       "notas": {},
       "checou": []
      },
-     "pix_price": null,
+     "pix_price": 108.01,
      "available": true,
      "lowest_30d": false,
      "img_ml": "957634-MLA105967054178_022026",
@@ -269,11 +285,11 @@
      "url": "https://meli.la/14iJDRJ",
      "store": "Mercado Livre",
      "img": "assets/img/supercoffee.webp",
-     "price": 117.0,
-     "original_price": 154.9,
-     "price_note": "ou 4x de R$ 29,25 sem juros",
+     "price": 109.0,
+     "original_price": null,
+     "price_note": "ou 4x de R$ 27,25 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -295,6 +311,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 117.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 109.0
       }
      ],
      "ref_high": 155,
@@ -319,10 +339,10 @@
       "price": 154.9,
       "original_price": null,
       "pix_price": 140.51,
-      "price_note": "ou 12x de R$ 14,35",
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T15:17:10Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
@@ -331,6 +351,10 @@
        },
        {
         "t": "2026-11-29T15:17:10Z",
+        "p": 140.51
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
         "p": 140.51
        }
       ],
@@ -351,7 +375,7 @@
      "original_price": 208.95,
      "price_note": "ou 3x de R$ 50,11 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -373,6 +397,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 150.34
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 150.34
       }
      ],
      "ref_high": 209,
@@ -384,7 +412,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "652217-MLA117087009027_092026",
      "official": true,
      "link": "https://www.mercadolivre.com.br/p/MLB78842938?pdp_filters=item_id:MLB7612043898&matt_word=prendinicaio&matt_tool=34589480",
@@ -404,9 +432,9 @@
      "store": "Shopee",
      "img": "assets/img/creatina-max-titanium.webp",
      "price": 41.0,
-     "price_note": "ou 8x de R$ 5,79",
+     "price_note": "",
      "official": true,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -427,6 +455,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 41.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 41.0
       }
      ],
@@ -485,7 +517,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -506,6 +538,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 28.4
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 28.4
       }
      ],
@@ -519,7 +555,7 @@
      },
      "pix_price": 28.4,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "649012-MLB114771724993_072026",
      "link": "https://produto.mercadolivre.com.br/MLB-4307047663-_JM?matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 24,
@@ -532,11 +568,11 @@
      "url": "https://meli.la/34dC7Av",
      "store": "Mercado Livre",
      "img": "assets/img/meias-lupo-6.webp",
-     "price": 64.99,
+     "price": 64.98,
      "original_price": null,
      "price_note": "ou 3x de R$ 21,66 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -558,6 +594,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 64.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 61.74
       }
      ],
      "ref_high": 160,
@@ -567,7 +607,7 @@
       "notas": {},
       "checou": []
      },
-     "pix_price": null,
+     "pix_price": 61.74,
      "available": true,
      "lowest_30d": false,
      "img_ml": "866079-MLB72528733758_102023",
@@ -582,10 +622,10 @@
       "price": 56.83,
       "original_price": 95.99,
       "pix_price": null,
-      "price_note": "ou 11x de R$ 5,97",
-      "event": "Oferta relâmpago",
+      "price_note": "",
+      "event": null,
       "available": true,
-      "checked_at": "2026-11-29T15:17:10Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
@@ -594,6 +634,10 @@
        },
        {
         "t": "2026-11-29T15:17:10Z",
+        "p": 56.83
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
         "p": 56.83
        }
       ],
@@ -614,7 +658,7 @@
      "original_price": 899.9,
      "price_note": "ou 3x de R$ 248,67 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -636,6 +680,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 746.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 746.0
       }
      ],
      "ref_high": 900,
@@ -647,7 +695,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "738239-MLB108435633107_032026",
      "official": true,
      "link": "https://produto.mercadolivre.com.br/MLB-5724907678-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -660,10 +708,10 @@
       "price": 899.99,
       "original_price": null,
       "pix_price": 736.0,
-      "price_note": "ou 12x de R$ 66,67",
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T15:17:10Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
@@ -672,6 +720,10 @@
        },
        {
         "t": "2026-11-29T15:17:10Z",
+        "p": 736.0
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
         "p": 736.0
        }
       ],
@@ -692,7 +744,7 @@
      "original_price": 499.99,
      "price_note": "ou 3x de R$ 126 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -714,6 +766,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 357.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 357.99
       }
      ],
      "ref_high": 500,
@@ -725,7 +781,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "613084-MLB114180590829_072026",
      "official": true,
      "link": "https://produto.mercadolivre.com.br/MLB-4613868000-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -743,7 +799,7 @@
      "original_price": 89.9,
      "price_note": "ou 3x de R$ 25,30 sem juros",
      "event": "Black Friday",
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -760,6 +816,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 72.1
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 72.1
       }
      ],
@@ -809,20 +869,24 @@
      "official": true,
      "img_ml": "648778-MLB116899527644_092026",
      "price": 658.0,
-     "original_price": null,
+     "original_price": 899.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 219,33 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T19:05:31Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T19:05:31Z",
        "p": 658.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 658.0
       }
      ],
-     "ref_high": 658,
+     "ref_high": 900,
      "vendidos": 4,
      "comissao": 16,
      "opcoes": "tamanhos",
@@ -847,20 +911,24 @@
      "official": true,
      "img_ml": "784390-MLB115488136800_082026",
      "price": 769.3,
-     "original_price": null,
+     "original_price": 1099.0,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 10x de R$ 76,93 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T19:05:31Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T19:05:31Z",
        "p": 769.3
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 769.3
       }
      ],
-     "ref_high": 770,
+     "ref_high": 1099,
      "vendidos": 4,
      "comissao": 16,
      "opcoes": "tamanhos",
@@ -887,14 +955,18 @@
      "price": 749.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 10x de R$ 74,99 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T19:05:31Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T19:05:31Z",
+       "p": 749.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 749.9
       }
      ],
@@ -922,21 +994,25 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "622799-MLB99850141870_122025",
-     "price": 75.04,
+     "price": 78.99,
      "original_price": null,
-     "pix_price": null,
-     "price_note": "",
+     "pix_price": 75.04,
+     "price_note": "ou 3x de R$ 26,33 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T19:05:31Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T19:05:31Z",
        "p": 75.04
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 75.04
       }
      ],
-     "ref_high": 76,
+     "ref_high": 79,
      "vendidos": 500,
      "comissao": 16,
      "opcoes": "cores",
@@ -960,21 +1036,25 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "792109-MLB50186050067_062022",
-     "price": 37.99,
-     "original_price": null,
-     "pix_price": null,
+     "price": 39.99,
+     "original_price": 49.99,
+     "pix_price": 37.99,
      "price_note": "",
-     "event": null,
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T19:05:31Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T19:05:31Z",
        "p": 37.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 37.99
       }
      ],
-     "ref_high": 38,
+     "ref_high": 50,
      "vendidos": 1000,
      "comissao": 16,
      "opcoes": "cores e tamanhos",
@@ -998,21 +1078,25 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "737436-MLB111594575931_052026",
-     "price": 23.6,
-     "original_price": null,
-     "pix_price": null,
+     "price": 24.84,
+     "original_price": 34.99,
+     "pix_price": 23.6,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T19:05:31Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T19:05:31Z",
        "p": 23.6
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 23.6
       }
      ],
-     "ref_high": 24,
+     "ref_high": 35,
      "vendidos": 1000,
      "comissao": 16,
      "opcoes": "cores",
@@ -1044,7 +1128,7 @@
      "original_price": null,
      "price_note": "ou 10x de R$ 165,90 sem juros na opção de compra mais barata do anúncio",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1066,6 +1150,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 1526.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 1526.0
       }
      ],
      "ref_high": 3699,
@@ -1077,7 +1165,7 @@
      },
      "pix_price": 1526.0,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "664208-MLA116663653779_082026",
      "official": true,
      "link": "https://www.mercadolivre.com.br/p/MLB78208893?pdp_filters=item_id:MLB5132254575&matt_word=prendinicaio&matt_tool=34589480",
@@ -1090,10 +1178,10 @@
       "price": 1898.9,
       "original_price": null,
       "pix_price": 1654.99,
-      "price_note": "ou 12x de R$ 149,91",
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T15:17:10Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
@@ -1102,6 +1190,10 @@
        },
        {
         "t": "2026-11-29T15:17:10Z",
+        "p": 1654.99
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
         "p": 1654.99
        }
       ],
@@ -1122,7 +1214,7 @@
      "original_price": 69.9,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1143,6 +1235,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 44.73
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 44.73
       }
      ],
@@ -1173,7 +1269,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 76 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1195,6 +1291,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 228.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 228.0
       }
      ],
      "ref_high": 630,
@@ -1206,7 +1306,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "739433-MLA107121023598_022026",
      "link": "https://www.mercadolivre.com.br/p/MLB51527013?pdp_filters=item_id:MLB5489182432&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 23,
@@ -1223,7 +1323,7 @@
      "original_price": 389.0,
      "price_note": "ou 6x de R$ 51,87 sem juros",
      "event": "Black Friday",
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1244,6 +1344,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 311.2
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 311.2
       }
      ],
@@ -1274,7 +1378,7 @@
      "original_price": 339.0,
      "price_note": "ou 6x de R$ 48,25 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1295,6 +1399,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 289.49
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 289.49
       }
      ],
@@ -1325,7 +1433,7 @@
      "original_price": 389.0,
      "price_note": "ou 6x de R$ 52,25 sem juros",
      "event": "Black Friday",
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1346,6 +1454,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 313.47
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 313.47
       }
      ],
@@ -1376,7 +1488,7 @@
      "original_price": 621.89,
      "price_note": "ou 9x de R$ 51,10 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1397,6 +1509,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 459.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 459.9
       }
      ],
@@ -1426,7 +1542,7 @@
      "original_price": 632.19,
      "price_note": "ou 10x de R$ 55,43 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1447,6 +1563,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 554.29
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 554.29
       }
      ],
@@ -1476,7 +1596,7 @@
      "original_price": 389.0,
      "price_note": "ou 6x de R$ 45,55 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1497,6 +1617,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 273.32
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 273.32
       }
      ],
@@ -1525,9 +1649,9 @@
      "price": 115.99,
      "pix_price": 110.2,
      "original_price": null,
-     "price_note": "ou 12x de R$ 11,25",
+     "price_note": "",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1548,6 +1672,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 110.2
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 110.2
       }
      ],
@@ -1572,10 +1700,10 @@
      "img": "assets/img/kettlebell-macio.webp",
      "price": 59.98,
      "original_price": null,
-     "price_note": "a partir de: R$ 59,98 a R$ 89,98 conforme o peso",
+     "price_note": "",
      "event": null,
      "opcoes": "rosa ou azul, vários pesos",
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1596,6 +1724,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 59.98
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 59.98
       }
      ],
@@ -1671,7 +1803,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 31,33 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1688,6 +1820,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 93.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 93.99
       }
      ],
@@ -1720,7 +1856,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 46,33 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1737,6 +1873,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 138.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 138.99
       }
      ],
@@ -1762,10 +1902,10 @@
       "price": 199.0,
       "original_price": null,
       "pix_price": 184.3,
-      "price_note": "ou 12x de R$ 18,82",
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T15:17:10Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
@@ -1774,6 +1914,10 @@
        },
        {
         "t": "2026-11-29T15:17:10Z",
+        "p": 184.3
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
         "p": 184.3
        }
       ],
@@ -1796,7 +1940,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 46,63 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1818,6 +1962,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 139.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 139.9
       }
      ],
      "ref_high": 161,
@@ -1829,7 +1977,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "830533-MLA108801808596_032026",
      "official": true,
      "link": "https://www.mercadolivre.com.br/up/MLBU4035509252?pdp_filters=item_id:MLB4722273317&matt_word=prendinicaio&matt_tool=34589480",
@@ -1848,8 +1996,8 @@
      "price": 86.87,
      "original_price": 119.0,
      "price_note": "ou 3x de R$ 28,96 sem juros",
-     "event": "Black Friday",
-     "checked_at": "2026-11-29T15:17:10Z",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1870,6 +2018,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 86.87
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 86.87
       }
      ],
@@ -1902,7 +2054,7 @@
      "original_price": 137.0,
      "price_note": "ou 3x de R$ 26,33 sem juros",
      "event": "Black Friday",
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1924,6 +2076,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 78.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 78.99
       }
      ],
      "ref_high": 137,
@@ -1935,7 +2091,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "761257-MLA108807654621_032026",
      "link": "https://www.mercadolivre.com.br/p/MLB53618239?pdp_filters=item_id:MLB5554213538&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 16,
@@ -1947,10 +2103,10 @@
       "price": 98.14,
       "original_price": null,
       "pix_price": 93.24,
-      "price_note": "ou 12x de R$ 9,52",
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T15:17:10Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
@@ -1959,6 +2115,10 @@
        },
        {
         "t": "2026-11-29T15:17:10Z",
+        "p": 93.24
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
         "p": 93.24
        }
       ],
@@ -1990,20 +2150,26 @@
      "official": true,
      "img_ml": "654375-MLB110120480397_042026",
      "price": 88.61,
-     "original_price": null,
+     "original_price": 114.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 29,54 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 88.61
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 88.61
       }
      ],
-     "ref_high": 89
+     "ref_high": 115,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "ISDIN Fusion Water Magic Color FPS 50 50 ml",
@@ -2025,41 +2191,53 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "705809-MLA99442043664_112025",
-     "price": 78.65,
-     "original_price": null,
+     "price": 90.42,
+     "original_price": 114.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 30,14 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 78.65
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 90.42
       }
      ],
      "alt": {
       "store": "Shopee",
       "url": "https://s.shopee.com.br/4LLKMafRAr",
       "official": true,
-      "price": 96.81,
+      "price": 101.9,
       "original_price": null,
-      "pix_price": null,
+      "pix_price": 96.81,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 96.81
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 96.81
        }
       ],
-      "ref_high": 97
+      "ref_high": 102,
+      "vendidos": 1,
+      "lowest_30d": false
      },
-     "ref_high": 79
+     "ref_high": 115,
+     "vendidos": 50000,
+     "lowest_30d": false
     },
     {
      "n": "ISDIN Fotoprotector Invisible Stick FPS 50 10 g",
@@ -2080,21 +2258,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "601885-MLA99359144330_112025",
-     "price": 89.9,
+     "price": 94.18,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 31,39 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 89.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 94.18
       }
      ],
-     "ref_high": 90
+     "ref_high": 95,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "ISDIN Fusion Water Magic by Alcaraz FPS 50 50 ml",
@@ -2118,18 +2302,24 @@
      "price": 84.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 28,30 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 84.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 84.9
       }
      ],
-     "ref_high": 85
+     "ref_high": 85,
+     "vendidos": 1000,
+     "lowest_30d": false
     },
     {
      "n": "Shiseido BB for Sports FPS 50 30 ml",
@@ -2150,21 +2340,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "643660-MLA84472712285_052025",
-     "price": 300.31,
-     "original_price": null,
-     "pix_price": null,
-     "price_note": "",
+     "price": 345.18,
+     "original_price": 387.85,
+     "pix_price": 300.31,
+     "price_note": "ou 6x de R$ 57,53 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 300.31
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 300.31
       }
      ],
-     "ref_high": 301
+     "ref_high": 388,
+     "vendidos": 1000,
+     "lowest_30d": false
     },
     {
      "n": "Pink Cheeks Protetor Facial Fluido FPS 62 30 ml",
@@ -2187,20 +2383,25 @@
      "official": true,
      "img_ml": "971218-MLB119428459928_112026",
      "price": 119.99,
-     "original_price": null,
+     "original_price": 169.99,
      "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price_note": "ou 3x de R$ 40 sem juros",
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 119.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 119.99
       }
      ],
-     "ref_high": 120
+     "ref_high": 170,
+     "lowest_30d": false
     },
     {
      "n": "Pink Cheeks Pink Stick FPS 90 14 g",
@@ -2223,20 +2424,26 @@
      "official": true,
      "img_ml": "670373-MLA99360441966_112025",
      "price": 98.72,
-     "original_price": null,
+     "original_price": 129.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 32,91 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 98.72
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 98.72
       }
      ],
-     "ref_high": 99
+     "ref_high": 130,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Pink Cheeks Protetor Bifásico Corporal e Facial FPS 57 100 ml",
@@ -2257,21 +2464,26 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "882552-MLB121838584695_112026",
-     "price": 88.37,
-     "original_price": null,
-     "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price": 93.03,
+     "original_price": 95.9,
+     "pix_price": 88.37,
+     "price_note": "ou 3x de R$ 31,01 sem juros",
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 88.37
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 88.37
       }
      ],
-     "ref_high": 89
+     "ref_high": 96,
+     "lowest_30d": false
     },
     {
      "n": "Pink Cheeks Protetor Facial Antioleosidade e Antiacne",
@@ -2293,20 +2505,26 @@
      "official": true,
      "img_ml": "992319-MLB114683807696_082026",
      "price": 106.33,
-     "original_price": null,
+     "original_price": 139.9,
      "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price_note": "ou 3x de R$ 35,44 sem juros",
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 106.33
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 106.33
       }
      ],
-     "ref_high": 107
+     "ref_high": 140,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Pink Cheeks Blush All In One com FPS",
@@ -2330,17 +2548,23 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 75.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 75.9
       }
      ],
      "store": "Shopee",
      "img_shopee": "sg-11134201-8260y-mlm4ls8xto20d0",
-     "ref_high": 76
+     "ref_high": 76,
+     "vendidos": 3,
+     "lowest_30d": false
     },
     {
      "n": "Dermage Photoage Water FPS 50 40 g",
@@ -2362,20 +2586,26 @@
      "official": true,
      "img_ml": "865896-MLA102457627470_122025",
      "price": 76.41,
-     "original_price": null,
+     "original_price": 89.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 25,47 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 76.41
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 76.41
       }
      ],
-     "ref_high": 77
+     "ref_high": 90,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Dermage Improve C10 sérum de vitamina C",
@@ -2397,20 +2627,25 @@
      "official": true,
      "img_ml": "810073-MLB119819717988_112026",
      "price": 99.51,
-     "original_price": null,
+     "original_price": 119.9,
      "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price_note": "ou 3x de R$ 33,17 sem juros",
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 99.51
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 99.51
       }
      ],
-     "ref_high": 100
+     "ref_high": 120,
+     "lowest_30d": false
     },
     {
      "n": "Ollie Protetor em Bastão com Cor FPS 95",
@@ -2435,14 +2670,18 @@
      "price": 110.0,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 36,67 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 110.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 110.0
       }
      ],
@@ -2451,22 +2690,30 @@
       "url": "https://s.shopee.com.br/40iTxyghqp",
       "official": true,
       "price": 118.15,
-      "original_price": null,
+      "original_price": 139.0,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 118.15
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 118.15
        }
       ],
-      "ref_high": 119
+      "ref_high": 139,
+      "vendidos": 30000,
+      "lowest_30d": false
      },
-     "ref_high": 110
+     "ref_high": 110,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Ollie Protetor em Bastão Incolor FPS 95",
@@ -2487,17 +2734,21 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "853458-MLA108186292413_032026",
-     "price": 90.99,
+     "price": 98.91,
      "original_price": null,
-     "pix_price": null,
-     "price_note": "",
+     "pix_price": 90.99,
+     "price_note": "ou 3x de R$ 32,97 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 90.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 90.99
       }
      ],
@@ -2506,22 +2757,30 @@
       "url": "https://s.shopee.com.br/3qP3lfhLBo",
       "official": true,
       "price": 92.65,
-      "original_price": null,
+      "original_price": 109.0,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 92.65
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 92.65
        }
       ],
-      "ref_high": 93
+      "ref_high": 109,
+      "vendidos": 1000,
+      "lowest_30d": false
      },
-     "ref_high": 91
+     "ref_high": 99,
+     "vendidos": 1000,
+     "lowest_30d": false
     },
     {
      "n": "Ollie Protetor Mineral Fluido FPS 50 40 g",
@@ -2545,18 +2804,23 @@
      "price": 99.98,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 33,33 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 99.98
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 99.98
       }
      ],
-     "ref_high": 100
+     "ref_high": 100,
+     "lowest_30d": false
     },
     {
      "n": "Ollie Bastão 3 em 1 FPS 95 (blush, batom e sombra)",
@@ -2577,17 +2841,21 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "717081-MLA113683864963_062026",
-     "price": 78.29,
+     "price": 90.0,
      "original_price": null,
-     "pix_price": null,
-     "price_note": "",
+     "pix_price": 78.29,
+     "price_note": "ou 3x de R$ 30 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 78.29
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 78.29
       }
      ],
@@ -2595,23 +2863,31 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/3g5dZMhyWn",
       "official": true,
-      "price": 79.95,
+      "price": 84.15,
       "original_price": null,
-      "pix_price": null,
+      "pix_price": 79.95,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 79.95
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 79.95
        }
       ],
-      "ref_high": 80
+      "ref_high": 85,
+      "vendidos": 573,
+      "lowest_30d": false
      },
-     "ref_high": 79
+     "ref_high": 90,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Ollie Hidratante Labial FPS 50 4,5 g",
@@ -2633,20 +2909,26 @@
      "official": true,
      "img_ml": "655585-MLA92328857098_092025",
      "price": 33.15,
-     "original_price": null,
+     "original_price": 39.0,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 33.15
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 33.15
       }
      ],
-     "ref_high": 34
+     "ref_high": 39,
+     "vendidos": 1000,
+     "lowest_30d": false
     },
     {
      "n": "Medicube Zero Pore Pad",
@@ -2670,14 +2952,18 @@
      "price": 118.79,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 39,60 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 118.79
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 118.79
       }
      ],
@@ -2685,23 +2971,31 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/9fMqiP2eIr",
       "official": true,
-      "price": 122.59,
+      "price": 135.04,
       "original_price": null,
-      "pix_price": null,
-      "price_note": "no Pix",
+      "pix_price": 122.59,
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 122.59
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 122.59
        }
       ],
-      "ref_high": 123
+      "ref_high": 136,
+      "vendidos": 20000,
+      "lowest_30d": false
      },
-     "ref_high": 119
+     "ref_high": 119,
+     "vendidos": 1000,
+     "lowest_30d": false
     },
     {
      "n": "Medicube PDRN Pink Collagen Eye Patch",
@@ -2725,18 +3019,24 @@
      "price": 299.0,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 99,67 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 299.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 299.0
       }
      ],
-     "ref_high": 299
+     "ref_high": 299,
+     "vendidos": 25,
+     "lowest_30d": false
     },
     {
      "n": "Medicube PDRN Pink Peptide Serum",
@@ -2762,8 +3062,8 @@
      "pix_price": null,
      "price_note": "",
      "event": null,
-     "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "available": false,
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -2795,14 +3095,18 @@
      "price": 170.0,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 5x de R$ 34 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 170.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 170.0
       }
      ],
@@ -2810,23 +3114,30 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/9V3QW63Hdq",
       "official": true,
-      "price": 125.25,
+      "price": 137.84,
       "original_price": null,
-      "pix_price": null,
-      "price_note": "no Pix",
+      "pix_price": 125.25,
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 125.25
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 125.25
        }
       ],
-      "ref_high": 126
+      "ref_high": 138,
+      "vendidos": 268,
+      "lowest_30d": false
      },
-     "ref_high": 170
+     "ref_high": 170,
+     "lowest_30d": false
     },
     {
      "n": "Medicube PDRN Pink Collagen Gel Mask",
@@ -2853,15 +3164,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 43.3
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 43.3
       }
      ],
-     "ref_high": 44
+     "ref_high": 44,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum FPS 50",
@@ -2883,20 +3200,25 @@
      "official": true,
      "img_ml": "647483-MLB118842316705_102026",
      "price": 152.6,
-     "original_price": null,
+     "original_price": 179.54,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 50,87 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 152.6
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 152.6
       }
      ],
-     "ref_high": 153
+     "ref_high": 180,
+     "lowest_30d": false
     },
     {
      "n": "SKIN1004 Madagascar Centella Ampoule 55 ml",
@@ -2917,21 +3239,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "751139-MLA114400521700_082026",
-     "price": 169.0,
-     "original_price": null,
+     "price": 164.9,
+     "original_price": 169.99,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 54,97 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 169.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 164.9
       }
      ],
-     "ref_high": 169
+     "ref_high": 170,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "SKIN1004 Madagascar Centella Light Cleansing Oil 200 ml",
@@ -2955,18 +3283,23 @@
      "price": 199.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 66,63 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 199.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 199.9
       }
      ],
-     "ref_high": 200
+     "ref_high": 200,
+     "lowest_30d": false
     },
     {
      "n": "Anua Niacinamide 10% + TXA 4% Serum",
@@ -2990,18 +3323,23 @@
      "price": 189.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 63,30 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 189.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 189.9
       }
      ],
-     "ref_high": 190
+     "ref_high": 190,
+     "lowest_30d": false
     },
     {
      "n": "Biodance Bio-Collagen Real Deep Mask",
@@ -3023,16 +3361,20 @@
      "official": true,
      "img_ml": "701434-MLB112981045585_062026",
      "price": 59.99,
-     "original_price": null,
+     "original_price": 89.99,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 20 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 59.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 59.99
       }
      ],
@@ -3040,23 +3382,31 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/9Kk0Jn3uyp",
       "official": true,
-      "price": 25.11,
+      "price": 27.9,
       "original_price": null,
-      "pix_price": null,
+      "pix_price": 25.11,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 25.11
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 25.11
        }
       ],
-      "ref_high": 26
+      "ref_high": 28,
+      "vendidos": 4000,
+      "lowest_30d": false
      },
-     "ref_high": 60
+     "ref_high": 90,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Creamy Stick Multifuncional FPS 99",
@@ -3078,16 +3428,20 @@
      "official": true,
      "img_ml": "706742-MLB120469600760_112026",
      "price": 99.99,
-     "original_price": null,
+     "original_price": 109.99,
      "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price_note": "ou 3x de R$ 33,33 sem juros",
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 99.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 99.99
       }
      ],
@@ -3095,23 +3449,30 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/AUvxhvzTc4",
       "official": true,
-      "price": 95.0,
+      "price": 99.99,
       "original_price": null,
-      "pix_price": null,
-      "price_note": "no Pix",
+      "pix_price": 95.0,
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 95.0
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 95.0
        }
       ],
-      "ref_high": 95
+      "ref_high": 100,
+      "vendidos": 33,
+      "lowest_30d": false
      },
-     "ref_high": 100
+     "ref_high": 110,
+     "lowest_30d": false
     },
     {
      "n": "Creamy Sérum Antioxidante Vitamina C",
@@ -3133,16 +3494,20 @@
      "official": true,
      "img_ml": "936275-MLB93548787968_102025",
      "price": 96.99,
-     "original_price": null,
+     "original_price": 109.99,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 32,33 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 96.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 96.99
       }
      ],
@@ -3151,22 +3516,30 @@
       "url": "https://s.shopee.com.br/2gD6NXyRHf",
       "official": true,
       "price": 79.98,
-      "original_price": null,
+      "original_price": 109.99,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 79.98
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 79.98
        }
       ],
-      "ref_high": 80
+      "ref_high": 110,
+      "vendidos": 3000,
+      "lowest_30d": false
      },
-     "ref_high": 97
+     "ref_high": 110,
+     "vendidos": 500,
+     "lowest_30d": false
     },
     {
      "n": "Creamy Gel de Limpeza",
@@ -3188,16 +3561,20 @@
      "official": true,
      "img_ml": "889941-MLA111871906257_052026",
      "price": 59.99,
-     "original_price": null,
+     "original_price": 71.99,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 20 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 59.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 59.99
       }
      ],
@@ -3210,8 +3587,8 @@
       "pix_price": null,
       "price_note": "",
       "event": null,
-      "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "available": false,
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
@@ -3221,7 +3598,9 @@
       ],
       "ref_high": 30
      },
-     "ref_high": 60
+     "ref_high": 72,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Creamy Protetor Solar Watery Lotion FPS 60",
@@ -3245,14 +3624,18 @@
      "price": 78.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 26,30 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 78.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 78.9
       }
      ],
@@ -3261,22 +3644,30 @@
       "url": "https://s.shopee.com.br/3VmDN4vGas",
       "official": true,
       "price": 61.99,
-      "original_price": null,
+      "original_price": 69.95,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 61.99
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 61.99
        }
       ],
-      "ref_high": 62
+      "ref_high": 70,
+      "vendidos": 490,
+      "lowest_30d": false
      },
-     "ref_high": 79
+     "ref_high": 79,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Creamy Calming Cream gel-creme calmante",
@@ -3298,16 +3689,20 @@
      "official": true,
      "img_ml": "993958-MLB91820439276_092025",
      "price": 47.58,
-     "original_price": null,
+     "original_price": 84.6,
      "pix_price": null,
      "price_note": "",
-     "event": null,
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 47.58
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 47.58
       }
      ],
@@ -3316,22 +3711,30 @@
       "url": "https://s.shopee.com.br/3LSnAlvtvr",
       "official": true,
       "price": 49.49,
-      "original_price": null,
+      "original_price": 60.99,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 49.49
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 49.49
        }
       ],
-      "ref_high": 50
+      "ref_high": 61,
+      "vendidos": 40000,
+      "lowest_30d": false
      },
-     "ref_high": 48
+     "ref_high": 85,
+     "vendidos": 500,
+     "lowest_30d": false
     },
     {
      "n": "Creamy Pore Refiner suavizador de poros",
@@ -3353,20 +3756,26 @@
      "official": true,
      "img_ml": "720876-MLA110660414215_042026",
      "price": 136.83,
-     "original_price": null,
+     "original_price": 162.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 4x de R$ 34,21 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 136.83
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 136.83
       }
      ],
-     "ref_high": 137
+     "ref_high": 163,
+     "vendidos": 25,
+     "lowest_30d": false
     },
     {
      "n": "Creamy Retinol creme corretivo antissinais",
@@ -3388,20 +3797,25 @@
      "official": true,
      "img_ml": "601005-MLB115248496839_072026",
      "price": 119.99,
-     "original_price": null,
+     "original_price": 157.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 40 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 119.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 119.99
       }
      ],
-     "ref_high": 120
+     "ref_high": 158,
+     "lowest_30d": false
     },
     {
      "n": "Creamy Peptide Cream creme firmador",
@@ -3423,16 +3837,20 @@
      "official": true,
      "img_ml": "916965-MLB114940184386_082026",
      "price": 199.99,
-     "original_price": null,
+     "original_price": 284.99,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 66,66 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 199.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 199.99
       }
      ],
@@ -3440,23 +3858,30 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/1CLCeD81W",
       "official": true,
-      "price": 132.97,
+      "price": 139.96,
       "original_price": null,
-      "pix_price": null,
-      "price_note": "no Pix",
+      "pix_price": 132.97,
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 132.97
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 132.97
        }
       ],
-      "ref_high": 133
+      "ref_high": 140,
+      "vendidos": 661,
+      "lowest_30d": false
      },
-     "ref_high": 200
+     "ref_high": 285,
+     "lowest_30d": false
     },
     {
      "n": "Sallve Protetor em Bastão com Cor Antimanchas FPS 90 15 g",
@@ -3478,17 +3903,21 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "839848-MLB117814483135_092026",
-     "price": 62.91,
+     "price": 66.21,
      "original_price": null,
-     "pix_price": null,
-     "price_note": "",
+     "pix_price": 62.91,
+     "price_note": "ou 3x de R$ 22,07 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 62.91
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 62.91
       }
      ],
@@ -3502,17 +3931,25 @@
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 69.9
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 69.9
        }
       ],
-      "ref_high": 70
+      "ref_high": 70,
+      "vendidos": 10,
+      "lowest_30d": false
      },
-     "ref_high": 63
+     "ref_high": 67,
+     "vendidos": 25,
+     "lowest_30d": false
     },
     {
      "n": "Sallve Protetor em Bastão Muito Resistente FPS 60 15 g",
@@ -3534,16 +3971,20 @@
      "official": true,
      "img_ml": "658001-MLB122099226389_112026",
      "price": 69.08,
-     "original_price": null,
+     "original_price": 79.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 23,03 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 69.08
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 69.08
       }
      ],
@@ -3557,17 +3998,25 @@
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 79.89
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 79.89
        }
       ],
-      "ref_high": 80
+      "ref_high": 80,
+      "vendidos": 346,
+      "lowest_30d": false
      },
-     "ref_high": 70
+     "ref_high": 80,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Sallve Protetor Solar Toque Seco FPS 50",
@@ -3590,20 +4039,26 @@
      "official": true,
      "img_ml": "843569-MLA99439271932_112025",
      "price": 55.59,
-     "original_price": null,
+     "original_price": 64.9,
      "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price_note": "ou 3x de R$ 18,53 sem juros",
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 55.59
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 55.59
       }
      ],
-     "ref_high": 56
+     "ref_high": 65,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Sallve Sérum Vitamina C Antioxidante",
@@ -3624,17 +4079,21 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "865849-MLA118754162128_102026",
-     "price": 66.4,
+     "price": 69.9,
      "original_price": null,
-     "pix_price": null,
-     "price_note": "",
+     "pix_price": 66.4,
+     "price_note": "ou 3x de R$ 23,30 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 66.4
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 66.4
       }
      ],
@@ -3643,22 +4102,29 @@
       "url": "https://s.shopee.com.br/2VtgBF3bx3",
       "official": true,
       "price": 74.79,
-      "original_price": null,
+      "original_price": 89.29,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 74.79
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 74.79
        }
       ],
-      "ref_high": 75
+      "ref_high": 90,
+      "vendidos": 3,
+      "lowest_30d": false
      },
-     "ref_high": 67
+     "ref_high": 70,
+     "lowest_30d": false
     },
     {
      "n": "Sallve Sérum Uniformizador",
@@ -3680,20 +4146,26 @@
      "official": true,
      "img_ml": "890619-MLA114829446760_082026",
      "price": 65.22,
-     "original_price": null,
+     "original_price": 79.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 21,74 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 65.22
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 65.22
       }
      ],
-     "ref_high": 66
+     "ref_high": 80,
+     "vendidos": 1000,
+     "lowest_30d": false
     },
     {
      "n": "Sallve Creme Retexturizador Noturno Nano Retinol 30 g",
@@ -3715,20 +4187,26 @@
      "official": true,
      "img_ml": "681844-MLA85464416634_062025",
      "price": 89.88,
-     "original_price": null,
+     "original_price": 109.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 29,96 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 89.88
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 89.88
       }
      ],
-     "ref_high": 90
+     "ref_high": 110,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Sallve Limpador Facial Gel-Espuma 300 ml",
@@ -3750,20 +4228,26 @@
      "official": true,
      "img_ml": "835656-MLA87641106123_072025",
      "price": 55.91,
-     "original_price": null,
+     "original_price": 59.9,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 18,64 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 55.91
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 55.91
       }
      ],
-     "ref_high": 56
+     "ref_high": 60,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Principia Protetor Solar PS-01 FPS 60",
@@ -3784,17 +4268,21 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "909016-MLB118076642368_102026",
-     "price": 41.31,
-     "original_price": null,
-     "pix_price": null,
+     "price": 44.9,
+     "original_price": 49.0,
+     "pix_price": 41.31,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 41.31
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 41.31
       }
      ],
@@ -3803,22 +4291,30 @@
       "url": "https://s.shopee.com.br/20xPaK5Vxy",
       "official": true,
       "price": 49.0,
-      "original_price": null,
+      "original_price": 53.99,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 49.0
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 49.0
        }
       ],
-      "ref_high": 49
+      "ref_high": 54,
+      "vendidos": 200000,
+      "lowest_30d": false
      },
-     "ref_high": 42
+     "ref_high": 49,
+     "vendidos": 500,
+     "lowest_30d": false
     },
     {
      "n": "Principia Creme Calmante Multirreparador CM-01",
@@ -3839,17 +4335,21 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "761588-MLA96763548959_102025",
-     "price": 46.06,
+     "price": 49.0,
      "original_price": null,
-     "pix_price": null,
+     "pix_price": 46.06,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 46.06
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 46.06
       }
      ],
@@ -3858,22 +4358,30 @@
       "url": "https://s.shopee.com.br/5VXHkl0qtq",
       "official": true,
       "price": 49.0,
-      "original_price": null,
+      "original_price": 53.99,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 49.0
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 49.0
        }
       ],
-      "ref_high": 49
+      "ref_high": 54,
+      "vendidos": 70000,
+      "lowest_30d": false
      },
-     "ref_high": 47
+     "ref_high": 49,
+     "vendidos": 50000,
+     "lowest_30d": false
     },
     {
      "n": "Principia Sérum Vitamina C-10",
@@ -3894,21 +4402,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "778462-MLB122028819765_112026",
-     "price": 28.45,
-     "original_price": null,
-     "pix_price": null,
+     "price": 29.95,
+     "original_price": 38.9,
+     "pix_price": 28.45,
      "price_note": "",
-     "event": null,
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 28.45
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 28.45
       }
      ],
-     "ref_high": 29
+     "ref_high": 39,
+     "vendidos": 1000,
+     "lowest_30d": false
     },
     {
      "n": "Principia Sérum Niacinamida",
@@ -3935,15 +4449,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 29.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 29.99
       }
      ],
-     "ref_high": 30
+     "ref_high": 30,
+     "vendidos": 100000,
+     "lowest_30d": false
     },
     {
      "n": "Principia Sérum Retinol",
@@ -3970,15 +4490,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 31.33
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 31.33
       }
      ],
-     "ref_high": 32
+     "ref_high": 32,
+     "vendidos": 100000,
+     "lowest_30d": false
     },
     {
      "n": "Principia Sérum Ácido Hialurônico",
@@ -4002,18 +4528,24 @@
      "price": 64.0,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 21,33 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 64.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 64.0
       }
      ],
-     "ref_high": 64
+     "ref_high": 64,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Neutrogena Hydro Boost Water Gel",
@@ -4034,17 +4566,21 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "711057-MLB116773442205_082026",
-     "price": 58.7,
+     "price": 61.8,
      "original_price": null,
-     "pix_price": null,
-     "price_note": "",
+     "pix_price": 58.7,
+     "price_note": "ou 3x de R$ 20,60 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 58.7
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 58.7
       }
      ],
@@ -4058,17 +4594,25 @@
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 48.59
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 48.59
        }
       ],
-      "ref_high": 49
+      "ref_high": 49,
+      "vendidos": 1000,
+      "lowest_30d": false
      },
-     "ref_high": 59
+     "ref_high": 62,
+     "vendidos": 500,
+     "lowest_30d": false
     },
     {
      "n": "Neutrogena Hydro Boost Gel de Limpeza Facial",
@@ -4095,15 +4639,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 50.17
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 50.17
       }
      ],
-     "ref_high": 51
+     "ref_high": 51,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "L'Oréal Paris Solar Expertise Cloud Skin FPS 50 em bastão",
@@ -4125,16 +4675,20 @@
      "official": true,
      "img_ml": "907986-MLA122485246747_112026",
      "price": 68.0,
-     "original_price": null,
+     "original_price": 99.9,
      "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price_note": "ou 3x de R$ 22,67 sem juros",
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 68.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 68.0
       }
      ],
@@ -4142,23 +4696,31 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/7pvCX2ryAK",
       "official": true,
-      "price": 94.91,
+      "price": 99.9,
       "original_price": null,
-      "pix_price": null,
-      "price_note": "no Pix",
+      "pix_price": 94.91,
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 94.91
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 94.91
        }
       ],
-      "ref_high": 95
+      "ref_high": 100,
+      "vendidos": 1000,
+      "lowest_30d": false
      },
-     "ref_high": 68
+     "ref_high": 100,
+     "vendidos": 1000,
+     "lowest_30d": false
     },
     {
      "n": "Celimax The Vita-A Retinal Shot Tightening Booster 15 ml",
@@ -4180,16 +4742,20 @@
      "official": true,
      "img_ml": "902323-MLB121120120769_112026",
      "price": 95.39,
-     "original_price": null,
+     "original_price": 139.0,
      "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price_note": "ou 3x de R$ 31,80 sem juros",
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 95.39
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 95.39
       }
      ],
@@ -4197,23 +4763,30 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/7fbmKjsbVJ",
       "official": true,
-      "price": 102.44,
+      "price": 136.5,
       "original_price": null,
-      "pix_price": null,
-      "price_note": "no Pix",
+      "pix_price": 102.44,
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 102.44
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 102.44
        }
       ],
-      "ref_high": 103
+      "ref_high": 137,
+      "vendidos": 100000,
+      "lowest_30d": false
      },
-     "ref_high": 96
+     "ref_high": 139,
+     "lowest_30d": false
     },
     {
      "n": "Celimax Pore + Dark Spot Brightening Cream 35 ml",
@@ -4237,14 +4810,18 @@
      "price": 65.0,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 21,67 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 65.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 65.0
       }
      ],
@@ -4252,23 +4829,31 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/7VIM8QtEqI",
       "official": true,
-      "price": 101.32,
+      "price": 135.0,
       "original_price": null,
-      "pix_price": null,
-      "price_note": "no Pix",
+      "pix_price": 101.32,
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 101.32
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 101.32
        }
       ],
-      "ref_high": 102
+      "ref_high": 135,
+      "vendidos": 50000,
+      "lowest_30d": false
      },
-     "ref_high": 65
+     "ref_high": 65,
+     "vendidos": 5000,
+     "lowest_30d": false
     },
     {
      "n": "Abib Collagen Eye Patch Jericho Rose Jelly",
@@ -4292,18 +4877,24 @@
      "price": 163.0,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 54,33 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 163.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 163.0
       }
      ],
-     "ref_high": 163
+     "ref_high": 163,
+     "vendidos": 25,
+     "lowest_30d": false
     },
     {
      "n": "Abib PDRN Retinal Eye Patch",
@@ -4327,18 +4918,23 @@
      "price": 164.99,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 55 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 164.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 164.99
       }
      ],
-     "ref_high": 165
+     "ref_high": 165,
+     "lowest_30d": false
     },
     {
      "n": "La Roche-Posay Pure Vitamin C12 Oil Control sérum",
@@ -4362,14 +4958,18 @@
      "price": 198.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 6x de R$ 33,15 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 198.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 198.9
       }
      ],
@@ -4377,23 +4977,30 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/5LDrYSS1Sh",
       "official": true,
-      "price": 210.52,
+      "price": 221.59,
       "original_price": null,
-      "pix_price": null,
-      "price_note": "no Pix",
+      "pix_price": 210.52,
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 210.52
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 210.52
        }
       ],
-      "ref_high": 211
+      "ref_high": 222,
+      "vendidos": 23,
+      "lowest_30d": false
      },
-     "ref_high": 199
+     "ref_high": 199,
+     "lowest_30d": false
     },
     {
      "n": "La Roche-Posay Cicaplast Baume B5+ 40 ml",
@@ -4414,21 +5021,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "906529-MLA115584916886_092026",
-     "price": 37.49,
-     "original_price": null,
-     "pix_price": null,
+     "price": 38.65,
+     "original_price": 59.9,
+     "pix_price": 37.49,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 37.49
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 37.49
       }
      ],
-     "ref_high": 38
+     "ref_high": 60,
+     "vendidos": 250000,
+     "lowest_30d": false
     },
     {
      "n": "La Roche-Posay Effaclar Gel Concentrado",
@@ -4452,18 +5065,24 @@
      "price": 73.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 24,63 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 73.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 73.9
       }
      ],
-     "ref_high": 74
+     "ref_high": 74,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Nivea Hidratante Labial",
@@ -4485,21 +5104,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "643969-MLB79300964550_092024",
-     "price": 20.59,
-     "original_price": null,
-     "pix_price": null,
+     "price": 22.88,
+     "original_price": 26.29,
+     "pix_price": 20.59,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 20.59
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 20.59
       }
      ],
-     "ref_high": 21
+     "ref_high": 27,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "CeraVe Gel de Limpeza para Pele Oleosa",
@@ -4520,21 +5145,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "677173-MLA114680319178_082026",
-     "price": 42.73,
-     "original_price": null,
-     "pix_price": null,
+     "price": 47.48,
+     "original_price": 76.9,
+     "pix_price": 42.73,
      "price_note": "",
-     "event": null,
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 42.73
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 42.73
       }
      ],
-     "ref_high": 43
+     "ref_high": 77,
+     "vendidos": 5000,
+     "lowest_30d": false
     },
     {
      "n": "CeraVe Hidratante Facial HA Water Gel",
@@ -4556,16 +5187,20 @@
      "official": true,
      "img_ml": "727583-MLA113099179051_062026",
      "price": 66.59,
-     "original_price": null,
+     "original_price": 73.99,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 22,20 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 66.59
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 66.59
       }
      ],
@@ -4573,23 +5208,31 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/7pvCX3IVOC",
       "official": true,
-      "price": 76.0,
+      "price": 80.0,
       "original_price": null,
-      "pix_price": null,
-      "price_note": "no Pix",
+      "pix_price": 76.0,
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 76.0
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 76.0
        }
       ],
-      "ref_high": 76
+      "ref_high": 80,
+      "vendidos": 723,
+      "lowest_30d": false
      },
-     "ref_high": 67
+     "ref_high": 74,
+     "vendidos": 5000,
+     "lowest_30d": false
     },
     {
      "n": "CeraVe Oil Control Loção Facial Hidratante",
@@ -4607,23 +5250,29 @@
      },
      "url": "https://s.shopee.com.br/7fbmKkJ8jB",
      "official": true,
-     "price": 112.1,
+     "price": 117.99,
      "original_price": null,
-     "pix_price": null,
-     "price_note": "no Pix",
+     "pix_price": 112.1,
+     "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 112.1
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 112.1
       }
      ],
      "store": "Shopee",
      "img_shopee": "sg-11134201-8258r-mr7mjpx3t0qudf",
-     "ref_high": 113
+     "ref_high": 118,
+     "vendidos": 132,
+     "lowest_30d": false
     },
     {
      "n": "Beauty of Joseon Relief Sun Rice + Probiotics FPS 50",
@@ -4645,20 +5294,25 @@
      "official": true,
      "img_ml": "951206-MLB117472066147_092026",
      "price": 241.0,
-     "original_price": null,
+     "original_price": 270.0,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 6x de R$ 42,67 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 241.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 241.0
       }
      ],
-     "ref_high": 241
+     "ref_high": 270,
+     "lowest_30d": false
     },
     {
      "n": "COSRX Advanced Snail 96 Mucin Power Essence 100 ml",
@@ -4682,18 +5336,24 @@
      "price": 250.79,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 83,60 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 250.79
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 250.79
       }
      ],
-     "ref_high": 251
+     "ref_high": 251,
+     "vendidos": 50,
+     "lowest_30d": false
     },
     {
      "n": "Laneige Lip Sleeping Mask 20 g",
@@ -4720,15 +5380,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 49.37
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 49.37
       }
      ],
-     "ref_high": 50
+     "ref_high": 50,
+     "vendidos": 1000,
+     "lowest_30d": false
     },
     {
      "n": "Garnier Uniform & Matte Gel Creme Hidratante Hialurônico Toque Seco 85 g",
@@ -4755,15 +5421,20 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 42.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 42.9
       }
      ],
-     "ref_high": 43
+     "ref_high": 43,
+     "lowest_30d": false
     },
     {
      "n": "Garnier Uniform & Matte Hidratante Facial Antimanchas Vitamina C Toque Seco 85 g",
@@ -4785,20 +5456,26 @@
      "official": true,
      "img_ml": "620777-MLB89540204353_082025",
      "price": 42.9,
-     "original_price": null,
+     "original_price": 45.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 42.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 42.9
       }
      ],
-     "ref_high": 43
+     "ref_high": 46,
+     "vendidos": 25,
+     "lowest_30d": false
     },
     {
      "n": "Garnier Hidratante Facial Antiacne Salicílico Toque Seco 85 g",
@@ -4825,11 +5502,15 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 34.97
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 34.97
       }
      ],
@@ -4838,22 +5519,30 @@
       "url": "https://s.shopee.com.br/7VIM8RJm4A",
       "official": true,
       "price": 27.9,
-      "original_price": null,
+      "original_price": 42.49,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 27.9
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 27.9
        }
       ],
-      "ref_high": 28
+      "ref_high": 43,
+      "vendidos": 6000,
+      "lowest_30d": false
      },
-     "ref_high": 35
+     "ref_high": 35,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Garnier Hidratante Facial Antissinais Colágeno Toque Seco",
@@ -4880,11 +5569,15 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 54.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 54.9
       }
      ],
@@ -4893,22 +5586,29 @@
       "url": "https://s.shopee.com.br/7Kyvw8KPP9",
       "official": true,
       "price": 34.9,
-      "original_price": null,
+      "original_price": 39.99,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 34.9
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 34.9
        }
       ],
-      "ref_high": 35
+      "ref_high": 40,
+      "vendidos": 1000,
+      "lowest_30d": false
      },
-     "ref_high": 55
+     "ref_high": 55,
+     "lowest_30d": false
     },
     {
      "n": "Hidrabene Stick Multifuncional Cotton Soft FPS 90 20 g",
@@ -4932,18 +5632,23 @@
      "price": 99.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 33,30 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 99.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 99.9
       }
      ],
-     "ref_high": 100
+     "ref_high": 100,
+     "lowest_30d": false
     },
     {
      "n": "Alva Lip Balm Good Mood",
@@ -4970,11 +5675,15 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 34.93
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 34.93
       }
      ],
@@ -4983,22 +5692,29 @@
       "url": "https://s.shopee.com.br/2qWWZrkCYh",
       "official": true,
       "price": 34.93,
-      "original_price": null,
+      "original_price": 49.9,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 34.93
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 34.93
        }
       ],
-      "ref_high": 35
+      "ref_high": 50,
+      "vendidos": 10,
+      "lowest_30d": false
      },
-     "ref_high": 35
+     "ref_high": 35,
+     "lowest_30d": false
     },
     {
      "n": "Carmed Hidratante Labial",
@@ -5023,17 +5739,23 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 9.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 9.9
       }
      ],
      "store": "Shopee",
      "img_shopee": "sg-11134201-82632-mlf1sf6gbgg027",
-     "ref_high": 10
+     "ref_high": 10,
+     "vendidos": 7000,
+     "lowest_30d": false
     },
     {
      "n": "Bioré Make Up Remover Óleo Demaquilante 150 ml",
@@ -5054,21 +5776,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "853956-MLB74245622207_012024",
-     "price": 98.0,
+     "price": 76.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 25,63 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 98.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 76.9
       }
      ],
-     "ref_high": 98
+     "ref_high": 98,
+     "vendidos": 5000,
+     "lowest_30d": false
     },
     {
      "n": "Hada Labo Gokujyun Oil Cleansing 200 ml",
@@ -5092,18 +5820,24 @@
      "price": 65.99,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 22 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 65.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 65.99
       }
      ],
-     "ref_high": 66
+     "ref_high": 66,
+     "vendidos": 500,
+     "lowest_30d": false
     },
     {
      "n": "Bioré UV Aqua Rich Watery Essence FPS 50 50 g",
@@ -5124,21 +5858,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "718652-MLA117542685721_092026",
-     "price": 43.12,
+     "price": 45.39,
      "original_price": null,
-     "pix_price": null,
+     "pix_price": 43.12,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 43.12
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 43.12
       }
      ],
-     "ref_high": 44
+     "ref_high": 46,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Avène Cicalfate+ Creme Reparador 40 ml",
@@ -5159,21 +5899,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "997088-MLA108747484500_032026",
-     "price": 62.48,
-     "original_price": null,
-     "pix_price": null,
-     "price_note": "",
+     "price": 69.42,
+     "original_price": 101.99,
+     "pix_price": 62.48,
+     "price_note": "ou 3x de R$ 23,14 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 62.48
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 62.48
       }
      ],
-     "ref_high": 63
+     "ref_high": 102,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Eucerin Aquaphor Pomada Reparadora 50 ml",
@@ -5194,21 +5940,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "861600-MLB121465654453_112026",
-     "price": 59.75,
+     "price": 62.91,
      "original_price": null,
-     "pix_price": null,
-     "price_note": "",
+     "pix_price": 59.75,
+     "price_note": "ou 3x de R$ 20,97 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 59.75
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 59.75
       }
      ],
-     "ref_high": 60
+     "ref_high": 63,
+     "vendidos": 100,
+     "lowest_30d": false
     }
    ]
   },
@@ -5245,18 +5997,23 @@
      "price": 74.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 24,97 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 74.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 74.9
       }
      ],
-     "ref_high": 75
+     "ref_high": 75,
+     "lowest_30d": false
     },
     {
      "n": "Kérastase Elixir Ultime L'Huile Originale",
@@ -5278,20 +6035,26 @@
      "official": true,
      "img_ml": "826553-MLB82085107170_022025",
      "price": 250.85,
-     "original_price": null,
+     "original_price": 298.98,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 83,62 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 250.85
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 250.85
       }
      ],
-     "ref_high": 251
+     "ref_high": 299,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Braé Revival Óleo Gorgeous",
@@ -5315,18 +6078,24 @@
      "price": 73.22,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 24,41 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 73.22
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 73.22
       }
      ],
-     "ref_high": 74
+     "ref_high": 74,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Elseve Óleo Extraordinário Finalizador",
@@ -5347,18 +6116,22 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "645939-MLB113673509589_062026",
-     "price": 35.72,
-     "original_price": null,
-     "pix_price": null,
+     "price": 41.51,
+     "original_price": 64.19,
+     "pix_price": 39.43,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 35.72
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 39.43
       }
      ],
      "alt": {
@@ -5366,22 +6139,30 @@
       "url": "https://s.shopee.com.br/5AuRM9bJpB",
       "official": true,
       "price": 36.99,
-      "original_price": null,
+      "original_price": 60.59,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 36.99
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 36.99
        }
       ],
-      "ref_high": 37
+      "ref_high": 61,
+      "vendidos": 70000,
+      "lowest_30d": false
      },
-     "ref_high": 36
+     "ref_high": 65,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "L'Oréal Professionnel Absolut Repair Óleo 10 em 1 90 ml",
@@ -5405,18 +6186,23 @@
      "price": 147.0,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 49 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 147.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 147.0
       }
      ],
-     "ref_high": 147
+     "ref_high": 147,
+     "lowest_30d": false
     },
     {
      "n": "Elseve Sérum Leave-in Liso dos Sonhos",
@@ -5435,22 +6221,28 @@
      "url": "https://s.shopee.com.br/4fyAlEdDq6",
      "official": true,
      "price": 36.9,
-     "original_price": null,
+     "original_price": 61.79,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 36.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 36.9
       }
      ],
      "store": "Shopee",
      "img_shopee": "br-11134207-820mb-mpmibpetiygy23",
-     "ref_high": 37
+     "ref_high": 62,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Dove Óleo + Sérum Bifásico Bond Intense Repair 110 ml",
@@ -5471,17 +6263,21 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "686736-MLA99936158651_112025",
-     "price": 24.25,
-     "original_price": null,
-     "pix_price": null,
+     "price": 27.87,
+     "original_price": 31.99,
+     "pix_price": 24.25,
      "price_note": "",
-     "event": null,
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 24.25
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 24.25
       }
      ],
@@ -5490,22 +6286,29 @@
       "url": "https://s.shopee.com.br/4qHaxXcaV9",
       "official": true,
       "price": 34.25,
-      "original_price": null,
+      "original_price": 39.57,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 34.25
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 34.25
        }
       ],
-      "ref_high": 35
+      "ref_high": 40,
+      "vendidos": 179,
+      "lowest_30d": false
      },
-     "ref_high": 25
+     "ref_high": 32,
+     "lowest_30d": false
     },
     {
      "n": "Hidratei Spray Leave-in Multifuncional 250 ml",
@@ -5531,8 +6334,8 @@
      "pix_price": null,
      "price_note": "",
      "event": null,
-     "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "available": false,
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -5562,20 +6365,26 @@
      "official": true,
      "img_ml": "606921-MLB116812466620_092026",
      "price": 49.41,
-     "original_price": null,
+     "original_price": 54.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 49.41
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 49.41
       }
      ],
-     "ref_high": 50
+     "ref_high": 55,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Hidratei Cera Antifrizz 12 g",
@@ -5599,18 +6408,23 @@
      "price": 83.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 27,97 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 83.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 83.9
       }
      ],
-     "ref_high": 84
+     "ref_high": 84,
+     "lowest_30d": false
     },
     {
      "n": "Wella Professionals Oil Reflections Óleo 100 ml",
@@ -5634,18 +6448,24 @@
      "price": 121.0,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 40,33 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 121.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 121.0
       }
      ],
-     "ref_high": 121
+     "ref_high": 121,
+     "vendidos": 500,
+     "lowest_30d": false
     },
     {
      "n": "Truss Uso Obrigatório 260 ml",
@@ -5669,18 +6489,23 @@
      "price": 149.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 49,97 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 149.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 149.9
       }
      ],
-     "ref_high": 150
+     "ref_high": 150,
+     "lowest_30d": false
     },
     {
      "n": "Truss Night Spa",
@@ -5702,20 +6527,26 @@
      "official": true,
      "img_ml": "999257-MLA115600697352_092026",
      "price": 108.99,
-     "original_price": null,
+     "original_price": 199.9,
      "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price_note": "ou 3x de R$ 36,33 sem juros",
+     "event": "Oferta relâmpago",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 108.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 108.99
       }
      ],
-     "ref_high": 109
+     "ref_high": 200,
+     "vendidos": 500,
+     "lowest_30d": false
     },
     {
      "n": "Pink Cheeks Cera para Cabelo by Manu Cit 13,5 g",
@@ -5737,16 +6568,20 @@
      "official": true,
      "img_ml": "693468-MLB116039630689_082026",
      "price": 83.53,
-     "original_price": null,
+     "original_price": 109.9,
      "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price_note": "ou 3x de R$ 27,84 sem juros",
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 83.53
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 83.53
       }
      ],
@@ -5755,22 +6590,30 @@
       "url": "https://s.shopee.com.br/7pvCX3VZCX",
       "official": true,
       "price": 90.12,
-      "original_price": null,
+      "original_price": 109.9,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 90.12
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 90.12
        }
       ],
-      "ref_high": 91
+      "ref_high": 110,
+      "vendidos": 827,
+      "lowest_30d": false
      },
-     "ref_high": 84
+     "ref_high": 110,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Pink Cheeks Leave-in Anti Shock Pré-Treino 120 ml",
@@ -5792,16 +6635,20 @@
      "official": true,
      "img_ml": "924451-MLB115008109842_082026",
      "price": 68.33,
-     "original_price": null,
+     "original_price": 89.9,
      "pix_price": null,
-     "price_note": "",
-     "event": null,
+     "price_note": "ou 3x de R$ 22,78 sem juros",
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 68.33
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 68.33
       }
      ],
@@ -5810,22 +6657,30 @@
       "url": "https://s.shopee.com.br/7Kyvw8XTDS",
       "official": true,
       "price": 67.43,
-      "original_price": null,
+      "original_price": 89.9,
       "pix_price": null,
       "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 67.43
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 67.43
        }
       ],
-      "ref_high": 68
+      "ref_high": 90,
+      "vendidos": 586,
+      "lowest_30d": false
      },
-     "ref_high": 69
+     "ref_high": 90,
+     "vendidos": 25,
+     "lowest_30d": false
     },
     {
      "n": "Pink Cheeks Shampoo em Pó 3 em 1 50 g",
@@ -5847,20 +6702,26 @@
      "official": true,
      "img_ml": "618014-MLB114676637398_082026",
      "price": 53.13,
-     "original_price": null,
+     "original_price": 69.9,
      "pix_price": null,
      "price_note": "",
-     "event": null,
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 53.13
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 53.13
       }
      ],
-     "ref_high": 54
+     "ref_high": 70,
+     "vendidos": 25,
+     "lowest_30d": false
     },
     {
      "n": "Ricca Shampoo a Seco Pós-Treino 150 ml",
@@ -5882,20 +6743,25 @@
      "official": true,
      "img_ml": "611550-MLA109459906399_032026",
      "price": 33.29,
-     "original_price": null,
+     "original_price": 37.0,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 33.29
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 33.29
       }
      ],
-     "ref_high": 34
+     "ref_high": 37,
+     "lowest_30d": false
     },
     {
      "n": "Batiste Shampoo a Seco 200 ml",
@@ -5917,20 +6783,26 @@
      "official": true,
      "img_ml": "611666-MLB114709506805_072026",
      "price": 61.72,
-     "original_price": null,
+     "original_price": 64.97,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 20,57 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 61.72
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 61.72
       }
      ],
-     "ref_high": 62
+     "ref_high": 65,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Cetaphil Loção Hidratante Corpo e Rosto 473 ml",
@@ -5954,18 +6826,23 @@
      "price": 109.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 36,63 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 109.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 109.9
       }
      ],
-     "ref_high": 110
+     "ref_high": 110,
+     "lowest_30d": false
     },
     {
      "n": "CeraVe Loção Hidratante Corporal 473 ml",
@@ -5986,21 +6863,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "930930-MLA118355221530_102026",
-     "price": 87.66,
-     "original_price": null,
-     "pix_price": null,
-     "price_note": "",
+     "price": 92.28,
+     "original_price": 143.9,
+     "pix_price": 87.66,
+     "price_note": "ou 3x de R$ 30,76 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 87.66
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 87.66
       }
      ],
-     "ref_high": 88
+     "ref_high": 144,
+     "vendidos": 500000,
+     "lowest_30d": false
     },
     {
      "n": "Neutrogena Norwegian Repara & Hidrata creme",
@@ -6027,15 +6910,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 54.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 54.0
       }
      ],
-     "ref_high": 54
+     "ref_high": 54,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Neutrogena Norwegian Loção Intensiva Hidratante",
@@ -6059,14 +6948,18 @@
      "price": 89.99,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 30 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
+       "p": 89.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 89.99
       }
      ],
@@ -6074,23 +6967,29 @@
       "store": "Shopee",
       "url": "https://s.shopee.com.br/7VIM8RWpsV",
       "official": true,
-      "price": 83.9,
+      "price": 88.31,
       "original_price": null,
-      "pix_price": null,
-      "price_note": "no Pix",
+      "pix_price": 83.9,
+      "price_note": "",
       "event": null,
       "available": true,
-      "checked_at": "2026-11-29T18:21:52Z",
+      "checked_at": "2026-11-29T21:45:55Z",
       "price_source": "navegador",
       "seen": [
        {
         "t": "2026-11-29T18:21:52Z",
         "p": 83.9
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 83.9
        }
       ],
-      "ref_high": 84
+      "ref_high": 89,
+      "lowest_30d": false
      },
-     "ref_high": 90
+     "ref_high": 90,
+     "lowest_30d": false
     },
     {
      "n": "Dove Dermo Renovador Niacinamida Sérum Corporal",
@@ -6117,15 +7016,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 39.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 39.9
       }
      ],
-     "ref_high": 40
+     "ref_high": 40,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Dove Óleo de Banho Hidratação Intensa",
@@ -6152,15 +7057,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 33.66
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 33.66
       }
      ],
-     "ref_high": 34
+     "ref_high": 34,
+     "vendidos": 50000,
+     "lowest_30d": false
     },
     {
      "n": "Alva Lâmina Depilatória Good Mood",
@@ -6182,20 +7093,25 @@
      "official": true,
      "img_ml": "736848-MLB120953571923_112026",
      "price": 49.4,
-     "original_price": null,
+     "original_price": 54.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 49.4
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 49.4
       }
      ],
-     "ref_high": 50
+     "ref_high": 55,
+     "lowest_30d": false
     },
     {
      "n": "Gillette Venus aparelho de depilação",
@@ -6222,15 +7138,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 51.47
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 51.47
       }
      ],
-     "ref_high": 52
+     "ref_high": 52,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Secret Clinical Antitranspirante em Gel Lavanda",
@@ -6257,15 +7179,20 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 41.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 41.9
       }
      ],
-     "ref_high": 42
+     "ref_high": 42,
+     "lowest_30d": false
     },
     {
      "n": "Herbíssimo Desodorante em Creme 55 g",
@@ -6293,15 +7220,20 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 19.97
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 19.97
       }
      ],
-     "ref_high": 20
+     "ref_high": 20,
+     "lowest_30d": false
     },
     {
      "n": "Nivea Derma Control Restaura antitranspirante roll-on",
@@ -6328,15 +7260,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 22.12
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 22.12
       }
      ],
-     "ref_high": 23
+     "ref_high": 23,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Perspirex Strong antitranspirante roll-on 20 ml",
@@ -6363,15 +7301,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 30.92
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 30.92
       }
      ],
-     "ref_high": 31
+     "ref_high": 31,
+     "vendidos": 10000,
+     "lowest_30d": false
     },
     {
      "n": "Alva Crystal Stick desodorante 120 g",
@@ -6395,18 +7339,23 @@
      "price": 85.5,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 28,50 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 85.5
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 85.5
       }
      ],
-     "ref_high": 86
+     "ref_high": 86,
+     "lowest_30d": false
     },
     {
      "n": "Rexona Clinical Antitranspirante em Creme Classic 58 g",
@@ -6428,20 +7377,26 @@
      "official": true,
      "img_ml": "684877-MLA117833306834_102026",
      "price": 35.88,
-     "original_price": null,
+     "original_price": 42.78,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 35.88
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 35.88
       }
      ],
-     "ref_high": 36
+     "ref_high": 43,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Bloom Body BR Body Splash 200 ml",
@@ -6464,20 +7419,26 @@
      "official": true,
      "img_ml": "807658-MLA109039568640_032026",
      "price": 30.9,
-     "original_price": null,
+     "original_price": 59.9,
      "pix_price": null,
      "price_note": "",
-     "event": null,
+     "event": "Black Friday",
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 30.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 30.9
       }
      ],
-     "ref_high": 31
+     "ref_high": 60,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Aura Beauty Body Splash 200 ml (by Jade Picon)",
@@ -6498,21 +7459,27 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "848215-MLA112893547421_062026",
-     "price": 59.98,
+     "price": 65.53,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 21,84 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 59.98
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 65.53
       }
      ],
-     "ref_high": 60
+     "ref_high": 66,
+     "vendidos": 1000,
+     "lowest_30d": false
     },
     {
      "n": "Noma Body Splash",
@@ -6539,15 +7506,20 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 35.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 35.9
       }
      ],
-     "ref_high": 36
+     "ref_high": 36,
+     "lowest_30d": false
     },
     {
      "n": "Braé Body Splash",
@@ -6574,15 +7546,21 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 39.17
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 39.17
       }
      ],
-     "ref_high": 40
+     "ref_high": 40,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Spoiler Body Splash 200 ml (by Viih Tube)",
@@ -6606,18 +7584,24 @@
      "price": 109.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 36,63 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 109.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 109.9
       }
      ],
-     "ref_high": 110
+     "ref_high": 110,
+     "vendidos": 100,
+     "lowest_30d": false
     },
     {
      "n": "Beleza Brasileira Barriguinha Cream",
@@ -6641,18 +7625,23 @@
      "price": 150.0,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 50 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 150.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 150.0
       }
      ],
-     "ref_high": 150
+     "ref_high": 150,
+     "lowest_30d": false
     },
     {
      "n": "Beleza Brasileira Bumbum Cream",
@@ -6676,18 +7665,24 @@
      "price": 79.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 26,63 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-11-29T18:21:52Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
        "t": "2026-11-29T18:21:52Z",
        "p": 79.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 79.9
       }
      ],
-     "ref_high": 80
+     "ref_high": 80,
+     "vendidos": 10000,
+     "lowest_30d": false
     }
    ]
   },
@@ -6715,7 +7710,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6737,6 +7732,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 28.12
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 28.12
       }
      ],
      "ref_high": 99,
@@ -6749,7 +7748,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "656339-MLA120834377561_112026",
      "link": "https://www.mercadolivre.com.br/p/MLB81526862?pdp_filters=item_id:MLB7941027706&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 16,
@@ -6766,7 +7765,7 @@
      "original_price": 78.9,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6788,6 +7787,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 49.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 49.9
       }
      ],
      "ref_high": 79,
@@ -6799,7 +7802,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "932032-MLA110320441869_042026",
      "link": "https://www.mercadolivre.com.br/p/MLB67889294?pdp_filters=item_id:MLB4601986747&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 16,
@@ -6815,11 +7818,11 @@
      "official": true,
      "price": 185.9,
      "original_price": 339.9,
-     "price_note": "",
+     "price_note": "ou 3x de R$ 61,97 sem juros",
      "event": "Black Friday",
      "opcoes": "outras cores",
      "available": true,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6832,6 +7835,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 185.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 185.9
       }
      ],
@@ -6859,7 +7866,7 @@
      "original_price": 23.22,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6881,6 +7888,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 20.2
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 20.2
       }
      ],
      "ref_high": 24,
@@ -6893,7 +7904,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "945853-MLA99620946616_122025",
      "link": "https://www.mercadolivre.com.br/p/MLB53213604?pdp_filters=item_id:MLB4275879921&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 20,
@@ -6910,7 +7921,7 @@
      "original_price": 28.5,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6931,6 +7942,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 19.95
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 19.95
       }
      ],
@@ -6959,9 +7974,9 @@
      "img": "assets/img/xiaomi-band10.webp",
      "price": 281.0,
      "original_price": null,
-     "price_note": "ou 12x de R$ 27,49 na opção de compra mais barata do anúncio",
+     "price_note": "na opção de compra mais barata do anúncio",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6983,6 +7998,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 281.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 281.0
       }
      ],
      "ref_high": 355,
@@ -6994,7 +8013,7 @@
      },
      "pix_price": null,
      "available": true,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "834575-MLA121837736505_112026",
      "official": true,
      "link": "https://www.mercadolivre.com.br/p/MLB61397801?matt_word=prendinicaio&matt_tool=34589480",
@@ -7008,11 +8027,11 @@
      "url": "https://meli.la/1Z9k9YW",
      "store": "Mercado Livre",
      "img": "assets/img/galaxy-watch8.webp",
-     "price": 859.0,
-     "original_price": null,
-     "price_note": "ou 3x de R$ 286,33 sem juros",
+     "price": 1499.0,
+     "original_price": 2499.0,
+     "price_note": "ou 10x de R$ 149,90 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7034,6 +8053,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 859.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 1499.0
       }
      ],
      "ref_high": 2499,
@@ -7059,11 +8082,11 @@
      "url": "https://meli.la/1WnA1ZA",
      "store": "Mercado Livre",
      "img": "assets/img/apple-watch-s11.webp",
-     "price": 3499.0,
+     "price": 3699.0,
      "original_price": null,
-     "price_note": "ou 10x de R$ 349,99 sem juros",
+     "price_note": "ou 10x de R$ 369,90 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7085,9 +8108,13 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 3499.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 3699.0
       }
      ],
-     "ref_high": 3623,
+     "ref_high": 3699,
      "curadoria": {
       "por_que": "",
       "testado": "",
@@ -7134,7 +8161,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 88 sem juros",
      "event": null,
-     "checked_at": "2026-11-29T15:17:10Z",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7151,6 +8178,10 @@
       },
       {
        "t": "2026-11-29T15:17:10Z",
+       "p": 264.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
        "p": 264.0
       }
      ],
@@ -7178,8 +8209,8 @@
      "store": "Shopee",
      "img": "assets/img/balanca-gtech-v2.webp",
      "price": 99.99,
-     "price_note": "ou 12x de R$ 9,70",
-     "checked_at": "2026-11-29T15:17:10Z",
+     "price_note": "",
+     "checked_at": "2026-11-29T21:45:55Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7201,6 +8232,10 @@
       {
        "t": "2026-11-29T15:17:10Z",
        "p": 95.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 95.0
       }
      ],
      "ref_high": 130,
@@ -7212,7 +8247,7 @@
      },
      "original_price": null,
      "pix_price": 95.0,
-     "event": "Oferta relâmpago",
+     "event": null,
      "available": true,
      "lowest_30d": false,
      "vendidos": 104
