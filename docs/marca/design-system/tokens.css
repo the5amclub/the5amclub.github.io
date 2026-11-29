@@ -1,0 +1,89 @@
+/* =========================================================
+   The 5am Club · design tokens · v1 (29/11/2026)
+   Fonte única de cores, fontes, tamanhos e formas.
+   Use as variáveis; não escreva HEX solto no código.
+   ========================================================= */
+/* As fontes não são carregadas aqui: o site já carrega pelo <head>.
+   Em página nova, use:
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&display=swap"> */
+
+:root{
+  /* ---- paleta da marca ---- */
+  --matcha:#1F3D2B;   /* tinta principal, fundos fortes */
+  --lima:#CADB4E;     /* destaque, selo, sol no fundo matcha */
+  --sunrise:#F79A3E;  /* botão de compra, sol, foco */
+  --rosa:#F6A9C9;     /* momento 5h00 · skin */
+  --ceu:#BCD7F0;      /* momento 7h30 · pós e glow */
+  --creme:#FBF4E6;    /* fundo padrão */
+  --branco:#FFFFFF;   /* fundo de card e de foto */
+
+  /* ---- papéis (use estes nos componentes) ---- */
+  --bg:var(--creme);
+  --surface:var(--branco);
+  --ink:var(--matcha);
+  --ink-invert:var(--creme);
+  --muted:#5D6F63;               /* texto secundário: 4,9:1 no creme */
+  --line:rgba(31,61,43,.14);
+  --focus:var(--sunrise);
+  --cta-bg:var(--sunrise);
+  --cta-ink:var(--matcha);
+
+  /* ---- cor de cada momento do dia ---- */
+  --momento-5h00:var(--rosa);
+  --momento-5h20:var(--sunrise);
+  --momento-6h00:var(--lima);
+  --momento-7h30:var(--ceu);
+  --momento-dia-todo:var(--matcha); /* texto em creme por cima */
+
+  /* ---- cor de cada categoria (fundo da arte e da ficha) ---- */
+  --cat-skin:var(--rosa);
+  --cat-corpo-cabelo:var(--ceu);
+  --cat-suplementos:var(--sunrise);
+  --cat-alimentacao:var(--lima);
+  --cat-moda:var(--lima);
+  --cat-equipamentos-tech:var(--ceu);
+
+  /* ---- lojas (cores das próprias marcas, só no selo da loja) ---- */
+  --loja-ml-bg:#FFE600;  --loja-ml-ink:#2D3277;
+  --loja-shopee-bg:#EE4D2D; --loja-shopee-ink:#FFFFFF;
+
+  /* ---- tipografia ---- */
+  --font-display:"Fraunces", Georgia, "Times New Roman", serif; /* peso 900 */
+  --font-body:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-hand:"Caveat", "Segoe Print", cursive; /* peso 600 */
+
+  --fs-hero:clamp(40px, 6.4vw, 76px);
+  --fs-h1:clamp(30px, 4vw, 44px);
+  --fs-h2:clamp(22px, 2.6vw, 30px);
+  --fs-h3:20px;
+  --fs-body:16px;
+  --fs-small:14px;
+  --fs-caption:12px;
+  --fs-hand:22px;
+  --fs-price:20px;
+
+  --lh-tight:.98;
+  --lh-title:1.08;
+  --lh-body:1.5;
+  --tracking-title:-.03em;
+  --tracking-kicker:.2em;
+
+  /* ---- espaço (base 4) ---- */
+  --sp-1:4px;  --sp-2:8px;  --sp-3:12px; --sp-4:16px;
+  --sp-5:20px; --sp-6:24px; --sp-8:32px; --sp-10:40px; --sp-12:48px; --sp-16:64px;
+
+  /* ---- formas ---- */
+  --r-sm:10px; --r-md:16px; --r-lg:22px; --r-xl:30px; --r-pill:999px;
+  --r-arco:999px 999px 22px 22px; /* moldura em arco das fotos de moda */
+  --stroke:1.5px;
+  --shadow-card:0 1px 0 rgba(31,61,43,.06);
+  --shadow-float:0 24px 40px -24px rgba(31,61,43,.45);
+
+  /* ---- movimento ---- */
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --dur:180ms;
+}
+
+@media (prefers-reduced-motion: reduce){
+  :root{ --dur:0ms; }
+}

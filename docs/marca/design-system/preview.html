@@ -1,0 +1,122 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 5am Club · design system v1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&display=swap">
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="componentes.css">
+<style>
+body{padding:0}
+.page{width:540px;margin:0 auto;padding:40px 28px 48px}
+.sec{margin-top:40px}
+.sec h2{font-size:26px;margin-bottom:6px}
+.sec .hand{color:var(--muted);font-size:20px}
+.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.sw div{border-radius:var(--r-md);height:92px;padding:10px;display:flex;flex-direction:column;justify-content:flex-end;font-size:12px;font-weight:700;line-height:1.2}
+.sw span{font-weight:400;opacity:.8}
+.momentos{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.type{background:var(--surface);border-radius:var(--r-lg);padding:20px;margin-top:14px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.prod{width:100%;height:100%;border-radius:14px}
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;font-size:13.5px;line-height:1.35}
+.dd div{border-radius:var(--r-md);padding:14px}
+.dd b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.hero{background:var(--matcha);color:var(--creme);border-radius:var(--r-xl);padding:30px 26px;position:relative;overflow:hidden}
+.hero .logo{color:var(--creme);font-size:30px}
+.hero h1{font-size:44px;line-height:.98;margin-top:22px}
+.hero .big{position:absolute;right:-30px;bottom:-34px;width:190px;height:175px;color:var(--lima);opacity:.95}
+.marks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:14px}
+.marks div{border-radius:var(--r-md);aspect-ratio:1;display:grid;place-items:center}
+.foot{margin-top:40px;text-align:center;color:var(--muted);font-size:13px}
+</style></head><body><div class="page">
+
+<div class="hero">
+  <span class="logo"><i>the</i><b>5am</b><svg class="sol" style="" viewBox="0 0 100 92"><defs><clipPath id="s1"><rect width="100" height="53.6"/><rect y="58.4" width="100" height="7.6"/><rect y="71.4" width="100" height="7"/><rect y="85.1" width="100" height="5.9"/></clipPath></defs><circle cx="50" cy="50" r="50" fill="currentColor" clip-path="url(#s1)"/></svg><b>club</b></span>
+  <h1>design system<br>v1</h1>
+  <p class="hand" style="color:var(--lima);margin-top:10px">curadoria para o seu melhor horário.</p>
+  <svg class="big" style="" viewBox="0 0 100 92"><defs><clipPath id="s2"><rect width="100" height="53.6"/><rect y="58.4" width="100" height="7.6"/><rect y="71.4" width="100" height="7"/><rect y="85.1" width="100" height="5.9"/></clipPath></defs><circle cx="50" cy="50" r="50" fill="currentColor" clip-path="url(#s2)"/></svg>
+</div>
+
+<div class="sec"><h2>o sol com reflexo</h2><p class="hand">círculo inteiro, metade de baixo em listras</p>
+<div class="marks">
+ <div style="background:var(--matcha)"><svg class="" style="width:70px;height:64px;color:var(--lima)" viewBox="0 0 100 92"><defs><clipPath id="s3"><rect width="100" height="53.6"/><rect y="58.4" width="100" height="7.6"/><rect y="71.4" width="100" height="7"/><rect y="85.1" width="100" height="5.9"/></clipPath></defs><circle cx="50" cy="50" r="50" fill="currentColor" clip-path="url(#s3)"/></svg></div>
+ <div style="background:var(--creme);box-shadow:inset 0 0 0 1.5px var(--line)"><svg class="" style="width:70px;height:64px;color:var(--sunrise)" viewBox="0 0 100 92"><defs><clipPath id="s4"><rect width="100" height="53.6"/><rect y="58.4" width="100" height="7.6"/><rect y="71.4" width="100" height="7"/><rect y="85.1" width="100" height="5.9"/></clipPath></defs><circle cx="50" cy="50" r="50" fill="currentColor" clip-path="url(#s4)"/></svg></div>
+ <div style="background:var(--rosa)"><svg class="" style="width:70px;height:64px;color:var(--matcha)" viewBox="0 0 100 92"><defs><clipPath id="s5"><rect width="100" height="53.6"/><rect y="58.4" width="100" height="7.6"/><rect y="71.4" width="100" height="7"/><rect y="85.1" width="100" height="5.9"/></clipPath></defs><circle cx="50" cy="50" r="50" fill="currentColor" clip-path="url(#s5)"/></svg></div>
+</div></div>
+
+<div class="sec"><h2>paleta</h2><p class="hand">texto é sempre matcha. creme só em cima do matcha.</p>
+<div class="sw">
+ <div style="background:var(--matcha);color:var(--creme)">matcha<span>#1F3D2B · tinta</span></div>
+ <div style="background:var(--lima)">lima<span>#CADB4E · destaque</span></div>
+ <div style="background:var(--sunrise)">sunrise<span>#F79A3E · compra</span></div>
+ <div style="background:var(--rosa)">rosa patch<span>#F6A9C9 · 5h00</span></div>
+ <div style="background:var(--ceu)">céu das 5<span>#BCD7F0 · 7h30</span></div>
+ <div style="background:var(--creme);box-shadow:inset 0 0 0 1.5px var(--line)">creme<span>#FBF4E6 · fundo</span></div>
+</div></div>
+
+<div class="sec"><h2>os 5 momentos</h2><p class="hand">a cor vem do horário</p>
+<div class="momentos">
+ <span class="momento" data-m="5h00">5h00 · skin</span>
+ <span class="momento" data-m="5h20">5h20 · pré-treino</span>
+ <span class="momento" data-m="6h00">6h00 · movimento</span>
+ <span class="momento" data-m="7h30">7h30 · pós e glow</span>
+ <span class="momento" data-m="dia-todo">o dia todo</span>
+</div></div>
+
+<div class="sec"><h2>tipografia</h2>
+<div class="type">
+ <p class="kicker" style="color:var(--muted)">fraunces black · títulos</p>
+ <h1 style="font-size:40px;line-height:1;margin-top:6px">o horário é seu.</h1>
+ <p class="kicker" style="color:var(--muted);margin-top:18px">dm sans · texto</p>
+ <p style="margin:6px 0 0">avaliamos rótulos, comparamos preços e damos prioridade a lojas oficiais.</p>
+ <p class="kicker" style="color:var(--muted);margin-top:18px">caveat · o detalhe à mão</p>
+ <p class="hand" style="margin:4px 0 0;font-size:26px">toque seco que aguenta o hot pilates</p>
+</div></div>
+
+<div class="sec"><h2>componentes</h2>
+<div class="row">
+ <button class="btn">ver na loja →</button>
+ <button class="btn escuro">vitrine</button>
+ <button class="btn linha">ver ficha do clube</button>
+</div>
+<div class="row">
+ <span class="chip on">todos</span><span class="chip">proteção</span><span class="chip">tratamento</span>
+ <span class="loja ml oficial">mercado livre</span><span class="loja shopee">shopee</span>
+</div>
+<div class="cards">
+ <div class="card"><div class="foto" style="background:var(--rosa)"><div style="width:120px;height:140px;border:2px dashed rgba(31,61,43,.35);border-radius:14px;display:grid;place-items:center;text-align:center;font-size:12px;font-weight:700;padding:8px">foto real recortada<br>(img_clube)</div></div>
+  <div class="corpo"><span class="marca">sallve</span><span class="nome">Protetor em bastão FPS 90 com cor</span>
+  <span class="porque">reaplica no meio da aula</span>
+  <div><span class="preco">R$ 79<s>R$ 99</s></span> <span class="desconto">-20%</span></div>
+  <span class="momento" data-m="5h00" style="align-self:flex-start;margin-top:4px">5h00 · skin</span></div></div>
+ <div class="card"><div class="foto" style="padding:14px 14px 0;background:var(--branco)"><div class="arco" style="width:100%;aspect-ratio:3/4;background:var(--lima);display:grid;place-items:center;text-align:center;font-size:12px;font-weight:700;padding:10px"><span>foto do anúncio, com a modelo</span></div></div>
+  <div class="corpo"><span class="marca">moda · arco</span><span class="nome">Legging de pilates sem transparência</span>
+  <span class="porque">cintura alta que não desce no agachamento</span>
+  <div><span class="preco">R$ 129</span></div>
+  <span class="momento" data-m="6h00" style="align-self:flex-start;margin-top:4px">6h00 · movimento</span></div></div>
+</div>
+<div class="row" style="justify-content:center;margin-top:20px"><svg width="110" height="110" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="aprovado pelo clube" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <path id="selo-txt" d="M50 50 m-36 0 a36 36 0 1 1 72 0 a36 36 0 1 1 -72 0"/>
+    <clipPath id="selo-sol">
+      <rect x="0" y="0" width="100" height="53.6"/><rect x="0" y="58.4" width="100" height="7.6"/>
+      <rect x="0" y="71.4" width="100" height="7"/><rect x="0" y="85.1" width="100" height="5.9"/>
+    </clipPath>
+  </defs>
+  <circle cx="50" cy="50" r="49" fill="#CADB4E"/>
+  <text font-family="DM Sans, sans-serif" font-weight="700" font-size="8.7" letter-spacing="1.35" fill="#1F3D2B">
+    <textPath href="#selo-txt">APROVADO PELO CLUBE ✦ THE 5AM CLUB ✦ </textPath>
+  </text>
+  <g transform="translate(37 37) scale(.26)">
+    <circle cx="50" cy="50" r="50" fill="#F79A3E" clip-path="url(#selo-sol)"/>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1OWVjNmMzMS0wNGNiLTRkMDktYTM2ZC1lNjdkZDUxZWIyNGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIGMq7KWTqCcGni9+XHxIqoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjZGE5NDk0YS05NDUwLTQ0MzAtODY1Yy03ZDVhMDA3YWZjMjBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNowv5g48een78AVgFs6dVjUQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggiuNG3wCqOzHlgG6owW6wuQ1db7Z6T07kz6B9/wNMd6qkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaENW5KPKtv3Z7r5BcFvGZ8UAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYID9jY4ftkBSxlb/TK19X41ntVzYtrih92/w8hX3LeGVTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQOGZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU5ZWM2YzMxLTA0Y2ItNGQwOS1hMzZkLWU2N2RkNTFlYjI0Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM1MTY5OWQ5LWNlNWQtNGJiZi1iNjk0LTVhMzkzNDJkYzRlY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCK40bfAKo7MeWAbqjBbrC5DV1vtnpPTuTPoH3/A0x3qqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggkMcNXVP9YMB2WlkkS0043jPz7skTYl8mNI6LvAEhX2aiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvFIOu8H5DYi6PGOpThGbqR4blDrNpSbrTcBD/2V2lOp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQP9DLwyRx2t+ogWCrecVggj88M+5EyXayEtQfiFExeudMHMD6kg7yI4vjgPS9/f/GTZ0gHi12Mfc8MsSAvMRRS0=</c2pa:manifest></metadata></svg>
+</div>
+</div>
+
+<div class="sec"><h2>pode e não pode</h2>
+<div class="dd">
+ <div style="background:var(--lima)"><b>pode</b>sol, arco, listra e traço como grafismo · foto real do anúncio, recortada · texto matcha em qualquer cor clara · minúsculas nos títulos de post</div>
+ <div style="background:var(--rosa)"><b>não pode</b>ilustração de produto · imagem ou modelo gerado por IA · texto sunrise ou creme em fundo claro · promessa de corpo · palavra sozinha na última linha</div>
+</div></div>
+
+<p class="foot">the 5am club · design system v1 · 29/11/2026</p>
+</div></body></html>
