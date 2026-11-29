@@ -44,7 +44,7 @@ O que a gente **não** diz, porque ainda não é verdade:
 - números inventados ("1 em cada 5 produtos entra", "milhares de clientes");
 - resultado de corpo ou de pele ("afina", "some com a celulite", "clareia em 7 dias").
 
-O site tem o campo `curadoria.testado`. Ele só pode ser preenchido quando houver teste de verdade, feito pela Mayara.
+O campo `curadoria.testado` do site não é usado: o site não mostra teste de produto.
 
 ## 5. Momentos do dia
 
@@ -144,7 +144,7 @@ O padrão completo está em `docs/marca/fotos/padrao-de-imagens.md`, com o scrip
 
 ## 11. Afiliado, transparência e Anvisa
 
-- Todo link é de afiliado e isso é dito com clareza (destaque "comece aqui", rodapé do site, legendas quando couber). O preço para ela não muda.
+- Todo link é de afiliado e isso fica claro no site. O preço para ela não muda.
 - Suplemento precisa de notificação na Anvisa (RDC 843/2024). Protetor solar e cosmético importado precisam de registro. Na dúvida, não cadastrar.
 - Produto importado e muito falsificado (Laneige, Kérastase, K-beauty em geral): só loja oficial ou vendedor com nota fiscal e boa reputação.
 
@@ -152,15 +152,13 @@ O padrão completo está em `docs/marca/fotos/padrao-de-imagens.md`, com o scrip
 
 | Mayara | Caio |
 |---|---|
-| curadoria, status de cada produto, textos, Instagram, demanda | site, `products.json`, robô de preços, automações, recorte de fotos |
+| curadoria, status de cada produto, textos, revisão de design e usabilidade | site, `products.json`, robô de preços, integrações, automações, recorte de fotos |
 | aprova fotos e sugestões | sugere produtos (origem "Sugestão"), aponta problemas técnicos |
 
 Fonte da verdade da curadoria: a planilha "The 5am Club · curadoria de marcas e produtos". O que não está como "Recomendo" lá não vai para o site.
 
 ## 13. Pontos em aberto
 
-- **Desafio 21 Manhãs × post "o que você não vai ver aqui".** O plano de lançamento usa um "Desafio 21 Manhãs", e o post 3 diz que no clube "não entra desafio de 21 dias". A ideia é diferente (um é de rotina, o outro de corpo), mas a palavra é a mesma. Vale ajustar um dos dois textos antes de 05/01.
-- **Exemplo do campo `curadoria.testado` no README do site** ("testado por 21 dias pela May") contradiz a regra da seção 4. Trocar o exemplo ou deixar claro que só vale com teste real.
 - **Migração das categorias** do site para os códigos novos (seção 6).
 
 ## 14. Glossário
@@ -169,4 +167,3 @@ Fonte da verdade da curadoria: a planilha "The 5am Club · curadoria de marcas e
 - **Lista May / Sugestão / Dúvida:** de onde veio o produto.
 - **Loja oficial:** loja com selo da marca no Mercado Livre (endereço `mercadolivre.com.br/loja/<marca>`) ou na Shopee.
 - **Selo do clube:** "aprovado pelo clube", abre a ficha de curadoria.
-- **Achados das 5:** post ou mensagem diária com até 3 ofertas.

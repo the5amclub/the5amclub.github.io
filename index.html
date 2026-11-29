@@ -283,7 +283,6 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
 .f-why{background:var(--matcha);color:var(--creme);border-radius:var(--r-lg);padding:16px 18px}
 .f-why .lbl{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lima)}
 .f-why .txt{font-family:var(--hand);font-weight:600;font-size:23px;line-height:1.15;margin-top:6px}
-.f-why .tested{display:flex;align-items:center;gap:6px;font-size:13px;margin-top:8px;opacity:.9}
 .f-h{display:flex;justify-content:space-between;align-items:baseline}
 .f-h h3{font-size:19px}
 .f-h .score{font-family:var(--display);font-weight:900;font-size:26px}
@@ -590,13 +589,12 @@ function openFicha(id, push=true){
         <div class="f-why">
           <div class="lbl">${cur.por_que ? "por que entrou no clube" : "em resumo"}</div>
           <div class="txt">${esc(cur.por_que || shortSpec(it.s))}</div>
-          ${cur.testado?`<div class="tested"><svg width="12" height="12" style="color:var(--lima)"><use href="#i-spark"/></svg>${esc(cur.testado)}</div>`:""}
         </div>
         ${notas.length?`<div><div class="f-h"><h3>nota do clube</h3><span class="score">${media}<small>/5</small></span></div>
           <div class="notes">${notas.map(([k,v])=>`<div class="note">${esc(k)}${dots(v)}</div>`).join("")}</div></div>`:""}
         ${checks.length?`<div><div class="f-h"><h3>o que a gente checou</h3></div>
           <div class="checks">${checks.map(c=>`<span class="check"><svg width="12" height="12"><use href="#i-check"/></svg>${esc(c)}</span>`).join("")}</div></div>`:""}
-        ${temFicha?"":`<p class="f-soon">A ficha completa deste produto, com nota do clube e o que foi testado, está sendo escrita.</p>`}
+        ${temFicha?"":`<p class="f-soon">A ficha completa deste produto está sendo escrita.</p>`}
       </div>
     </div>
     <div class="f-buy">
