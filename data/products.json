@@ -7,7 +7,7 @@
    "cor": "rosa",
    "regras": [
     {
-     "cat": "skincare"
+     "m": "5h00"
     }
    ]
   },
@@ -27,6 +27,9 @@
    "cor": "lima",
    "regras": [
     {
+     "m": "6h00"
+    },
+    {
      "cat": "moda"
     },
     {
@@ -44,6 +47,9 @@
    "titulo": "pós-treino",
    "cor": "ceu",
    "regras": [
+    {
+     "m": "7h30"
+    },
     {
      "cat": "acessorios",
      "f": "Hidratação"
@@ -1426,7 +1432,9 @@
     "Proteção",
     "Tratamento",
     "Limpeza",
-    "Hidratação"
+    "Hidratação",
+    "Lábios",
+    "Ferramentas"
    ],
    "items": [
     {
@@ -1474,7 +1482,9 @@
      "lowest_30d": false,
      "link": "https://www.mercadolivre.com.br/up/MLBU1105752029?pdp_filters=item_id:MLB2627154114&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 20,
-     "vendidos": 1000
+     "vendidos": 1000,
+     "momento": "dia-todo",
+     "momento_2": null
     },
     {
      "n": "Medicube Deep Vitamin C 55 g",
@@ -1548,7 +1558,9 @@
       "comissao": null,
       "lowest_30d": false,
       "ref_high": 199
-     }
+     },
+     "momento": "5h00",
+     "momento_2": "dia-todo"
     },
     {
      "n": "Sallve firmador pró-colágeno 30 g",
@@ -1599,7 +1611,9 @@
      "official": true,
      "link": "https://www.mercadolivre.com.br/up/MLBU4035509252?pdp_filters=item_id:MLB4722273317&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 20,
-     "vendidos": 5
+     "vendidos": 5,
+     "momento": "5h00",
+     "momento_2": "7h30"
     },
     {
      "n": "Sallve bastão antioleosidade 15 g",
@@ -1649,7 +1663,9 @@
      "img_ml": "942532-MLU78579461192_082024",
      "link": "https://www.mercadolivre.com.br/p/MLB40002016?matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 16,
-     "vendidos": 10000
+     "vendidos": 10000,
+     "momento": "5h00",
+     "momento_2": "7h30"
     },
     {
      "n": "Kit Principia skincare pele sensível + protetor FPS 60",
@@ -1727,37 +1743,4728 @@
       "comissao": 19,
       "lowest_30d": false,
       "ref_high": 99
-     }
+     },
+     "momento": "5h00",
+     "momento_2": "dia-todo"
     },
     {
-     "n": "Protetor solar FPS 50 esportivo",
-     "s": "Resistente ao suor, toque seco",
-     "f": "Proteção"
+     "n": "ISDIN Fusion Water 5 Stars FPS 60 sem cor 50 ml",
+     "marca": "ISDIN",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Versão sem cor do Fusion Water.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1gjTGLc",
+     "link": "https://www.mercadolivre.com.br/up/MLBU1096157517?pdp_filters=item_id:MLB1945260012&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "654375-MLB110120480397_042026",
+     "price": 88.61,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 88.61
+      }
+     ],
+     "ref_high": 89
     },
     {
-     "n": "Protetor labial com FPS",
-     "s": "Pra treino ao ar livre",
-     "f": "Proteção"
+     "n": "ISDIN Fusion Water Magic Color FPS 50 50 ml",
+     "marca": "ISDIN",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Versão com cor.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "outras cores",
+     "url": "https://meli.la/1aLEbzs",
+     "link": "https://www.mercadolivre.com.br/p/MLB19745358?pdp_filters=item_id:MLB7542629480&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "705809-MLA99442043664_112025",
+     "price": 78.65,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 78.65
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/4LLKMafRAr",
+      "official": true,
+      "price": 96.81,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 96.81
+       }
+      ],
+      "ref_high": 97
+     },
+     "ref_high": 79
     },
     {
-     "n": "Gel de limpeza facial",
-     "s": "Remove suor e oleosidade sem ressecar",
-     "f": "Limpeza"
+     "n": "ISDIN Fotoprotector Invisible Stick FPS 50 10 g",
+     "marca": "ISDIN",
+     "s": "Manhã (reaplicar no treino)",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Não arde os olhos no suor: corrida, hot pilates, hot yoga.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/31Q4Fd6",
+     "link": "https://www.mercadolivre.com.br/p/MLB43534172?pdp_filters=item_id:MLB3924949655&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "601885-MLA99359144330_112025",
+     "price": 89.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 89.9
+      }
+     ],
+     "ref_high": 90
     },
     {
-     "n": "Hidratante facial oil-free",
-     "s": "Leve, não obstrui os poros",
-     "f": "Hidratação"
+     "n": "ISDIN Fusion Water Magic by Alcaraz FPS 50 50 ml",
+     "marca": "ISDIN",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Versão para esporte, não arde ao suar.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2myLhMz",
+     "link": "https://www.mercadolivre.com.br/p/MLB50026130?pdp_filters=item_id:MLB8004211006&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "895027-MLA99444545330_112025",
+     "price": 84.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 84.9
+      }
+     ],
+     "ref_high": 85
     },
     {
-     "n": "Sérum de vitamina C",
-     "s": "Antioxidante pro dia a dia",
-     "f": "Hidratação"
+     "n": "Shiseido BB for Sports FPS 50 30 ml",
+     "marca": "Shiseido",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Não arde os olhos no suor.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2hnSmRr",
+     "link": "https://www.mercadolivre.com.br/p/MLB22873369?pdp_filters=item_id:MLB3684555479&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "643660-MLA84472712285_052025",
+     "price": 300.31,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 300.31
+      }
+     ],
+     "ref_high": 301
     },
     {
-     "n": "Hidratante corporal pós-treino",
-     "s": "Absorção rápida",
-     "f": "Hidratação"
+     "n": "Pink Cheeks Protetor Facial Fluido FPS 62 30 ml",
+     "marca": "Pink Cheeks",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Tem versões com cor (tint 10 a 50).",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "outras cores",
+     "url": "https://meli.la/1MJ7Yjv",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5861649290?pdp_filters=item_id:MLB5534871965&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "971218-MLB119428459928_112026",
+     "price": 119.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 119.99
+      }
+     ],
+     "ref_high": 120
+    },
+    {
+     "n": "Pink Cheeks Pink Stick FPS 90 14 g",
+     "marca": "Pink Cheeks",
+     "s": "Manhã (reaplicar ao longo do dia)",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Várias cores (5km a 60km).",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "outras cores",
+     "url": "https://meli.la/2Bu5xhq",
+     "link": "https://www.mercadolivre.com.br/p/MLB19508990?pdp_filters=item_id:MLB3138870591&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "670373-MLA99360441966_112025",
+     "price": 98.72,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 98.72
+      }
+     ],
+     "ref_high": 99
+    },
+    {
+     "n": "Pink Cheeks Protetor Bifásico Corporal e Facial FPS 57 100 ml",
+     "marca": "Pink Cheeks",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1fipWoH",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5966013908?pdp_filters=item_id:MLB5578571041&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "882552-MLB121838584695_112026",
+     "price": 88.37,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 88.37
+      }
+     ],
+     "ref_high": 89
+    },
+    {
+     "n": "Pink Cheeks Protetor Facial Antioleosidade e Antiacne",
+     "marca": "Pink Cheeks",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1BcFmvu",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4711600406?pdp_filters=item_id:MLB7399290990&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "992319-MLB114683807696_082026",
+     "price": 106.33,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 106.33
+      }
+     ],
+     "ref_high": 107
+    },
+    {
+     "n": "Pink Cheeks Blush All In One com FPS",
+     "marca": "Pink Cheeks",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Maquiagem básica para treinar, com proteção solar.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://s.shopee.com.br/4B1uAHg4Vq",
+     "official": true,
+     "price": 75.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 75.9
+      }
+     ],
+     "store": "Shopee",
+     "img_shopee": "sg-11134201-8260y-mlm4ls8xto20d0",
+     "ref_high": 76
+    },
+    {
+     "n": "Dermage Photoage Water FPS 50 40 g",
+     "marca": "Dermage",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Não arde os olhos no suor.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2qC9KfQ",
+     "link": "https://www.mercadolivre.com.br/p/MLB19782262?pdp_filters=item_id:MLB6087516320&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "865896-MLA102457627470_122025",
+     "price": 76.41,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 76.41
+      }
+     ],
+     "ref_high": 77
+    },
+    {
+     "n": "Dermage Improve C10 sérum de vitamina C",
+     "marca": "Dermage",
+     "s": "Manhã",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Z6GNUu",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5867605409?pdp_filters=item_id:MLB7996006592&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "810073-MLB119819717988_112026",
+     "price": 99.51,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 99.51
+      }
+     ],
+     "ref_high": 100
+    },
+    {
+     "n": "Ollie Protetor em Bastão com Cor FPS 95",
+     "marca": "Ollie",
+     "s": "Manhã (cabe no bolso para reaplicar)",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Cores #10 a #50.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "outras cores",
+     "url": "https://meli.la/2jqktYx",
+     "link": "https://www.mercadolivre.com.br/p/MLB67642249?pdp_filters=item_id:MLB5401496663&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "857843-MLA110085641541_042026",
+     "price": 110.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 110.0
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/40iTxyghqp",
+      "official": true,
+      "price": 118.15,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 118.15
+       }
+      ],
+      "ref_high": 119
+     },
+     "ref_high": 110
+    },
+    {
+     "n": "Ollie Protetor em Bastão Incolor FPS 95",
+     "marca": "Ollie",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1M2w5E9",
+     "link": "https://www.mercadolivre.com.br/p/MLB66199677?pdp_filters=item_id:MLB7945100410&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "853458-MLA108186292413_032026",
+     "price": 90.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 90.99
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/3qP3lfhLBo",
+      "official": true,
+      "price": 92.65,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 92.65
+       }
+      ],
+      "ref_high": 93
+     },
+     "ref_high": 91
+    },
+    {
+     "n": "Ollie Protetor Mineral Fluido FPS 50 40 g",
+     "marca": "Ollie",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Sem fragrância.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1NT6exT",
+     "link": "https://www.mercadolivre.com.br/up/MLBU6052512356?pdp_filters=item_id:MLB8053745312&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "860871-MLB120609478036_112026",
+     "price": 99.98,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 99.98
+      }
+     ],
+     "ref_high": 100
+    },
+    {
+     "n": "Ollie Bastão 3 em 1 FPS 95 (blush, batom e sombra)",
+     "marca": "Ollie",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Opção de blush.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2mcKk39",
+     "link": "https://www.mercadolivre.com.br/p/MLB37834843?pdp_filters=item_id:MLB8066522786&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "717081-MLA113683864963_062026",
+     "price": 78.29,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 78.29
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/3g5dZMhyWn",
+      "official": true,
+      "price": 79.95,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 79.95
+       }
+      ],
+      "ref_high": 80
+     },
+     "ref_high": 79
+    },
+    {
+     "n": "Ollie Hidratante Labial FPS 50 4,5 g",
+     "marca": "Ollie",
+     "s": "Manhã e ao longo do dia",
+     "f": "Lábios",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Protetor labial.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1gw3Kgh",
+     "link": "https://www.mercadolivre.com.br/p/MLB37855312?pdp_filters=item_id:MLB3961504249&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "655585-MLA92328857098_092025",
+     "price": 33.15,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 33.15
+      }
+     ],
+     "ref_high": 34
+    },
+    {
+     "n": "Medicube Zero Pore Pad",
+     "marca": "Medicube",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2pMar36",
+     "link": "https://www.mercadolivre.com.br/p/MLB68667674?pdp_filters=item_id:MLB7166729968&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "957010-MLA110921815717_042026",
+     "price": 118.79,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 118.79
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/9fMqiP2eIr",
+      "official": true,
+      "price": 122.59,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "no Pix",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 122.59
+       }
+      ],
+      "ref_high": 123
+     },
+     "ref_high": 119
+    },
+    {
+     "n": "Medicube PDRN Pink Collagen Eye Patch",
+     "marca": "Medicube",
+     "s": "Manhã (desincha)",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1cAVSEd",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4111324245?pdp_filters=item_id:MLB6984097012&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "791926-MLB113410641933_062026",
+     "price": 299.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 299.0
+      }
+     ],
+     "ref_high": 299
+    },
+    {
+     "n": "Medicube PDRN Pink Peptide Serum",
+     "marca": "Medicube",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2tBjafS",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5875043030?pdp_filters=item_id:MLB5541086051&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "712305-MLB121773212527_112026",
+     "price": 107.1,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 107.1
+      }
+     ],
+     "ref_high": 108
+    },
+    {
+     "n": "Medicube Zero Pore One Day Cream",
+     "marca": "Medicube",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2B74Z11",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5525757107?pdp_filters=item_id:MLB5409093661&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "848558-MLB119615152719_102026",
+     "price": 170.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 170.0
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/9V3QW63Hdq",
+      "official": true,
+      "price": 125.25,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "no Pix",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 125.25
+       }
+      ],
+      "ref_high": 126
+     },
+     "ref_high": 170
+    },
+    {
+     "n": "Medicube PDRN Pink Collagen Gel Mask",
+     "marca": "Medicube",
+     "s": "Noite (máscara para dormir)",
+     "f": "Tratamento",
+     "momento": "dia-todo",
+     "momento_2": null,
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1N4TFJ6",
+     "link": "https://www.mercadolivre.com.br/p/MLB73892081?pdp_filters=item_id:MLB7166705836&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "782161-MLA113362423059_062026",
+     "price": 43.3,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 43.3
+      }
+     ],
+     "ref_high": 44
+    },
+    {
+     "n": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum FPS 50",
+     "marca": "SKIN1004",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1SzEwWV",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5414963920?pdp_filters=item_id:MLB5341568827&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "647483-MLB118842316705_102026",
+     "price": 152.6,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 152.6
+      }
+     ],
+     "ref_high": 153
+    },
+    {
+     "n": "SKIN1004 Madagascar Centella Ampoule 55 ml",
+     "marca": "SKIN1004",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/26wRoTv",
+     "link": "https://www.mercadolivre.com.br/p/MLB38519621?pdp_filters=item_id:MLB7101142940&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "751139-MLA114400521700_082026",
+     "price": 169.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 169.0
+      }
+     ],
+     "ref_high": 169
+    },
+    {
+     "n": "SKIN1004 Madagascar Centella Light Cleansing Oil 200 ml",
+     "marca": "SKIN1004",
+     "s": "Noite (tira protetor e maquiagem)",
+     "f": "Limpeza",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2GwhEMK",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3816590976?pdp_filters=item_id:MLB6297534942&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "728440-MLB107662865521_022026",
+     "price": 199.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 199.9
+      }
+     ],
+     "ref_high": 200
+    },
+    {
+     "n": "Anua Niacinamide 10% + TXA 4% Serum",
+     "marca": "Anua",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2oaHfwV",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5811111248?pdp_filters=item_id:MLB7939918936&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "828123-MLB120822852473_112026",
+     "price": 189.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 189.9
+      }
+     ],
+     "ref_high": 190
+    },
+    {
+     "n": "Biodance Bio-Collagen Real Deep Mask",
+     "marca": "Biodance",
+     "s": "Noite (máscara para dormir)",
+     "f": "Tratamento",
+     "momento": "dia-todo",
+     "momento_2": null,
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2d3dLFN",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4075097180?pdp_filters=item_id:MLB4752149009&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "701434-MLB112981045585_062026",
+     "price": 59.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 59.99
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/9Kk0Jn3uyp",
+      "official": true,
+      "price": 25.11,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 25.11
+       }
+      ],
+      "ref_high": 26
+     },
+     "ref_high": 60
+    },
+    {
+     "n": "Creamy Stick Multifuncional FPS 99",
+     "marca": "Creamy",
+     "s": "Manhã (reaplicar)",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1u6b8hn",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5797306122?pdp_filters=item_id:MLB5505899811&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "706742-MLB120469600760_112026",
+     "price": 99.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 99.99
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/AUvxhvzTc4",
+      "official": true,
+      "price": 95.0,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "no Pix",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 95.0
+       }
+      ],
+      "ref_high": 95
+     },
+     "ref_high": 100
+    },
+    {
+     "n": "Creamy Sérum Antioxidante Vitamina C",
+     "marca": "Creamy",
+     "s": "Manhã",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/26Dypsd",
+     "link": "https://www.mercadolivre.com.br/up/MLBU771784608?pdp_filters=item_id:MLB3740690689&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "936275-MLB93548787968_102025",
+     "price": 96.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 96.99
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/2gD6NXyRHf",
+      "official": true,
+      "price": 79.98,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 79.98
+       }
+      ],
+      "ref_high": 80
+     },
+     "ref_high": 97
+    },
+    {
+     "n": "Creamy Gel de Limpeza",
+     "marca": "Creamy",
+     "s": "Manhã e noite",
+     "f": "Limpeza",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1jxL7yV",
+     "link": "https://www.mercadolivre.com.br/p/MLB50914862?pdp_filters=item_id:MLB7511295570&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "889941-MLA111871906257_052026",
+     "price": 59.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 59.99
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/3qP3lgtzuu",
+      "official": true,
+      "price": 29.9,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 29.9
+       }
+      ],
+      "ref_high": 30
+     },
+     "ref_high": 60
+    },
+    {
+     "n": "Creamy Protetor Solar Watery Lotion FPS 60",
+     "marca": "Creamy",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Bz4ofe",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3817977073?pdp_filters=item_id:MLB6405188662&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "757192-MLB122191614439_112026",
+     "price": 78.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 78.9
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/3VmDN4vGas",
+      "official": true,
+      "price": 61.99,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 61.99
+       }
+      ],
+      "ref_high": 62
+     },
+     "ref_high": 79
+    },
+    {
+     "n": "Creamy Calming Cream gel-creme calmante",
+     "marca": "Creamy",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1eqQMhU",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3404171322?pdp_filters=item_id:MLB5663918742&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "993958-MLB91820439276_092025",
+     "price": 47.58,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 47.58
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/3LSnAlvtvr",
+      "official": true,
+      "price": 49.49,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 49.49
+       }
+      ],
+      "ref_high": 50
+     },
+     "ref_high": 48
+    },
+    {
+     "n": "Creamy Pore Refiner suavizador de poros",
+     "marca": "Creamy",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2VJWaPX",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3965533788?pdp_filters=item_id:MLB6756636086&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "720876-MLA110660414215_042026",
+     "price": 136.83,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 136.83
+      }
+     ],
+     "ref_high": 137
+    },
+    {
+     "n": "Creamy Retinol creme corretivo antissinais",
+     "marca": "Creamy",
+     "s": "Noite",
+     "f": "Tratamento",
+     "momento": "dia-todo",
+     "momento_2": null,
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2Xjmby2",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4460861625?pdp_filters=item_id:MLB7275002196&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "601005-MLB115248496839_072026",
+     "price": 119.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 119.99
+      }
+     ],
+     "ref_high": 120
+    },
+    {
+     "n": "Creamy Peptide Cream creme firmador",
+     "marca": "Creamy",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2d6YiDE",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4790613504?pdp_filters=item_id:MLB5081610817&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "916965-MLB114940184386_082026",
+     "price": 199.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 199.99
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/1CLCeD81W",
+      "official": true,
+      "price": 132.97,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "no Pix",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 132.97
+       }
+      ],
+      "ref_high": 133
+     },
+     "ref_high": 200
+    },
+    {
+     "n": "Sallve Protetor em Bastão com Cor Antimanchas FPS 90 15 g",
+     "marca": "Sallve",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "outras cores",
+     "url": "https://meli.la/1dsk49w",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5194378417?pdp_filters=item_id:MLB5250352479&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "839848-MLB117814483135_092026",
+     "price": 62.91,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 62.91
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/BVlOxCUgZ",
+      "official": true,
+      "price": 69.9,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 69.9
+       }
+      ],
+      "ref_high": 70
+     },
+     "ref_high": 63
+    },
+    {
+     "n": "Sallve Protetor em Bastão Muito Resistente FPS 60 15 g",
+     "marca": "Sallve",
+     "s": "Manhã (aguenta suor)",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/33xFbpD",
+     "link": "https://www.mercadolivre.com.br/up/MLBU2761849762?pdp_filters=item_id:MLB4781525880&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "658001-MLB122099226389_112026",
+     "price": 69.08,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 69.08
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/2LaFyw4FI0",
+      "official": true,
+      "price": 79.89,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 79.89
+       }
+      ],
+      "ref_high": 80
+     },
+     "ref_high": 70
+    },
+    {
+     "n": "Sallve Protetor Solar Toque Seco FPS 50",
+     "marca": "Sallve",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "outras cores",
+     "url": "https://meli.la/1XFe7c6",
+     "link": "https://www.mercadolivre.com.br/p/MLB23285219?pdp_filters=item_id:MLB3466433605&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "843569-MLA99439271932_112025",
+     "price": 55.59,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 55.59
+      }
+     ],
+     "ref_high": 56
+    },
+    {
+     "n": "Sallve Sérum Vitamina C Antioxidante",
+     "marca": "Sallve",
+     "s": "Manhã",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1m9y1Nt",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5898428342?pdp_filters=item_id:MLB7984989700&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "865849-MLA118754162128_102026",
+     "price": 66.4,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 66.4
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/2VtgBF3bx3",
+      "official": true,
+      "price": 74.79,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 74.79
+       }
+      ],
+      "ref_high": 75
+     },
+     "ref_high": 67
+    },
+    {
+     "n": "Sallve Sérum Uniformizador",
+     "marca": "Sallve",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/26xfcM3",
+     "link": "https://www.mercadolivre.com.br/p/MLB35090915?pdp_filters=item_id:MLB4781423910&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "890619-MLA114829446760_082026",
+     "price": 65.22,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 65.22
+      }
+     ],
+     "ref_high": 66
+    },
+    {
+     "n": "Sallve Creme Retexturizador Noturno Nano Retinol 30 g",
+     "marca": "Sallve",
+     "s": "Noite",
+     "f": "Tratamento",
+     "momento": "dia-todo",
+     "momento_2": null,
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Para skincare noturno.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1i2gzXp",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3244874574?pdp_filters=item_id:MLB4096654143&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "681844-MLA85464416634_062025",
+     "price": 89.88,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 89.88
+      }
+     ],
+     "ref_high": 90
+    },
+    {
+     "n": "Sallve Limpador Facial Gel-Espuma 300 ml",
+     "marca": "Sallve",
+     "s": "Manhã e noite",
+     "f": "Limpeza",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/16VZ3kd",
+     "link": "https://www.mercadolivre.com.br/p/MLB24309853?pdp_filters=item_id:MLB3473293265&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "835656-MLA87641106123_072025",
+     "price": 55.91,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 55.91
+      }
+     ],
+     "ref_high": 56
+    },
+    {
+     "n": "Principia Protetor Solar PS-01 FPS 60",
+     "marca": "Principia",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2KjLVPw",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5591491252?pdp_filters=item_id:MLB7838516228&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "909016-MLB118076642368_102026",
+     "price": 41.31,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 41.31
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/20xPaK5Vxy",
+      "official": true,
+      "price": 49.0,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 49.0
+       }
+      ],
+      "ref_high": 49
+     },
+     "ref_high": 42
+    },
+    {
+     "n": "Principia Creme Calmante Multirreparador CM-01",
+     "marca": "Principia",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2q1HDEx",
+     "link": "https://www.mercadolivre.com.br/p/MLB28364235?pdp_filters=item_id:MLB4238647818&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "761588-MLA96763548959_102025",
+     "price": 46.06,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 46.06
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/5VXHkl0qtq",
+      "official": true,
+      "price": 49.0,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 49.0
+       }
+      ],
+      "ref_high": 49
+     },
+     "ref_high": 47
+    },
+    {
+     "n": "Principia Sérum Vitamina C-10",
+     "marca": "Principia",
+     "s": "Manhã",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1kKh5yJ",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5913095064?pdp_filters=item_id:MLB7991860370&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "778462-MLB122028819765_112026",
+     "price": 28.45,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 28.45
+      }
+     ],
+     "ref_high": 29
+    },
+    {
+     "n": "Principia Sérum Niacinamida",
+     "marca": "Principia",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2SqDRcY",
+     "link": "https://www.mercadolivre.com.br/p/MLB19489040?pdp_filters=item_id:MLB5510439979&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "743512-MLA96768387527_102025",
+     "price": 29.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 29.99
+      }
+     ],
+     "ref_high": 30
+    },
+    {
+     "n": "Principia Sérum Retinol",
+     "marca": "Principia",
+     "s": "Noite",
+     "f": "Tratamento",
+     "momento": "dia-todo",
+     "momento_2": null,
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2kQmxXv",
+     "link": "https://www.mercadolivre.com.br/p/MLB19132085?pdp_filters=item_id:MLB5322005201&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "699211-MLA111040556121_042026",
+     "price": 31.33,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 31.33
+      }
+     ],
+     "ref_high": 32
+    },
+    {
+     "n": "Principia Sérum Ácido Hialurônico",
+     "marca": "Principia",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1W5e4ju",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3789869407?pdp_filters=item_id:MLB4476623889&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "734350-MLB113292398748_072026",
+     "price": 64.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 64.0
+      }
+     ],
+     "ref_high": 64
+    },
+    {
+     "n": "Neutrogena Hydro Boost Water Gel",
+     "marca": "Neutrogena",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1kYc8cu",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4975205160?pdp_filters=item_id:MLB5140433795&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "711057-MLB116773442205_082026",
+     "price": 58.7,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 58.7
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/5LDrYS1UEp",
+      "official": true,
+      "price": 48.59,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 48.59
+       }
+      ],
+      "ref_high": 49
+     },
+     "ref_high": 59
+    },
+    {
+     "n": "Neutrogena Hydro Boost Gel de Limpeza Facial",
+     "marca": "Neutrogena",
+     "s": "Manhã e noite",
+     "f": "Limpeza",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/32YWqfA",
+     "link": "https://www.mercadolivre.com.br/p/MLB62109489?pdp_filters=item_id:MLB5460419867&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "792907-MLA98216333817_112025",
+     "price": 50.17,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 50.17
+      }
+     ],
+     "ref_high": 51
+    },
+    {
+     "n": "L'Oréal Paris Solar Expertise Cloud Skin FPS 50 em bastão",
+     "marca": "L'Oréal Paris",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1JGaEVR",
+     "link": "https://www.mercadolivre.com.br/p/MLB79785292?pdp_filters=item_id:MLB7875269250&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "907986-MLA122485246747_112026",
+     "price": 68.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 68.0
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/7pvCX2ryAK",
+      "official": true,
+      "price": 94.91,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "no Pix",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 94.91
+       }
+      ],
+      "ref_high": 95
+     },
+     "ref_high": 68
+    },
+    {
+     "n": "Celimax The Vita-A Retinal Shot Tightening Booster 15 ml",
+     "marca": "Celimax",
+     "s": "Noite",
+     "f": "Tratamento",
+     "momento": "dia-todo",
+     "momento_2": null,
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1xnTCqh",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5805206239?pdp_filters=item_id:MLB7964210412&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "902323-MLB121120120769_112026",
+     "price": 95.39,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 95.39
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/7fbmKjsbVJ",
+      "official": true,
+      "price": 102.44,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "no Pix",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 102.44
+       }
+      ],
+      "ref_high": 103
+     },
+     "ref_high": 96
+    },
+    {
+     "n": "Celimax Pore + Dark Spot Brightening Cream 35 ml",
+     "marca": "Celimax",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2EbCALd",
+     "link": "https://www.mercadolivre.com.br/p/MLB48107384?pdp_filters=item_id:MLB8053419040&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "764033-MLA83445235244_042025",
+     "price": 65.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 65.0
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/7VIM8QtEqI",
+      "official": true,
+      "price": 101.32,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "no Pix",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 101.32
+       }
+      ],
+      "ref_high": 102
+     },
+     "ref_high": 65
+    },
+    {
+     "n": "Abib Collagen Eye Patch Jericho Rose Jelly",
+     "marca": "Abib",
+     "s": "Manhã (desincha)",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1FhJjJ5",
+     "link": "https://www.mercadolivre.com.br/p/MLB79419963?pdp_filters=item_id:MLB7952112074&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "852340-MLA116268443516_092026",
+     "price": 163.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 163.0
+      }
+     ],
+     "ref_high": 163
+    },
+    {
+     "n": "Abib PDRN Retinal Eye Patch",
+     "marca": "Abib",
+     "s": "Noite",
+     "f": "Tratamento",
+     "momento": "dia-todo",
+     "momento_2": null,
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2K4KqpW",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5886660570?pdp_filters=item_id:MLB7979535190&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "630697-MLB119580405278_112026",
+     "price": 164.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 164.99
+      }
+     ],
+     "ref_high": 165
+    },
+    {
+     "n": "La Roche-Posay Pure Vitamin C12 Oil Control sérum",
+     "marca": "La Roche-Posay",
+     "s": "Manhã",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1ynnprr",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3625204379?pdp_filters=item_id:MLB5971254862&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "970534-MLB121466118421_112026",
+     "price": 198.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 198.9
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/5LDrYSS1Sh",
+      "official": true,
+      "price": 210.52,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "no Pix",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 210.52
+       }
+      ],
+      "ref_high": 211
+     },
+     "ref_high": 199
+    },
+    {
+     "n": "La Roche-Posay Cicaplast Baume B5+ 40 ml",
+     "marca": "La Roche-Posay",
+     "s": "Qualquer hora (pele irritada, pós-sol)",
+     "f": "Hidratação",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2MJPdzw",
+     "link": "https://www.mercadolivre.com.br/p/MLB25904875?pdp_filters=item_id:MLB3954266250&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "906529-MLA115584916886_092026",
+     "price": 37.49,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 37.49
+      }
+     ],
+     "ref_high": 38
+    },
+    {
+     "n": "La Roche-Posay Effaclar Gel Concentrado",
+     "marca": "La Roche-Posay",
+     "s": "Manhã e noite",
+     "f": "Limpeza",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2xpzgmd",
+     "link": "https://www.mercadolivre.com.br/p/MLB2097745502?pdp_filters=item_id:MLB3460507095&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "885100-MLB119737473928_112026",
+     "price": 73.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 73.9
+      }
+     ],
+     "ref_high": 74
+    },
+    {
+     "n": "Nivea Hidratante Labial",
+     "marca": "Nivea",
+     "s": "Qualquer hora",
+     "f": "Lábios",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "outras versões",
+     "url": "https://meli.la/2ZZzMpw",
+     "link": "https://www.mercadolivre.com.br/up/MLBU1095014144?pdp_filters=item_id:MLB1528692793&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "643969-MLB79300964550_092024",
+     "price": 20.59,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 20.59
+      }
+     ],
+     "ref_high": 21
+    },
+    {
+     "n": "CeraVe Gel de Limpeza para Pele Oleosa",
+     "marca": "CeraVe",
+     "s": "Manhã e noite",
+     "f": "Limpeza",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1QjXNWv",
+     "link": "https://www.mercadolivre.com.br/p/MLB19913464?pdp_filters=item_id:MLB3179161295&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "677173-MLA114680319178_082026",
+     "price": 42.73,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 42.73
+      }
+     ],
+     "ref_high": 43
+    },
+    {
+     "n": "CeraVe Hidratante Facial HA Water Gel",
+     "marca": "CeraVe",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1f1YH37",
+     "link": "https://www.mercadolivre.com.br/p/MLB69963190?pdp_filters=item_id:MLB5601058779&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "727583-MLA113099179051_062026",
+     "price": 66.59,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 66.59
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/7pvCX3IVOC",
+      "official": true,
+      "price": 76.0,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "no Pix",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 76.0
+       }
+      ],
+      "ref_high": 76
+     },
+     "ref_high": 67
+    },
+    {
+     "n": "CeraVe Oil Control Loção Facial Hidratante",
+     "marca": "CeraVe",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://s.shopee.com.br/7fbmKkJ8jB",
+     "official": true,
+     "price": 112.1,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "no Pix",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 112.1
+      }
+     ],
+     "store": "Shopee",
+     "img_shopee": "sg-11134201-8258r-mr7mjpx3t0qudf",
+     "ref_high": 113
+    },
+    {
+     "n": "Beauty of Joseon Relief Sun Rice + Probiotics FPS 50",
+     "marca": "Beauty of Joseon",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1touCS1",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5154592354?pdp_filters=item_id:MLB5208947591&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "951206-MLB117472066147_092026",
+     "price": 241.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 241.0
+      }
+     ],
+     "ref_high": 241
+    },
+    {
+     "n": "COSRX Advanced Snail 96 Mucin Power Essence 100 ml",
+     "marca": "COSRX",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/33QS9dU",
+     "link": "https://www.mercadolivre.com.br/p/MLB40332326?pdp_filters=item_id:MLB7940259780&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "977091-MLA107540775900_032026",
+     "price": 250.79,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 250.79
+      }
+     ],
+     "ref_high": 251
+    },
+    {
+     "n": "Laneige Lip Sleeping Mask 20 g",
+     "marca": "Laneige",
+     "s": "Noite",
+     "f": "Lábios",
+     "momento": "dia-todo",
+     "momento_2": "5h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1FFMwhy",
+     "link": "https://www.mercadolivre.com.br/p/MLB28691642?pdp_filters=item_id:MLB6616204780&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "904935-MLA91556475717_092025",
+     "price": 49.37,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 49.37
+      }
+     ],
+     "ref_high": 50
+    },
+    {
+     "n": "Garnier Uniform & Matte Gel Creme Hidratante Hialurônico Toque Seco 85 g",
+     "marca": "Garnier",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1zf2CHm",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4345284072?pdp_filters=item_id:MLB4903201741&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "779676-MLB114655983095_072026",
+     "price": 42.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 42.9
+      }
+     ],
+     "ref_high": 43
+    },
+    {
+     "n": "Garnier Uniform & Matte Hidratante Facial Antimanchas Vitamina C Toque Seco 85 g",
+     "marca": "Garnier",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Sv5gPN",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3246900270?pdp_filters=item_id:MLB5442713486&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "620777-MLB89540204353_082025",
+     "price": 42.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 42.9
+      }
+     ],
+     "ref_high": 43
+    },
+    {
+     "n": "Garnier Hidratante Facial Antiacne Salicílico Toque Seco 85 g",
+     "marca": "Garnier",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/32aZXbx",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3284868923?pdp_filters=item_id:MLB5491244318&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "834624-MLB89675348792_082025",
+     "price": 34.97,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 34.97
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/7VIM8RJm4A",
+      "official": true,
+      "price": 27.9,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 27.9
+       }
+      ],
+      "ref_high": 28
+     },
+     "ref_high": 35
+    },
+    {
+     "n": "Garnier Hidratante Facial Antissinais Colágeno Toque Seco",
+     "marca": "Garnier",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2MygpzB",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3958585861?pdp_filters=item_id:MLB6766142306&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "827496-MLB114665255316_082026",
+     "price": 54.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 54.9
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/7Kyvw8KPP9",
+      "official": true,
+      "price": 34.9,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 34.9
+       }
+      ],
+      "ref_high": 35
+     },
+     "ref_high": 55
+    },
+    {
+     "n": "Hidrabene Stick Multifuncional Cotton Soft FPS 90 20 g",
+     "marca": "Hidrabene",
+     "s": "Manhã (reaplicar no treino)",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "May: é o stick multifuncional Cotton Soft FPS 90.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2CbRw1R",
+     "link": "https://www.mercadolivre.com.br/p/MLB2124322529?pdp_filters=item_id:MLB5568396159&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "852924-MLB121821425887_112026",
+     "price": 99.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 99.9
+      }
+     ],
+     "ref_high": 100
+    },
+    {
+     "n": "Alva Lip Balm Good Mood",
+     "marca": "Alva",
+     "s": "Qualquer hora",
+     "f": "Lábios",
+     "momento": "dia-todo",
+     "momento_2": "5h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/14d8LAg",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4194345273?pdp_filters=item_id:MLB4841929769&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "906967-MLB112858616572_072026",
+     "price": 34.93,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 34.93
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/2qWWZrkCYh",
+      "official": true,
+      "price": 34.93,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 34.93
+       }
+      ],
+      "ref_high": 35
+     },
+     "ref_high": 35
+    },
+    {
+     "n": "Carmed Hidratante Labial",
+     "marca": "Carmed",
+     "s": "Qualquer hora",
+     "f": "Lábios",
+     "momento": "dia-todo",
+     "momento_2": "5h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "outras versões",
+     "url": "https://s.shopee.com.br/50b19qbxA8",
+     "official": true,
+     "price": 9.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 9.9
+      }
+     ],
+     "store": "Shopee",
+     "img_shopee": "sg-11134201-82632-mlf1sf6gbgg027",
+     "ref_high": 10
+    },
+    {
+     "n": "Bioré Make Up Remover Óleo Demaquilante 150 ml",
+     "marca": "Bioré",
+     "s": "Noite (tira protetor e maquiagem)",
+     "f": "Limpeza",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Pedido da May (29/11).",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2a7KSrU",
+     "link": "https://www.mercadolivre.com.br/p/MLB19675670?pdp_filters=item_id:MLB7853999696&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "853956-MLB74245622207_012024",
+     "price": 98.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 98.0
+      }
+     ],
+     "ref_high": 98
+    },
+    {
+     "n": "Hada Labo Gokujyun Oil Cleansing 200 ml",
+     "marca": "Hada Labo",
+     "s": "Noite (tira protetor e maquiagem)",
+     "f": "Limpeza",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Pedido da May (29/11).",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1uyRrDu",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3758465355?pdp_filters=item_id:MLB6210314176&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "844784-MLB115888606301_082026",
+     "price": 65.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 65.99
+      }
+     ],
+     "ref_high": 66
+    },
+    {
+     "n": "Bioré UV Aqua Rich Watery Essence FPS 50 50 g",
+     "marca": "Bioré",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Pedido da May (29/11).",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1RVzmEE",
+     "link": "https://www.mercadolivre.com.br/p/MLB26894445?pdp_filters=item_id:MLB7758715372&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "718652-MLA117542685721_092026",
+     "price": 43.12,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 43.12
+      }
+     ],
+     "ref_high": 44
+    },
+    {
+     "n": "Avène Cicalfate+ Creme Reparador 40 ml",
+     "marca": "Avène",
+     "s": "Qualquer hora (pele irritada, pós-sol)",
+     "f": "Hidratação",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Pedido da May (29/11).",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2b9bkiq",
+     "link": "https://www.mercadolivre.com.br/p/MLB25575456?pdp_filters=item_id:MLB4914149280&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "997088-MLA108747484500_032026",
+     "price": 62.48,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 62.48
+      }
+     ],
+     "ref_high": 63
+    },
+    {
+     "n": "Eucerin Aquaphor Pomada Reparadora 50 ml",
+     "marca": "Eucerin",
+     "s": "Qualquer hora (lábios, cutícula, pele ressecada)",
+     "f": "Hidratação",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Pedido da May (29/11).",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Ybr3S3",
+     "link": "https://www.mercadolivre.com.br/up/MLBU739357369?pdp_filters=item_id:MLB1945951350&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "861600-MLB121465654453_112026",
+     "price": 59.75,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 59.75
+      }
+     ],
+     "ref_high": 60
+    }
+   ]
+  },
+  {
+   "id": "corpo-cabelo",
+   "title": "Corpo e cabelo",
+   "sub": "Banho, cabelo e corpo para o pós-treino e o dia todo.",
+   "icon": "i-corpo",
+   "filters": [
+    "Todos",
+    "Cabelo",
+    "Corpo"
+   ],
+   "items": [
+    {
+     "n": "Narte Óleo Capilar Reparador de Pontas",
+     "marca": "Narte",
+     "s": "Depois do banho",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1PZ6LGt",
+     "link": "https://www.mercadolivre.com.br/p/MLB66823283?pdp_filters=item_id:MLB6545206998&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "993605-MLA109028920159_032026",
+     "price": 74.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 74.9
+      }
+     ],
+     "ref_high": 75
+    },
+    {
+     "n": "Kérastase Elixir Ultime L'Huile Originale",
+     "marca": "Kérastase",
+     "s": "Depois do banho",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2VVUFZA",
+     "link": "https://www.mercadolivre.com.br/up/MLBU2358771084?pdp_filters=item_id:MLB3834999061&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "826553-MLB82085107170_022025",
+     "price": 250.85,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 250.85
+      }
+     ],
+     "ref_high": 251
+    },
+    {
+     "n": "Braé Revival Óleo Gorgeous",
+     "marca": "Braé",
+     "s": "Depois do banho",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Incluir leave-in e óleo.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1u6dvSv",
+     "link": "https://www.mercadolivre.com.br/up/MLBU1731507879?pdp_filters=item_id:MLB3528417735&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "806930-MLB118933302353_102026",
+     "price": 73.22,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 73.22
+      }
+     ],
+     "ref_high": 74
+    },
+    {
+     "n": "Elseve Óleo Extraordinário Finalizador",
+     "marca": "Elseve (L'Oréal Paris)",
+     "s": "Depois do banho",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/18EEvai",
+     "link": "https://www.mercadolivre.com.br/up/MLBU1095007560?pdp_filters=item_id:MLB1510312498&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "645939-MLB113673509589_062026",
+     "price": 35.72,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 35.72
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/5AuRM9bJpB",
+      "official": true,
+      "price": 36.99,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 36.99
+       }
+      ],
+      "ref_high": 37
+     },
+     "ref_high": 36
+    },
+    {
+     "n": "L'Oréal Professionnel Absolut Repair Óleo 10 em 1 90 ml",
+     "marca": "L'Oréal Professionnel",
+     "s": "Depois do banho",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2aVfyuw",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5715629663?pdp_filters=item_id:MLB5492399633&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "676538-MLA99900426861_112025",
+     "price": 147.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 147.0
+      }
+     ],
+     "ref_high": 147
+    },
+    {
+     "n": "Elseve Sérum Leave-in Liso dos Sonhos",
+     "marca": "Elseve (L'Oréal Paris)",
+     "s": "Antes do secador",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://s.shopee.com.br/4fyAlEdDq6",
+     "official": true,
+     "price": 36.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 36.9
+      }
+     ],
+     "store": "Shopee",
+     "img_shopee": "br-11134207-820mb-mpmibpetiygy23",
+     "ref_high": 37
+    },
+    {
+     "n": "Dove Óleo + Sérum Bifásico Bond Intense Repair 110 ml",
+     "marca": "Dove",
+     "s": "Depois do banho",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2jcwYki",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5965547895?pdp_filters=item_id:MLB5599118421&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "686736-MLA99936158651_112025",
+     "price": 24.25,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 24.25
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/4qHaxXcaV9",
+      "official": true,
+      "price": 34.25,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 34.25
+       }
+      ],
+      "ref_high": 35
+     },
+     "ref_high": 25
+    },
+    {
+     "n": "Hidratei Spray Leave-in Multifuncional 250 ml",
+     "marca": "Hidratei",
+     "s": "Depois do banho",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1CEQ5Fn",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4102872453?pdp_filters=item_id:MLB4786439427&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "634437-MLB118054196149_092026",
+     "price": 99.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 99.99
+      }
+     ],
+     "ref_high": 100
+    },
+    {
+     "n": "Hidratei Óleo Multifuncional",
+     "marca": "Hidratei",
+     "s": "Depois do banho",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1jd3poJ",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4103133011?pdp_filters=item_id:MLB6978189232&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "606921-MLB116812466620_092026",
+     "price": 49.41,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 49.41
+      }
+     ],
+     "ref_high": 50
+    },
+    {
+     "n": "Hidratei Cera Antifrizz 12 g",
+     "marca": "Hidratei",
+     "s": "Antes do treino",
+     "f": "Cabelo",
+     "momento": "6h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Kac12C",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5977085604?pdp_filters=item_id:MLB5582635553&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "781795-MLA96156810490_102025",
+     "price": 83.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 83.9
+      }
+     ],
+     "ref_high": 84
+    },
+    {
+     "n": "Wella Professionals Oil Reflections Óleo 100 ml",
+     "marca": "Wella",
+     "s": "Depois do banho",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1FmyHsG",
+     "link": "https://www.mercadolivre.com.br/p/MLB20615204?pdp_filters=item_id:MLB5569051931&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "936557-MLA99845393443_112025",
+     "price": 121.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 121.0
+      }
+     ],
+     "ref_high": 121
+    },
+    {
+     "n": "Truss Uso Obrigatório 260 ml",
+     "marca": "Truss",
+     "s": "Depois do banho",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Incluir os dois.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1aRvLL3",
+     "link": "https://www.mercadolivre.com.br/up/MLBU1981457491?pdp_filters=item_id:MLB3897903816&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "664778-MLB71041674380_082023",
+     "price": 149.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 149.9
+      }
+     ],
+     "ref_high": 150
+    },
+    {
+     "n": "Truss Night Spa",
+     "marca": "Truss",
+     "s": "Noite",
+     "f": "Cabelo",
+     "momento": "dia-todo",
+     "momento_2": null,
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Incluir os dois.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2YW47TU",
+     "link": "https://www.mercadolivre.com.br/p/MLB78801744?pdp_filters=item_id:MLB5315357107&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "999257-MLA115600697352_092026",
+     "price": 108.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 108.99
+      }
+     ],
+     "ref_high": 109
+    },
+    {
+     "n": "Pink Cheeks Cera para Cabelo by Manu Cit 13,5 g",
+     "marca": "Pink Cheeks",
+     "s": "Antes do treino",
+     "f": "Cabelo",
+     "momento": "6h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1dLanPH",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4681824571?pdp_filters=item_id:MLB7398313820&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "693468-MLB116039630689_082026",
+     "price": 83.53,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 83.53
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/7pvCX3VZCX",
+      "official": true,
+      "price": 90.12,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 90.12
+       }
+      ],
+      "ref_high": 91
+     },
+     "ref_high": 84
+    },
+    {
+     "n": "Pink Cheeks Leave-in Anti Shock Pré-Treino 120 ml",
+     "marca": "Pink Cheeks",
+     "s": "Antes do treino",
+     "f": "Cabelo",
+     "momento": "6h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/16GK1S9",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4710537530?pdp_filters=item_id:MLB7398519212&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "924451-MLB115008109842_082026",
+     "price": 68.33,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 68.33
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/7Kyvw8XTDS",
+      "official": true,
+      "price": 67.43,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 67.43
+       }
+      ],
+      "ref_high": 68
+     },
+     "ref_high": 69
+    },
+    {
+     "n": "Pink Cheeks Shampoo em Pó 3 em 1 50 g",
+     "marca": "Pink Cheeks",
+     "s": "Depois do treino, sem lavar",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1ePLkM5",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4710408604?pdp_filters=item_id:MLB5047771625&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "618014-MLB114676637398_082026",
+     "price": 53.13,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 53.13
+      }
+     ],
+     "ref_high": 54
+    },
+    {
+     "n": "Ricca Shampoo a Seco Pós-Treino 150 ml",
+     "marca": "Ricca",
+     "s": "Depois do treino, sem lavar",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2KR57KC",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3966729772?pdp_filters=item_id:MLB6760504156&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "611550-MLA109459906399_032026",
+     "price": 33.29,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 33.29
+      }
+     ],
+     "ref_high": 34
+    },
+    {
+     "n": "Batiste Shampoo a Seco 200 ml",
+     "marca": "Batiste",
+     "s": "Depois do treino, sem lavar",
+     "f": "Cabelo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1ehRP6k",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4354679386?pdp_filters=item_id:MLB4907555887&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "611666-MLB114709506805_072026",
+     "price": 61.72,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 61.72
+      }
+     ],
+     "ref_high": 62
+    },
+    {
+     "n": "Cetaphil Loção Hidratante Corpo e Rosto 473 ml",
+     "marca": "Cetaphil",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/24W7RM4",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4016209685?pdp_filters=item_id:MLB4719520725&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "985850-MLB112395365523_052026",
+     "price": 109.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 109.9
+      }
+     ],
+     "ref_high": 110
+    },
+    {
+     "n": "CeraVe Loção Hidratante Corporal 473 ml",
+     "marca": "CeraVe",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2pRH7qj",
+     "link": "https://www.mercadolivre.com.br/p/MLB21361292?pdp_filters=item_id:MLB3269837602&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "930930-MLA118355221530_102026",
+     "price": 87.66,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 87.66
+      }
+     ],
+     "ref_high": 88
+    },
+    {
+     "n": "Neutrogena Norwegian Repara & Hidrata creme",
+     "marca": "Neutrogena",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1WsEwEy",
+     "link": "https://www.mercadolivre.com.br/up/MLBU1980824142?pdp_filters=item_id:MLB3661207699&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "615493-MLB122314894385_112026",
+     "price": 54.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 54.0
+      }
+     ],
+     "ref_high": 54
+    },
+    {
+     "n": "Neutrogena Norwegian Loção Intensiva Hidratante",
+     "marca": "Neutrogena",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/27F4yQS",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3404540029?pdp_filters=item_id:MLB4195057541&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "928704-MLB91470581238_092025",
+     "price": 89.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 89.99
+      }
+     ],
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/7VIM8RWpsV",
+      "official": true,
+      "price": 83.9,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "no Pix",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T18:21:52Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T18:21:52Z",
+        "p": 83.9
+       }
+      ],
+      "ref_high": 84
+     },
+     "ref_high": 90
+    },
+    {
+     "n": "Dove Dermo Renovador Niacinamida Sérum Corporal",
+     "marca": "Dove",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/21h3k3w",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3690344728?pdp_filters=item_id:MLB6073809538&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "996646-MLB101280192276_122025",
+     "price": 39.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 39.9
+      }
+     ],
+     "ref_high": 40
+    },
+    {
+     "n": "Dove Óleo de Banho Hidratação Intensa",
+     "marca": "Dove",
+     "s": "No banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2gGcLBu",
+     "link": "https://www.mercadolivre.com.br/p/MLB47289160?pdp_filters=item_id:MLB5448091273&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "988069-MLA119662065580_112026",
+     "price": 33.66,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 33.66
+      }
+     ],
+     "ref_high": 34
+    },
+    {
+     "n": "Alva Lâmina Depilatória Good Mood",
+     "marca": "Alva",
+     "s": "No banho",
+     "f": "Corpo",
+     "momento": "dia-todo",
+     "momento_2": null,
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Kw4W41",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5833510724?pdp_filters=item_id:MLB7952243228&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "736848-MLB120953571923_112026",
+     "price": 49.4,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 49.4
+      }
+     ],
+     "ref_high": 50
+    },
+    {
+     "n": "Gillette Venus aparelho de depilação",
+     "marca": "Gillette Venus",
+     "s": "No banho",
+     "f": "Corpo",
+     "momento": "dia-todo",
+     "momento_2": null,
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1szLHyr",
+     "link": "https://www.mercadolivre.com.br/p/MLB16525011?pdp_filters=item_id:MLB5582804073&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "834693-MLA118072730385_092026",
+     "price": 51.47,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 51.47
+      }
+     ],
+     "ref_high": 52
+    },
+    {
+     "n": "Secret Clinical Antitranspirante em Gel Lavanda",
+     "marca": "Secret",
+     "s": "Noite (fórmula clínica rende mais aplicada à noite)",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1viQuip",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4786203143?pdp_filters=item_id:MLB5087748271&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "882807-MLB116379058277_082026",
+     "price": 41.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 41.9
+      }
+     ],
+     "ref_high": 42
+    },
+    {
+     "n": "Herbíssimo Desodorante em Creme 55 g",
+     "marca": "Herbíssimo",
+     "s": "Manhã",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "outras fragrâncias",
+     "url": "https://meli.la/2fwefyG",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5319326883?pdp_filters=item_id:MLB7730505932&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "668791-MLB118520107535_092026",
+     "price": 19.97,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 19.97
+      }
+     ],
+     "ref_high": 20
+    },
+    {
+     "n": "Nivea Derma Control Restaura antitranspirante roll-on",
+     "marca": "Nivea",
+     "s": "Manhã",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/23kuuvX",
+     "link": "https://www.mercadolivre.com.br/p/MLB53153008?pdp_filters=item_id:MLB7377418622&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "754053-MLA99918858263_112025",
+     "price": 22.12,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 22.12
+      }
+     ],
+     "ref_high": 23
+    },
+    {
+     "n": "Perspirex Strong antitranspirante roll-on 20 ml",
+     "marca": "Perspirex",
+     "s": "Noite (aplicar antes de dormir)",
+     "f": "Corpo",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1K95oqS",
+     "link": "https://www.mercadolivre.com.br/p/MLB17018491?pdp_filters=item_id:MLB8061122834&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "604208-MLA118245811634_102026",
+     "price": 30.92,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 30.92
+      }
+     ],
+     "ref_high": 31
+    },
+    {
+     "n": "Alva Crystal Stick desodorante 120 g",
+     "marca": "Alva",
+     "s": "Manhã",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2Ct4LAR",
+     "link": "https://www.mercadolivre.com.br/up/MLBU1462960865?pdp_filters=item_id:MLB4084171338&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "708758-MLB72019616969_092023",
+     "price": 85.5,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 85.5
+      }
+     ],
+     "ref_high": 86
+    },
+    {
+     "n": "Rexona Clinical Antitranspirante em Creme Classic 58 g",
+     "marca": "Rexona",
+     "s": "Noite (fórmula clínica rende mais aplicada à noite)",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2btcLjn",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5670452921?pdp_filters=item_id:MLB7896514752&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "684877-MLA117833306834_102026",
+     "price": 35.88,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 35.88
+      }
+     ],
+     "ref_high": 36
+    },
+    {
+     "n": "Bloom Body BR Body Splash 200 ml",
+     "marca": "Bloom Body BR",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "outras fragrâncias",
+     "url": "https://meli.la/25U4rCr",
+     "link": "https://www.mercadolivre.com.br/p/MLB67451154?pdp_filters=item_id:MLB4606673099&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "807658-MLA109039568640_032026",
+     "price": 30.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 30.9
+      }
+     ],
+     "ref_high": 31
+    },
+    {
+     "n": "Aura Beauty Body Splash 200 ml (by Jade Picon)",
+     "marca": "Aura Beauty",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2Kg78GG",
+     "link": "https://www.mercadolivre.com.br/p/MLB43498620?pdp_filters=item_id:MLB4249894307&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "848215-MLA112893547421_062026",
+     "price": 59.98,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 59.98
+      }
+     ],
+     "ref_high": 60
+    },
+    {
+     "n": "Noma Body Splash",
+     "marca": "Noma",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2bsE3ho",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3766037037?pdp_filters=item_id:MLB4458320187&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "775500-MLB106420698727_022026",
+     "price": 35.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 35.9
+      }
+     ],
+     "ref_high": 36
+    },
+    {
+     "n": "Braé Body Splash",
+     "marca": "Braé",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2B5oRtP",
+     "link": "https://www.mercadolivre.com.br/p/MLB69249635?pdp_filters=item_id:MLB5095238007&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "945011-MLA111292590555_052026",
+     "price": 39.17,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 39.17
+      }
+     ],
+     "ref_high": 40
+    },
+    {
+     "n": "Spoiler Body Splash 200 ml (by Viih Tube)",
+     "marca": "Spoiler",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1e3EgWA",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3593467370?pdp_filters=item_id:MLB5954853980&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "933911-MLB98985516409_112025",
+     "price": 109.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 109.9
+      }
+     ],
+     "ref_high": 110
+    },
+    {
+     "n": "Beleza Brasileira Barriguinha Cream",
+     "marca": "Beleza Brasileira",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2STB4AY",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5214674899?pdp_filters=item_id:MLB5261787771&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "886867-MLB117925159543_092026",
+     "price": 150.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 150.0
+      }
+     ],
+     "ref_high": 150
+    },
+    {
+     "n": "Beleza Brasileira Bumbum Cream",
+     "marca": "Beleza Brasileira",
+     "s": "Depois do banho",
+     "f": "Corpo",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1EX78P9",
+     "link": "https://www.mercadolivre.com.br/p/MLB67588293?pdp_filters=item_id:MLB7826967388&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "886720-MLA110032899193_042026",
+     "price": 79.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T18:21:52Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T18:21:52Z",
+       "p": 79.9
+      }
+     ],
+     "ref_high": 80
     }
    ]
   },

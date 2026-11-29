@@ -125,6 +125,11 @@ def check_catalog():
                 warn(f"{n}: tem histórico mas não tem ref_high (faixa de preço não aparece)")
     for m in d.get("manha", []):
         for r in m.get("regras", []):
+            if r.get("m"):
+                if r["m"] not in ("5h00", "5h20", "6h00", "7h30", "dia-todo"):
+                    err(f"manhã {m.get('hora')}: momento '{r['m']}' não existe")
+                if not r.get("cat"):
+                    continue
             if r.get("cat") not in ids:
                 err(f"manhã {m.get('hora')}: categoria '{r.get('cat')}' não existe")
             else:

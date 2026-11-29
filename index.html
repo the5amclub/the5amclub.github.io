@@ -318,6 +318,7 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
     <symbol id="i-acc" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20c0-8 6-14 14-14s14 6 14 14"/><path d="M10 20v6a14 14 0 0 0 28 0v-6"/><path d="M10 26h28"/></g></symbol>
     <symbol id="i-tech" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="13" width="22" height="22" rx="6"/><path d="M18 13l2-8h8l2 8M18 35l2 8h8l2-8M19 25h3l2-4 2 7 2-3h2"/></g></symbol>
     <symbol id="i-roupa" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 6l-11 7 5 8 4-2v23h18V19l4 2 5-8-11-7c-1 4-4 6-7 6s-6-2-7-6z"/></g></symbol>
+    <symbol id="i-corpo" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6h8M24 6v6M18 12h12v6"/><rect x="14" y="18" width="20" height="25" rx="6"/><path d="M19 28h10"/></g></symbol>
     <symbol id="i-skin" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5c7 9 12 16 12 23a12 12 0 0 1-24 0c0-7 5-14 12-23z"/><path d="M18 29a6 6 0 0 0 6 6"/></g></symbol>
   </defs>
 </svg>
@@ -327,6 +328,7 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
     <a href="#topo" class="logo" aria-label="The 5am Club, início"><i>the</i><b>5am</b><svg class="sun" viewBox="0 0 100 62" style="color:var(--sunrise)"><use href="#i-sun"/></svg><b>club</b></a>
     <ul>
       <li><a href="#skincare">Skincare</a></li>
+      <li><a href="#corpo-cabelo">Corpo e cabelo</a></li>
       <li><a href="#moda">Moda fit</a></li>
       <li><a href="#suplementos">Suplementos</a></li>
       <li><a href="#equipamentos">Equipamentos</a></li>
@@ -369,6 +371,7 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
     <p class="search-info" id="buscaInfo" role="status" aria-live="polite"></p>
     <nav class="rail" aria-label="Categorias">
       <a class="cat" href="#skincare"><span class="c bg-rosa"><svg><use href="#i-skin"/></svg></span>skincare</a>
+      <a class="cat" href="#corpo-cabelo"><span class="c bg-ceu"><svg><use href="#i-corpo"/></svg></span>corpo e cabelo</a>
       <a class="cat" href="#moda"><span class="c bg-lima"><svg><use href="#i-roupa"/></svg></span>moda fit</a>
       <a class="cat" href="#suplementos"><span class="c bg-ceu"><svg><use href="#i-sup"/></svg></span>suplementos</a>
       <a class="cat" href="#equipamentos"><span class="c bg-sunrise"><svg><use href="#i-eq"/></svg></span>equipamentos</a>
@@ -417,7 +420,7 @@ const brl0 = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maxi
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const slug = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const COLORS = {rosa:"var(--rosa)", sunrise:"var(--sunrise)", lima:"var(--lima)", ceu:"var(--ceu)"};
-const CAT_COLOR = {skincare:"var(--rosa)", moda:"var(--lima)", suplementos:"var(--ceu)", equipamentos:"var(--sunrise)", acessorios:"var(--ceu)"};
+const CAT_COLOR = {skincare:"var(--rosa)", "corpo-cabelo":"var(--ceu)", moda:"var(--lima)", suplementos:"var(--ceu)", equipamentos:"var(--sunrise)", acessorios:"var(--ceu)"};
 const ITEMS = {};   // id -> {it, cat}
 let sealN = 0;
 
@@ -618,8 +621,11 @@ document.addEventListener("click", e=>{ const b = e.target.closest("[data-ficha]
 function momentItems(m, CATS){
   const out = [];
   for(const r of (m.regras||[])){
-    const c = CATS.find(x=>x.id===r.cat); if(!c) continue;
-    for(const it of c.items) if(it.url && (!r.f || it.f===r.f) && !out.some(o=>o.it===it)) out.push({it, cat:c});
+    // regra por momento do dia ({"m":"5h00"}): pega o momento principal de qualquer categoria
+    for(const c of CATS){
+      if(r.cat && c.id!==r.cat) continue;
+      for(const it of c.items) if(it.url && (!r.f || it.f===r.f) && (!r.m || it.momento===r.m) && !out.some(o=>o.it===it)) out.push({it, cat:c});
+    }
   }
   return out;
 }
@@ -637,7 +643,7 @@ function renderManha(MANHA, CATS){
     times.querySelectorAll(".tc").forEach(b=>b.setAttribute("aria-pressed", b.dataset.m==i));
     const m = MANHA[i], list = lists[i];
     box.innerHTML = `<div class="moment-head"><p><b>${esc(m.hora)}</b> · ${esc(m.titulo)}</p><span class="hand">${list.length} ${list.length===1?"aprovado":"aprovados"}</span></div>
-      <div class="grid">${list.map(x=>card(x.it, x.cat)).join("")}</div>`;
+      <div class="grid">${list.slice().sort((a,b)=>score(b.it)-score(a.it)).slice(0,8).map(x=>card(x.it, x.cat)).join("")}</div>`;
   }
   times.addEventListener("click", e=>{ const b = e.target.closest(".tc"); if(b) pick(+b.dataset.m); });
   pick(0);
