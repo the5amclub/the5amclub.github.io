@@ -120,7 +120,30 @@
      "official": true,
      "pix_price": null,
      "lowest_30d": false,
-     "link": "https://www.mercadolivre.com.br/up/MLBU3054902346?pdp_filters=item_id:MLB3994461287&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU3054902346?pdp_filters=item_id:MLB3994461287&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 12,
+     "vendidos": 10000,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/4fyAXWqbCC",
+      "official": true,
+      "price": 292.6,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T15:04:15Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 292.6
+       }
+      ],
+      "vendidos": 5000,
+      "comissao": 13
+     }
     },
     {
      "n": "Whey Adaptogen Tasty 3W 912 g · Brigadeiro",
@@ -165,7 +188,9 @@
      "lowest_30d": false,
      "img_ml": "756341-MLA99964932045_112025",
      "official": true,
-     "link": "https://www.mercadolivre.com.br/p/MLB53586075?pdp_filters=item_id:MLB4487302227&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB53586075?pdp_filters=item_id:MLB4487302227&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 12,
+     "vendidos": 1000
     },
     {
      "n": "Whey JoyPro Shark Pro 900 g · Brigadeiro",
@@ -209,7 +234,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "957634-MLA105967054178_022026",
-     "link": "https://www.mercadolivre.com.br/p/MLB65263900?pdp_filters=item_id:MLB8041718308&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB65263900?pdp_filters=item_id:MLB8041718308&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 12,
+     "vendidos": 1000
     },
     {
      "n": "Caffeine Army Supercoffee Língua de Gato 220 g",
@@ -254,7 +281,30 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "650348-MLA99505729600_112025",
-     "link": "https://www.mercadolivre.com.br/p/MLB42563317?pdp_filters=item_id:MLB5342811416&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB42563317?pdp_filters=item_id:MLB5342811416&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 12,
+     "vendidos": 10000,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/4qHajppxrF",
+      "official": true,
+      "price": 140.51,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T15:04:15Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 140.51
+       }
+      ],
+      "vendidos": 448,
+      "comissao": null
+     }
     },
     {
      "n": "Kit Creatina Gummy My Fit (2 potes)",
@@ -299,7 +349,9 @@
      "lowest_30d": false,
      "img_ml": "652217-MLA117087009027_092026",
      "official": true,
-     "link": "https://www.mercadolivre.com.br/p/MLB78842938?pdp_filters=item_id:MLB7612043898&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB78842938?pdp_filters=item_id:MLB7612043898&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 20,
+     "vendidos": 100
     },
     {
      "n": "Whey isolado 900 g",
@@ -347,7 +399,9 @@
      "pix_price": null,
      "event": null,
      "available": true,
-     "lowest_30d": false
+     "lowest_30d": false,
+     "comissao": null,
+     "vendidos": 60000
     },
     {
      "n": "Pré-treino",
@@ -421,7 +475,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "649012-MLB114771724993_072026",
-     "link": "https://produto.mercadolivre.com.br/MLB-4307047663-_JM?matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://produto.mercadolivre.com.br/MLB-4307047663-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 24,
+     "vendidos": 10000
     },
     {
      "n": "Kit 6 pares de meias Lupo cano curto",
@@ -466,7 +522,30 @@
      "lowest_30d": false,
      "img_ml": "866079-MLB72528733758_102023",
      "official": true,
-     "link": "https://produto.mercadolivre.com.br/MLB-1895593540-_JM?matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://produto.mercadolivre.com.br/MLB-1895593540-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 250000,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/3B9MklwJEt",
+      "official": true,
+      "price": 56.83,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T15:04:15Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 56.83
+       }
+      ],
+      "vendidos": 10000,
+      "comissao": 12
+     }
     },
     {
      "n": "Tênis adidas Adizero Drive RC feminino",
@@ -511,7 +590,30 @@
      "lowest_30d": false,
      "img_ml": "738239-MLB108435633107_032026",
      "official": true,
-     "link": "https://produto.mercadolivre.com.br/MLB-5724907678-_JM?matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://produto.mercadolivre.com.br/MLB-5724907678-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 23,
+     "vendidos": 1000,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/50b0w8pKWI",
+      "official": true,
+      "price": 828.0,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T15:04:15Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 828.0
+       }
+      ],
+      "vendidos": 1,
+      "comissao": 5
+     }
     },
     {
      "n": "Tênis adidas X_PLR Path feminino",
@@ -556,7 +658,9 @@
      "lowest_30d": false,
      "img_ml": "613084-MLB114180590829_072026",
      "official": true,
-     "link": "https://produto.mercadolivre.com.br/MLB-4613868000-_JM?matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://produto.mercadolivre.com.br/MLB-4613868000-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 21,
+     "vendidos": 100
     },
     {
      "n": "Top Lupo LSport Seamless Max",
@@ -598,7 +702,9 @@
      "official": true,
      "pix_price": null,
      "lowest_30d": false,
-     "link": "https://www.mercadolivre.com.br/up/MLBU4827211709?pdp_filters=item_id:MLB7901850918&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU4827211709?pdp_filters=item_id:MLB7901850918&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 28,
+     "vendidos": 100
     },
     {
      "n": "Legging de compressão",
@@ -673,7 +779,30 @@
      "lowest_30d": false,
      "img_ml": "664208-MLA116663653779_082026",
      "official": true,
-     "link": "https://www.mercadolivre.com.br/p/MLB78208893?pdp_filters=item_id:MLB5132254575&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB78208893?pdp_filters=item_id:MLB5132254575&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 25,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/5AuR8RohBL",
+      "official": true,
+      "price": 1654.99,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T15:04:15Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 1654.99
+       }
+      ],
+      "vendidos": null,
+      "comissao": null
+     }
     },
     {
      "n": "Bola de pilates 65 cm com bomba",
@@ -718,7 +847,9 @@
      "lowest_30d": false,
      "img_ml": "878735-MLA111877899706_062026",
      "foco": "70% 60% 1.2",
-     "link": "https://www.mercadolivre.com.br/p/MLB73046984?pdp_filters=item_id:MLB6210971618&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB73046984?pdp_filters=item_id:MLB6210971618&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 24,
+     "vendidos": 1000
     },
     {
      "n": "Kit halteres e anilhas ajustáveis 15 kg",
@@ -762,7 +893,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "739433-MLA107121023598_022026",
-     "link": "https://www.mercadolivre.com.br/p/MLB51527013?pdp_filters=item_id:MLB5489182432&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB51527013?pdp_filters=item_id:MLB5489182432&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 23,
+     "vendidos": 1000
     },
     {
      "n": "Par de halteres Le Must 5 kg · Sereia",
@@ -807,7 +940,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "847087-MLB116711904753_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4676737944?pdp_filters=item_id:MLB7377396722&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU4676737944?pdp_filters=item_id:MLB7377396722&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 22,
+     "vendidos": 25
     },
     {
      "n": "Par de halteres Le Must 4 kg · Peach",
@@ -852,7 +987,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "861582-MLB115302276476_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4648731395?pdp_filters=item_id:MLB7377388876&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU4648731395?pdp_filters=item_id:MLB7377388876&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 22,
+     "vendidos": 25
     },
     {
      "n": "Pesos de pulso e tornozelo Le Must Duo 2,7 kg · Sereia",
@@ -897,7 +1034,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "806999-MLB116714534403_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4648429037?pdp_filters=item_id:MLB7376980244&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU4648429037?pdp_filters=item_id:MLB7376980244&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 22,
+     "vendidos": 5
     },
     {
      "n": "Kit Le Must pesos de pulso 1,8 kg + halteres 4 kg · Greige",
@@ -941,7 +1080,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "948719-MLB114586763914_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4695250104?pdp_filters=item_id:MLB7385458014&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU4695250104?pdp_filters=item_id:MLB7385458014&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 0
     },
     {
      "n": "Kit Le Must Glow: pesos de pulso 2,7 kg + halteres 5 kg · Peach",
@@ -985,7 +1126,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "921530-MLB114590431520_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4667883231?pdp_filters=item_id:MLB5039976805&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU4667883231?pdp_filters=item_id:MLB5039976805&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 1
     },
     {
      "n": "Tapete de yoga e pilates Le Must PU 5 mm · Dark Grey",
@@ -1029,7 +1172,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "887264-MLB116714334375_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4681634978?pdp_filters=item_id:MLB5034279093&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU4681634978?pdp_filters=item_id:MLB5034279093&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 22,
+     "vendidos": 1
     },
     {
      "n": "Par de halteres rosa 1 kg · peso de mão",
@@ -1116,7 +1261,9 @@
      "pix_price": null,
      "available": true,
      "lowest_30d": false,
-     "img_shopee": "sg-11134201-825a3-mqhr1ou5kwsgcc"
+     "img_shopee": "sg-11134201-825a3-mqhr1ou5kwsgcc",
+     "comissao": 9,
+     "vendidos": 1000
     },
     {
      "n": "Halteres ajustáveis",
@@ -1202,7 +1349,9 @@
      "official": true,
      "pix_price": null,
      "lowest_30d": false,
-     "link": "https://www.mercadolivre.com.br/up/MLBU1105752029?pdp_filters=item_id:MLB2627154114&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU1105752029?pdp_filters=item_id:MLB2627154114&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 20,
+     "vendidos": 10000
     },
     {
      "n": "Medicube Deep Vitamin C 55 g",
@@ -1243,7 +1392,30 @@
      "official": true,
      "pix_price": null,
      "lowest_30d": false,
-     "link": "https://www.mercadolivre.com.br/up/MLBU5692628581?pdp_filters=item_id:MLB5482464911&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU5692628581?pdp_filters=item_id:MLB5482464911&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 1,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/AKcXHzTx7e",
+      "official": true,
+      "price": 184.3,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T15:04:15Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 184.3
+       }
+      ],
+      "vendidos": 5000,
+      "comissao": null
+     }
     },
     {
      "n": "Sallve firmador pró-colágeno 30 g",
@@ -1288,7 +1460,9 @@
      "lowest_30d": false,
      "img_ml": "830533-MLA108801808596_032026",
      "official": true,
-     "link": "https://www.mercadolivre.com.br/up/MLBU4035509252?pdp_filters=item_id:MLB4722273317&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU4035509252?pdp_filters=item_id:MLB4722273317&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 20,
+     "vendidos": 5
     },
     {
      "n": "Sallve bastão antioleosidade 15 g",
@@ -1332,7 +1506,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "942532-MLU78579461192_082024",
-     "link": "https://www.mercadolivre.com.br/p/MLB40002016?matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB40002016?matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 10000
     },
     {
      "n": "Kit Principia skincare pele sensível + protetor FPS 60",
@@ -1377,7 +1553,30 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "761257-MLA108807654621_032026",
-     "link": "https://www.mercadolivre.com.br/p/MLB53618239?pdp_filters=item_id:MLB5554213538&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB53618239?pdp_filters=item_id:MLB5554213538&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 100000,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/AUvxUITJmh",
+      "official": true,
+      "price": 98.14,
+      "original_price": null,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T15:04:15Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 98.14
+       }
+      ],
+      "vendidos": 30000,
+      "comissao": 19
+     }
     },
     {
      "n": "Protetor solar FPS 50 esportivo",
@@ -1467,7 +1666,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "656339-MLA120834377561_112026",
-     "link": "https://www.mercadolivre.com.br/p/MLB81526862?pdp_filters=item_id:MLB7941027706&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB81526862?pdp_filters=item_id:MLB7941027706&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 100
     },
     {
      "n": "Coqueteleira de aço inox 900 ml",
@@ -1511,7 +1712,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "932032-MLA110320441869_042026",
-     "link": "https://www.mercadolivre.com.br/p/MLB67889294?pdp_filters=item_id:MLB4601986747&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB67889294?pdp_filters=item_id:MLB4601986747&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 1000
     },
     {
      "n": "Garrafa térmica Stanley Aerolight Transit 591 ml · Rose Quartz",
@@ -1548,7 +1751,9 @@
      },
      "link": "https://www.mercadolivre.com.br/up/MLBU5842847249?pdp_filters=item_id:MLB5550010477&matt_word=prendinicaio&matt_tool=34589480",
      "pix_price": null,
-     "lowest_30d": false
+     "lowest_30d": false,
+     "comissao": 16,
+     "vendidos": null
     },
     {
      "n": "Kit 3 mini hip bands EX",
@@ -1593,7 +1798,9 @@
      "available": true,
      "lowest_30d": false,
      "img_ml": "945853-MLA99620946616_122025",
-     "link": "https://www.mercadolivre.com.br/p/MLB53213604?pdp_filters=item_id:MLB4275879921&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB53213604?pdp_filters=item_id:MLB4275879921&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 20,
+     "vendidos": 5000
     },
     {
      "n": "Kit 3 faixas de cabelo para treino",
@@ -1638,7 +1845,9 @@
      "lowest_30d": false,
      "img_ml": "908839-MLA114764933354_082026",
      "official": true,
-     "link": "https://www.mercadolivre.com.br/p/MLB77277513?pdp_filters=item_id:MLB7612042622&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB77277513?pdp_filters=item_id:MLB7612042622&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 26,
+     "vendidos": 1000
     },
     {
      "n": "Xiaomi Smart Band 10",
@@ -1683,7 +1892,9 @@
      "lowest_30d": false,
      "img_ml": "834575-MLA121837736505_112026",
      "official": true,
-     "link": "https://www.mercadolivre.com.br/p/MLB61397801?matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB61397801?matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 9,
+     "vendidos": 10000
     },
     {
      "n": "Samsung Galaxy Watch8 40 mm LTE",
@@ -1728,7 +1939,9 @@
      "lowest_30d": false,
      "img_ml": "979475-MLA93401239999_092025",
      "official": true,
-     "link": "https://www.mercadolivre.com.br/p/MLB57845943?pdp_filters=item_id:MLB5893788726&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB57845943?pdp_filters=item_id:MLB5893788726&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 5,
+     "vendidos": 1000
     },
     {
      "n": "Apple Watch Series 11 GPS 42 mm",
@@ -1773,7 +1986,9 @@
      "lowest_30d": false,
      "img_ml": "773522-MLA96143327207_102025",
      "official": true,
-     "link": "https://www.mercadolivre.com.br/p/MLB54112151?pdp_filters=item_id:MLB7345630164&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/p/MLB54112151?pdp_filters=item_id:MLB7345630164&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 24,
+     "vendidos": 1000
     },
     {
      "n": "Strap e munhequeira",
@@ -1834,7 +2049,9 @@
      "official": true,
      "pix_price": null,
      "lowest_30d": false,
-     "link": "https://www.mercadolivre.com.br/up/MLBU4069869536?pdp_filters=item_id:MLB6922133482&matt_word=prendinicaio&matt_tool=34589480"
+     "link": "https://www.mercadolivre.com.br/up/MLBU4069869536?pdp_filters=item_id:MLB6922133482&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 12,
+     "vendidos": 25
     },
     {
      "n": "Balança de bioimpedância G-Tech 180 kg",

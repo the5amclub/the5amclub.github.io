@@ -17,6 +17,7 @@ Formato de leituras.json (uma entrada por produto lido):
     {"url": "https://s.shopee.com.br/7pv1WfxoBY", "available": false}
   ]
 Campos opcionais: original_price, pix_price, price_note, event, page_url,
+vendidos (número: "+10 mil vendidos" → 10000), comissao (% de ganho do afiliado, ex.: 12),
 img_ml (id da foto do Mercado Livre, ex.: "658143-MLA117210276732_102026") e img_shopee (id do arquivo da foto na Shopee).
 "price" é o preço à vista que a página mostra em destaque. Produto sem estoque: "available": false.
 """
@@ -55,11 +56,21 @@ def real_items(data):
                 yield c, it
 
 
+def offers(data):
+    """Cada anúncio a ler: o principal do produto e, se houver, a outra loja em "alt"."""
+    for c, it in real_items(data):
+        yield c, it, it
+        alt = it.get("alt")
+        if alt and alt.get("url"):
+            yield c, it, alt
+
+
 def cmd_lista():
     data = load()
-    out = [{"n": it["n"], "categoria": c["id"], "loja": it.get("store", "Mercado Livre"),
-            "url": it["url"], "page_url": it.get("page_url") or it.get("ml_url"),
-            "ultimo_preco": it.get("price")} for c, it in real_items(data)]
+    out = [{"n": it["n"] + ("" if o is it else " (outra loja)"), "categoria": c["id"],
+            "loja": o.get("store", "Mercado Livre"), "url": o["url"],
+            "link_direto": o.get("link"), "page_url": o.get("page_url") or o.get("ml_url"),
+            "ultimo_preco": o.get("price")} for c, it, o in offers(data)]
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
 
@@ -75,7 +86,8 @@ def cmd_aplicar(path):
     data = load()
     with open(path, encoding="utf-8") as f:
         leituras = json.load(f)
-    by_url = {it["url"]: it for _, it in real_items(data)}
+    by_url = {o["url"]: o for _, _, o in offers(data)}
+    nomes = {o["url"]: it["n"] + ("" if o is it else " (outra loja)") for _, it, o in offers(data)}
     t = now_iso()
     ok, esgotados, suspeitos, faltando = 0, 0, [], []
     print("COMPARATIVO (antes → agora)")
@@ -84,23 +96,27 @@ def cmd_aplicar(path):
         if not it:
             print(f"[não achei no catálogo] {r.get('url')}")
             continue
+        nome = nomes[r["url"]]
         if r.get("page_url"):
             it["page_url"] = r["page_url"]
+        for k in ("vendidos", "comissao"):  # dados para a matriz e para os destaques
+            if r.get(k) is not None:
+                it[k] = r[k]
         for k in ("img_ml", "img_shopee"):  # foto principal do anúncio, lida pelo robô
             if r.get(k):
                 it[k] = r[k]
         if r.get("available") is False:
             it["available"], it["checked_at"], it["price_source"] = False, t, "navegador"
             esgotados += 1
-            print(f"{it['n']} | esgotado")
+            print(f"{nome} | esgotado")
             continue
         price = r.get("price")
         if not price:
-            faltando.append(it["n"])
+            faltando.append(nome)
             continue
         before = it.get("price")
         if before and price < before * (1 - MAX_DROP):
-            suspeitos.append(f"{it['n']}: {before} → {price}")
+            suspeitos.append(f"{nome}: {before} → {price}")
             continue
         orig = r.get("original_price")
         if orig and orig > price * MAX_INFLADO:
@@ -122,10 +138,10 @@ def cmd_aplicar(path):
         it["ref_high"] = max(int(it.get("ref_high") or 0), int(-(-(it["original_price"] or it["price"]) // 1)))
         ok += 1
         seta = "" if not before else (" ▼" if price < before else " ▲" if price > before else " =")
-        print(f"{it['n']} | {before} → {price}{seta}")
+        print(f"{nome} | {before} → {price}{seta}")
 
     lidos = {r.get("url") for r in leituras}
-    nao_lidos = [it["n"] for it in by_url.values() if it["url"] not in lidos]
+    nao_lidos = [nomes[u] for u in by_url if u not in lidos]
     data["updated_at"] = t
     data["fresh_hours"] = FRESH_HOURS
     save(data)

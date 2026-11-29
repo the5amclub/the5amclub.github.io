@@ -55,3 +55,16 @@ em fundo limpo; senão manter a foto local já enquadrada.
 
 ## Link direto (desde 29/11/2026)
 Os produtos do Mercado Livre têm o campo `link`: a página do anúncio com `matt_word=prendinicaio&matt_tool=34589480` (e `pdp_filters=item_id:MLB…` quando o meli.la traz). O site usa `link` no clique; o `url` (meli.la) continua sendo a chave do robô de preços. Produto novo do ML: abrir o meli.la, pegar o href do botão "Ir para produto" (caminho + `pdp_filters`) e gravar o `link` nesse formato. Nunca publicar link de produto sem os dois códigos.
+
+## Duas lojas por produto (desde 29/11/2026)
+Alguns produtos têm a outra loja em `alt` (ex.: principal no ML, `alt` na Shopee). O `lista` já mostra essas ofertas
+como "(outra loja)": ler o preço delas do mesmo jeito e gravar em `leituras.json` com o `url` delas.
+O site mostra sozinho a mais barata (com o link e o selo daquela loja), então não há anúncio duplicado.
+Só entra `alt` quando as DUAS lojas são oficiais (no ML o selo "Loja oficial"; na Shopee, filtro "Lojas Oficiais").
+
+## Vendas e comissão (para os destaques e a matriz)
+Em cada leitura, gravar também quando aparecer:
+- `vendidos`: o contador do anúncio, em número ("+10 mil vendidos" → 10000, "+1000 vendidos" → 1000).
+- `comissao`: no ML, o "GANHOS X%" / "GANHOS EXTRAS X%" da barra de afiliado no topo da página do produto
+  (só aparece abrindo a página do produto, não no card do perfil); na Shopee, a "Taxa de comissão" do portal de afiliados.
+O site usa `vendidos` para escolher os 4 destaques de cada categoria; a matriz interna cruza vendas × preço × comissão.

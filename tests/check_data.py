@@ -73,6 +73,21 @@ def check_catalog():
                 err(f"{n}: loja desconhecida '{it.get('store')}'")
             if ("shopee" in it["url"]) != (it.get("store") == "Shopee"):
                 err(f"{n}: link e loja não combinam ({it.get('store')} x {it['url']})")
+            alt = it.get("alt")
+            if alt:
+                au = alt.get("url", "")
+                if not re.match(r"^https://(meli\.la|s\.shopee\.com\.br)/", au):
+                    err(f"{n}: outra loja (alt) sem link de afiliado: {au}")
+                if alt.get("store") not in ("Mercado Livre", "Shopee") or alt.get("store") == it.get("store", "Mercado Livre"):
+                    err(f"{n}: outra loja (alt) precisa ser a loja diferente da principal")
+                if ("shopee" in au) != (alt.get("store") == "Shopee"):
+                    err(f"{n}: outra loja (alt): link e loja não combinam")
+                if not alt.get("official") or not it.get("official"):
+                    err(f"{n}: só compara lojas quando as duas são oficiais")
+            for k in ("vendidos", "comissao"):
+                for o in (it, alt or {}):
+                    if o.get(k) is not None and not isinstance(o[k], (int, float)):
+                        err(f"{n}: {k} precisa ser número")
             img = it.get("img_clube") or it.get("img")
             if not img and (it.get("img_ml") or it.get("img_shopee")):
                 pass  # foto só da loja (sem cópia local)

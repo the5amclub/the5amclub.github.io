@@ -137,6 +137,11 @@ h1,h2,h3{font-family:var(--display);font-weight:900;text-wrap:balance;margin:0;l
 .search-info:empty{display:none}
 .searching #manha,.searching .rail,.searching .shelf .chips{display:none}
 .card.miss,.shelf.miss{display:none!important}
+body:not(.searching) .shelf:not(.open):not(.filtering) .card.more{display:none}
+.see-all{display:block;margin:16px auto 0;border:1.5px solid var(--matcha);background:transparent;color:var(--matcha);border-radius:999px;padding:10px 22px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.see-all:hover{background:var(--matcha);color:var(--creme)}
+.searching .see-all,.shelf.filtering .see-all{display:none}
+.deal .other{font-size:12px;color:var(--muted)}
 .search-empty{padding:28px 0 8px;color:var(--muted)}
 .search-empty b{color:var(--matcha)}
 .nav .find{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;color:var(--matcha)}
@@ -428,6 +433,28 @@ function rangeOk(it){
   const last = Math.max(...it.seen.map(x=>new Date(x.t).getTime()));
   return (Date.now()-last) < RANGE_DAYS*864e5;
 }
+/* ---------- Uma loja por produto: a melhor oferta entre ML e Shopee ----------
+   O produto pode ter a outra loja em "alt" (mesmos campos de preço). Na tela entra só a oferta
+   mais barata com preço atualizado, com o link e o selo daquela loja. Empate: a de maior comissão. */
+const OFFER_KEYS = ["url","link","store","official","price","original_price","pix_price","price_note","event","available","checked_at","price_source","seen","ref_high","lowest_30d","vendidos","comissao"];
+const isFresh = o => !!(o && o.url && o.available!==false && o.price && o.checked_at && (Date.now()-new Date(o.checked_at).getTime()) < FRESH_HOURS*3600e3);
+const bestOf = o => o.pix_price || o.price;
+function pickOffer(it){
+  const alt = it.alt && it.alt.url ? it.alt : null;
+  if(!alt) return it;
+  const a = isFresh(it), b = isFresh(alt);
+  let win = it;
+  if(b && (!a || bestOf(alt) < bestOf(it) || (bestOf(alt)===bestOf(it) && (alt.comissao||0) > (it.comissao||0)))) win = alt;
+  const lose = win===it ? alt : it;
+  const view = {...it};
+  if(win===alt){ for(const k of OFFER_KEYS){ view[k] = alt[k]; } if(!alt.link) delete view.link; }
+  if(isFresh(lose)) view._other = {store: lose.store || "Mercado Livre", best: bestOf(lose)};
+  return view;
+}
+/* destaques: os mais vendidos de cada categoria; empate decidido pelo ganho por venda */
+const ganhoVenda = it => { const p = isFresh(it) ? bestOf(it) : (it.price||0); return p * (it.comissao||0) / 100; };
+const score = it => it.url ? (it.vendidos||0) * 1e4 + Math.min(ganhoVenda(it), 9999) : -1;
+
 function priceInfo(it){
   const fresh = !!(it.available!==false && it.price && it.checked_at && (Date.now()-new Date(it.checked_at).getTime()) < FRESH_HOURS*3600e3);
   const best = fresh ? (it.pix_price || it.price) : null;
@@ -499,7 +526,7 @@ function card(it, cat){
     deal = `<div class="deal"><div class="row1"><span class="now">${brl(best)}</span>${ref?`<span class="was">${brl(ref)}</span>`:""}</div>
       ${ref?`<span class="save">economize ${brl(ref-best)}</span>`:""}
       ${note?`<span class="pay">${esc(note)}</span>`:""}
-      <span class="seen">${it.event?`Oferta ${esc(it.event)}. `:""}Preço atualizado ${ago(it.checked_at)}</span></div>
+      <span class="seen">${it.event?`Oferta ${esc(it.event)}. `:""}Preço atualizado ${ago(it.checked_at)}</span>${it._other?`<span class="other">${it._other.store==="Shopee"?"na Shopee":"no Mercado Livre"}: ${brl(it._other.best)}</span>`:""}</div>
       <a class="buy" href="${esc(go(it))}" ${rel}>ver <span class="s-short">na loja</span><span class="s-long">${storeIn(it)}</span> ↗</a>`;
   } else if(rangeOk(it)){
     const lo = Math.floor(Math.min(...it.seen.map(x=>x.p))), hi = it.ref_high;
@@ -626,6 +653,7 @@ function renderHero(MANHA, CATS){
 }
 
 /* ---------- Prateleiras por categoria ---------- */
+const TOP_N = 4;  // destaques por categoria; o resto abre em "ver todos"
 function render(CATS){
   document.getElementById("shelves").innerHTML = CATS.map(c => {
     const ok = c.items.filter(it=>it.url).length;
@@ -639,14 +667,23 @@ function render(CATS){
           ${c.filters.map((f,i)=>`<button type="button" class="chip" aria-pressed="${i===0}" data-filter="${i===0?"*":esc(f)}">${esc(f)}</button>`).join("")}
         </div>
       </div>
-      <div class="grid">${c.items.map(it=>card(it,c)).join("")}</div>
+      <div class="grid">${c.items.map((it,i)=>i<TOP_N && it.url ? card(it,c) : card(it,c).replace('<article class="card','<article class="card more')).join("")}</div>
+      ${c.items.length>TOP_N?`<button type="button" class="see-all" aria-expanded="false">ver todos (${ok})</button>`:""}
     </div>
   </section>`; }).join("");
+  document.querySelectorAll(".shelf .see-all").forEach(btn=>btn.addEventListener("click", ()=>{
+    const sh = btn.closest(".shelf"), open = sh.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open);
+    btn.textContent = open ? "ver menos" : btn.dataset.label;
+    if(!open) sh.scrollIntoView({block:"start"});
+  }));
+  document.querySelectorAll(".shelf .see-all").forEach(b=>b.dataset.label=b.textContent);
   document.querySelectorAll(".shelf .chips").forEach(group=>{
     group.addEventListener("click", e=>{
       const b = e.target.closest(".chip"); if(!b) return;
       group.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed", x===b));
       const f = b.dataset.filter;
+      group.closest(".shelf").classList.toggle("filtering", f!=="*");
       group.closest(".shelf").querySelectorAll(".card").forEach(cd=>{
         cd.style.display = (f==="*" || cd.dataset.f===f) ? "" : "none";
       });
@@ -671,7 +708,7 @@ function setupSearch(CATS){
     document.body.classList.toggle("searching", !!q);
     // limpa os filtros de cada prateleira enquanto busca
     if(q) shelves.querySelectorAll(".shelf .chips .chip").forEach((b,i,arr)=>{ const first=b.parentNode.firstElementChild===b; b.setAttribute("aria-pressed", first); });
-    if(q) cards.forEach(cd=>cd.style.display="");
+    if(q){ cards.forEach(cd=>cd.style.display=""); shelves.querySelectorAll(".shelf").forEach(sh=>sh.classList.remove("filtering")); }
     let n = 0;
     cards.forEach((cd,i)=>{
       const hit = !q || (cd.classList.contains("ghost") ? false : words.every(w => idx[i].includes(w)));
@@ -700,6 +737,12 @@ function setupSearch(CATS){
 fetch("data/products.json", {cache:"no-store"}).then(r=>r.json()).then(d=>{
   if(d.fresh_hours) FRESH_HOURS = d.fresh_hours;
   const CATS = d.categories;
+  for(const c of CATS){
+    c.items = c.items.map(pickOffer);
+    // destaques primeiro: maior ganho esperado; quem ainda não tem dado fica na ordem da curadoria
+    const pos = new Map(c.items.map((it,i)=>[it,i]));
+    c.items.sort((a,b)=> (score(b)-score(a)) || (pos.get(a)-pos.get(b)));
+  }
   for(const c of CATS) for(const it of c.items){
     let id = slug(it.n), k = 2; while(ITEMS[id]) id = slug(it.n) + "-" + (k++);
     it._id = id; ITEMS[id] = {it, cat:c};
