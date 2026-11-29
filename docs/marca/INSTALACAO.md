@@ -22,7 +22,7 @@ docs/marca/design-system/the-5am-club-design-system-v1.png
 
 Já existe um pull request no repositório com todos esses arquivos nos lugares certos. Se ele já estiver aprovado, pule para o passo 4.
 
-1. Abra o pull request "Guia da marca e design system v1" no GitHub (`prendz/prendz-wellness-hub`).
+1. Abra o pull request "Guia da marca e design system v1" no GitHub (`the5amclub/the5amclub.github.io`).
 2. Confira a lista de arquivos. O PR não mexe no `index.html`, no `products.json` nem no robô.
 3. Clique em **Merge pull request**.
 4. No computador, atualize o repositório: `git pull`.

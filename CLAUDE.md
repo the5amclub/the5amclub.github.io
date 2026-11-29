@@ -15,4 +15,4 @@ Este repositório é o site do The 5am Club: curadoria de wellness feminino com 
 - Texto sempre em matcha (#1F3D2B) sobre fundo claro. Sunrise, lima, rosa e céu não são cor de texto em fundo claro.
 - Nenhuma imagem gerada por IA: só a foto real do anúncio, recortada conforme o padrão de imagens.
 - Skincare da noite fica no momento `dia-todo`. Não existe momento "noite".
-- Robô de preços: só mexe nos campos de preço do `products.json`.
+- Robô de preços (`robo/`): só mexe nos campos que ele lê das lojas no `products.json` (preço, disponibilidade, `vendidos`, `comissao`, foto da loja e as mesmas informações da outra loja em `alt`). Nunca altera nome, texto ou curadoria.
