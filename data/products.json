@@ -1372,6 +1372,36 @@
      "img_ml": "932032-MLA110320441869_042026"
     },
     {
+     "n": "Garrafa térmica Stanley Aerolight Transit 591 ml · Rose Quartz",
+     "s": "Leve, mantém gelado por horas e cabe no porta-copo do carro",
+     "f": "Hidratação",
+     "url": "https://meli.la/2KU2yLZ",
+     "store": "Mercado Livre",
+     "img_ml": "676373-MLA111923889600_062026",
+     "official": true,
+     "price": 185.9,
+     "original_price": null,
+     "price_note": "ou 3x de R$ 61,97 sem juros",
+     "event": "Black Friday",
+     "opcoes": "outras cores no anúncio",
+     "available": true,
+     "checked_at": "2026-11-29T00:55:13Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T00:55:13Z",
+       "p": 185.9
+      }
+     ],
+     "ref_high": 186,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     }
+    },
+    {
      "n": "Kit 3 mini hip bands EX",
      "s": "Faixas elásticas de tecido em 3 intensidades. Nota 4,6, mais de 5 mil vendidos",
      "f": "Treino",
@@ -1664,11 +1694,6 @@
      "event": null,
      "available": true,
      "lowest_30d": false
-    },
-    {
-     "n": "Garrafa térmica 1 L",
-     "s": "Mantém gelado o treino inteiro",
-     "f": "Hidratação"
     }
    ]
   }

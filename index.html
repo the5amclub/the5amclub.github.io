@@ -415,7 +415,8 @@ const storeBadge = it => `<span class="store ${it.store==="Shopee"?"sh":"ml"}">$
 // Foto do produto. Quando a automação de foto regerada existir, basta preencher "img_clube" no products.json.
 // Linha escrita à mão no card: o "por que entrou" da curadoria; sem ele, a descrição sem a nota da loja (que vai pra ficha).
 const shortSpec = s => String(s||"").replace(/\.?\s*Nota\s+\d.*$/i,"").trim() || s;
-const photo = it => it.img_clube || it.img;
+const localPhoto = it => it.img_clube || it.img;
+const photo = it => localPhoto(it) || (it.img_ml ? `https://http2.mlstatic.com/D_NQ_NP_2X_${it.img_ml}-F.webp` : it.img_shopee ? `https://down-br.img.susercontent.com/file/${it.img_shopee}` : null);
 // versão pequena (360 px) gerada por robo/fotos.py em assets/img/sm/
 const localSmall = src => src.replace("assets/img/", "assets/img/sm/");
 /* Foto do anúncio direto da loja (img_ml / img_shopee, atualizados pelo robô); a foto local fica de reserva. */
@@ -424,10 +425,10 @@ const SH_IMG = id => [`https://down-br.img.susercontent.com/file/${id}_tn`, `htt
 function pics(it){
   if(it.img_ml) return ML_IMG(it.img_ml);
   if(it.img_shopee) return SH_IMG(it.img_shopee);
-  const src = photo(it); return src ? [localSmall(src), src] : null;
+  const src = localPhoto(it); return src ? [localSmall(src), src] : null;
 }
 const small = it => { const p = pics(it); return p ? p[0] : ""; };
-const fallback = it => { const src = photo(it); return src && (it.img_ml || it.img_shopee) ? ` onerror="this.onerror=null;this.removeAttribute('srcset');this.src='${localSmall(src)}'"` : ""; };
+const fallback = it => { const src = localPhoto(it); return src && (it.img_ml || it.img_shopee) ? ` onerror="this.onerror=null;this.removeAttribute('srcset');this.src='${localSmall(src)}'"` : ""; };
 /* foco: "x% y% zoom" para aproximar o produto quando a foto da loja tem sobra ou texto nas bordas */
 const focoStyle = it => { if(!it.foco) return ""; const [x="50%", y="50%", z="1"] = String(it.foco).split(/\s+/); return ` style="--fx:${esc(x)};--fy:${esc(y)};--z:${esc(z)}"`; };
 const imgSet = (it, sizes) => { const [sm, lg] = pics(it); return `src="${sm}" srcset="${sm} 500w, ${lg} 1200w" sizes="${sizes}"${fallback(it)}${focoStyle(it)}`; };

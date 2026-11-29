@@ -72,7 +72,9 @@ def check_catalog():
             if ("shopee" in it["url"]) != (it.get("store") == "Shopee"):
                 err(f"{n}: link e loja não combinam ({it.get('store')} x {it['url']})")
             img = it.get("img_clube") or it.get("img")
-            if not img:
+            if not img and (it.get("img_ml") or it.get("img_shopee")):
+                pass  # foto só da loja (sem cópia local)
+            elif not img:
                 err(f"{n}: sem foto")
             elif not os.path.isfile(os.path.join(ROOT, img)):
                 err(f"{n}: foto não encontrada: {img}")
