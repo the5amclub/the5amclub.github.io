@@ -89,6 +89,11 @@ Exemplos visuais: `teste-recorte-cenario.png` e `moda-foto-no-arco.png`, nesta m
 
 Confira nos termos do Mercado Livre Afiliados e do programa de afiliados da Shopee se é permitido recortar ou reenquadrar as fotos dos anúncios. Se algum programa proibir alterar a imagem, os produtos dele ficam com `tratamento = original` (foto sem mudança, dentro de um card branco).
 
+**Conferido em 30/11/2026:**
+- Mercado Livre (Termos do Programa de afiliados e criadores, mercadolivre.com.br/ajuda/30228): o item 2.2 proíbe alterar, modificar ou criar trabalhos derivados de propriedade intelectual do Mercado Livre sem consentimento prévio, e o item 1.7 diz que o ML pode fornecer imagens ao afiliado a critério dele. Os termos não autorizam recortar as fotos dos anúncios. Até haver consentimento por escrito do ML (ou foto enviada pela própria marca), os produtos do ML ficam com `tratamento = original`.
+- Shopee: a página de termos do portal de afiliados não abriu (404). Sem confirmação, vale a mesma regra.
+- Nenhuma foto foi recortada. O site continua com a foto do anúncio sem alteração, em card branco.
+
 ## Script de referência
 
 `recortar.py`, nesta pasta, implementa as seções 2 e 3 para um produto e devolve um JSON com `img_status`, o arquivo gerado e o motivo de cada foto descartada. Testado em 28/11/2026 com fotos reais do site:

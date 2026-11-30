@@ -33,12 +33,8 @@
      "cat": "moda"
     },
     {
-     "cat": "equipamentos",
-     "f": "Funcional"
-    },
-    {
-     "cat": "acessorios",
-     "f": "Treino"
+     "cat": "equipamentos-tech",
+     "f": "Treino em casa"
     }
    ]
   },
@@ -51,1745 +47,34 @@
      "m": "7h30"
     },
     {
-     "cat": "acessorios",
-     "f": "Hidratação"
-    },
-    {
-     "cat": "acessorios",
-     "f": "Tecnologia"
-    },
-    {
-     "cat": "acessorios",
+     "cat": "equipamentos-tech",
      "f": "Recuperação"
     },
     {
-     "cat": "equipamentos",
-     "f": "Cardio"
+     "cat": "equipamentos-tech",
+     "f": "Tecnologia"
     },
     {
-     "cat": "equipamentos",
-     "f": "Pesos"
+     "cat": "equipamentos-tech",
+     "f": "Dia a dia"
     }
    ]
   }
  ],
  "categories": [
   {
-   "id": "suplementos",
-   "icon": "i-sup",
-   "title": "Suplementos",
-   "sub": "Só de lojas oficiais e vendedores com reputação máxima. Nada de pote sem procedência.",
-   "filters": [
-    "Todos",
-    "Proteína",
-    "Força",
-    "Energia",
-    "Saúde"
-   ],
-   "items": [
-    {
-     "n": "Whey Adaptogen Tasty 3W 900 g · Chocomaltine",
-     "s": "24 g de proteína por dose. Nota 4,9, mais de 50 mil vendidos",
-     "f": "Proteína",
-     "url": "https://meli.la/1jBchXw",
-     "store": "Mercado Livre",
-     "img": "assets/img/whey-tasty-chocomaltine.webp",
-     "price": 225.0,
-     "original_price": 320.0,
-     "price_note": "ou 3x de R$ 75 sem juros",
-     "event": "Black Friday",
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-28T21:49:15Z",
-       "p": 225
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 225.0
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 225.0
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 202.5
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 202.5
-      }
-     ],
-     "ref_high": 320,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "available": true,
-     "img_ml": "729208-MLB89539135099_082025",
-     "official": true,
-     "pix_price": 202.5,
-     "lowest_30d": false,
-     "link": "https://www.mercadolivre.com.br/up/MLBU3054902346?pdp_filters=item_id:MLB3994461287&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 12,
-     "vendidos": 1000,
-     "alt": {
-      "store": "Shopee",
-      "url": "https://s.shopee.com.br/4fyAXWqbCC",
-      "official": true,
-      "price": 307.99,
-      "original_price": null,
-      "pix_price": 292.6,
-      "price_note": "",
-      "event": null,
-      "available": true,
-      "checked_at": "2026-11-29T21:45:55Z",
-      "price_source": "navegador",
-      "seen": [
-       {
-        "t": "2026-11-29T15:04:15Z",
-        "p": 292.6
-       },
-       {
-        "t": "2026-11-29T15:17:10Z",
-        "p": 292.6
-       },
-       {
-        "t": "2026-11-29T21:45:55Z",
-        "p": 292.6
-       }
-      ],
-      "vendidos": 5000,
-      "comissao": 13,
-      "lowest_30d": false,
-      "ref_high": 308
-     }
-    },
-    {
-     "n": "Whey Adaptogen Tasty 3W 912 g · Brigadeiro",
-     "s": "24 g de proteína por dose. Nota 4,9, mais de mil vendidos",
-     "f": "Proteína",
-     "url": "https://meli.la/1oRAmxt",
-     "store": "Mercado Livre",
-     "img": "assets/img/whey-tasty-brigadeiro.webp",
-     "price": 216.0,
-     "original_price": null,
-     "price_note": "ou 3x de R$ 72 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T18:38:00Z",
-       "p": 216
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 216.0
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 216.0
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 216.0
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 216.0
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 216.0
-      }
-     ],
-     "ref_high": 249,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": true,
-     "img_ml": "756341-MLA99964932045_112025",
-     "official": true,
-     "link": "https://www.mercadolivre.com.br/p/MLB53586075?pdp_filters=item_id:MLB4487302227&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 12,
-     "vendidos": 1000
-    },
-    {
-     "n": "Whey JoyPro Shark Pro 900 g · Brigadeiro",
-     "s": "20 g de proteína por dose, zero glúten. Nota 4,8, mais de mil vendidos",
-     "f": "Proteína",
-     "url": "https://meli.la/1xL7bZp",
-     "store": "Mercado Livre",
-     "img": "assets/img/whey-joypro.webp",
-     "price": 114.9,
-     "original_price": null,
-     "price_note": "ou 3x de R$ 38,30 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T18:38:00Z",
-       "p": 107.1
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 114.9
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 114.9
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 114.9
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 114.9
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 108.01
-      }
-     ],
-     "ref_high": 160,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": 108.01,
-     "available": true,
-     "lowest_30d": false,
-     "img_ml": "957634-MLA105967054178_022026",
-     "link": "https://www.mercadolivre.com.br/p/MLB65263900?pdp_filters=item_id:MLB8041718308&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 12,
-     "vendidos": 1000
-    },
-    {
-     "n": "Caffeine Army Supercoffee Língua de Gato 220 g",
-     "s": "Café funcional com cafeína pra energia e foco. Nota 4,9, mais de 10 mil vendidos",
-     "f": "Energia",
-     "url": "https://meli.la/14iJDRJ",
-     "store": "Mercado Livre",
-     "img": "assets/img/supercoffee.webp",
-     "price": 109.0,
-     "original_price": null,
-     "price_note": "ou 4x de R$ 27,25 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T17:57:00Z",
-       "p": 119.29
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 99.45
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 99.45
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 99.45
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 117.0
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 109.0
-      }
-     ],
-     "ref_high": 155,
-     "official": true,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": false,
-     "img_ml": "650348-MLA99505729600_112025",
-     "link": "https://www.mercadolivre.com.br/p/MLB42563317?pdp_filters=item_id:MLB5342811416&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 12,
-     "vendidos": 10000,
-     "alt": {
-      "store": "Shopee",
-      "url": "https://s.shopee.com.br/4qHajppxrF",
-      "official": true,
-      "price": 154.9,
-      "original_price": null,
-      "pix_price": 140.51,
-      "price_note": "",
-      "event": null,
-      "available": true,
-      "checked_at": "2026-11-29T21:45:55Z",
-      "price_source": "navegador",
-      "seen": [
-       {
-        "t": "2026-11-29T15:04:15Z",
-        "p": 140.51
-       },
-       {
-        "t": "2026-11-29T15:17:10Z",
-        "p": 140.51
-       },
-       {
-        "t": "2026-11-29T21:45:55Z",
-        "p": 140.51
-       }
-      ],
-      "vendidos": 448,
-      "comissao": null,
-      "lowest_30d": false,
-      "ref_high": 155
-     }
-    },
-    {
-     "n": "Kit Creatina Gummy My Fit (2 potes)",
-     "s": "Creatina em goma, sabores chiclete e maçã verde, zero açúcar",
-     "f": "Força",
-     "url": "https://meli.la/314AWDD",
-     "store": "Mercado Livre",
-     "img": "assets/img/creatina-gummy.webp",
-     "price": 150.34,
-     "original_price": 208.95,
-     "price_note": "ou 3x de R$ 50,11 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T17:57:00Z",
-       "p": 150.34
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 150.34
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 150.34
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 150.34
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 150.34
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 150.34
-      }
-     ],
-     "ref_high": 209,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": true,
-     "img_ml": "652217-MLA117087009027_092026",
-     "official": true,
-     "link": "https://www.mercadolivre.com.br/p/MLB78842938?pdp_filters=item_id:MLB7612043898&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 20,
-     "vendidos": 100
-    },
-    {
-     "n": "Whey isolado 900 g",
-     "s": "Mais proteína por dose, menos lactose",
-     "f": "Proteína"
-    },
-    {
-     "n": "Creatina Max Titanium 300 g",
-     "s": "Creatina monohidratada pura, 0% sódio, sem glúten",
-     "f": "Força",
-     "url": "https://s.shopee.com.br/7pv1WfxoBY",
-     "store": "Shopee",
-     "img": "assets/img/creatina-max-titanium.webp",
-     "price": 41.0,
-     "price_note": "",
-     "official": true,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T20:44:00Z",
-       "p": 35.7
-      },
-      {
-       "t": "2026-11-28T20:40:23Z",
-       "p": 41.0
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 41.0
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 41.0
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 41.0
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 41.0
-      }
-     ],
-     "ref_high": 41,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "original_price": null,
-     "pix_price": null,
-     "event": null,
-     "available": true,
-     "lowest_30d": false,
-     "comissao": null,
-     "vendidos": 60000
-    },
-    {
-     "n": "Pré-treino",
-     "s": "Com cafeína, dose clara no rótulo",
-     "f": "Energia"
-    },
-    {
-     "n": "Multivitamínico",
-     "s": "Uso diário, 60 cápsulas",
-     "f": "Saúde"
-    },
-    {
-     "n": "Ômega 3",
-     "s": "Alta concentração de EPA e DHA",
-     "f": "Saúde"
-    }
-   ]
-  },
-  {
-   "id": "moda",
-   "icon": "i-roupa",
-   "title": "Moda fitness",
-   "sub": "Roupas e tênis de treino que aguentam o uso e ficam bem.",
-   "filters": [
-    "Todos",
-    "Feminino",
-    "Meias",
-    "Tênis"
-   ],
-   "items": [
-    {
-     "n": "Short saia fitness cintura alta",
-     "s": "Com short por baixo, não marca. Nota 4,7, mais de 10 mil vendidos",
-     "f": "Feminino",
-     "url": "https://meli.la/2HQ1Hvs",
-     "store": "Mercado Livre",
-     "img": "assets/img/short-saia-naraka.webp",
-     "price": 29.9,
-     "original_price": null,
-     "price_note": "",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T18:38:00Z",
-       "p": 29.9
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 28.4
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 28.4
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 29.9
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 28.4
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 28.4
-      }
-     ],
-     "ref_high": 80,
-     "official": true,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": 28.4,
-     "available": true,
-     "lowest_30d": true,
-     "img_ml": "649012-MLB114771724993_072026",
-     "link": "https://produto.mercadolivre.com.br/MLB-4307047663-_JM?matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 24,
-     "vendidos": 10000
-    },
-    {
-     "n": "Kit 6 pares de meias Lupo cano curto",
-     "s": "Algodão, original. Nota 4,9, mais de 250 mil vendidos",
-     "f": "Meias",
-     "url": "https://meli.la/34dC7Av",
-     "store": "Mercado Livre",
-     "img": "assets/img/meias-lupo-6.webp",
-     "price": 64.98,
-     "original_price": null,
-     "price_note": "ou 3x de R$ 21,66 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T18:38:00Z",
-       "p": 64.99
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 47.49
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 47.49
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 64.99
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 64.99
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 61.74
-      }
-     ],
-     "ref_high": 160,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": 61.74,
-     "available": true,
-     "lowest_30d": false,
-     "img_ml": "866079-MLB72528733758_102023",
-     "official": true,
-     "link": "https://produto.mercadolivre.com.br/MLB-1895593540-_JM?matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 16,
-     "vendidos": 250000,
-     "alt": {
-      "store": "Shopee",
-      "url": "https://s.shopee.com.br/3B9MklwJEt",
-      "official": true,
-      "price": 56.83,
-      "original_price": 95.99,
-      "pix_price": null,
-      "price_note": "",
-      "event": null,
-      "available": true,
-      "checked_at": "2026-11-29T21:45:55Z",
-      "price_source": "navegador",
-      "seen": [
-       {
-        "t": "2026-11-29T15:04:15Z",
-        "p": 56.83
-       },
-       {
-        "t": "2026-11-29T15:17:10Z",
-        "p": 56.83
-       },
-       {
-        "t": "2026-11-29T21:45:55Z",
-        "p": 56.83
-       }
-      ],
-      "vendidos": 10000,
-      "comissao": 12,
-      "lowest_30d": false,
-      "ref_high": 96
-     }
-    },
-    {
-     "n": "Tênis adidas Adizero Drive RC feminino",
-     "s": "Corrida de performance, entressola Lightstrike. Nota 4,9",
-     "f": "Tênis",
-     "url": "https://meli.la/1ySVVue",
-     "store": "Mercado Livre",
-     "img": "assets/img/adizero-drive-rc.webp",
-     "price": 746.0,
-     "original_price": 899.9,
-     "price_note": "ou 3x de R$ 248,67 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T18:38:00Z",
-       "p": 746
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 746.0
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 746.0
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 746.0
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 746.0
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 746.0
-      }
-     ],
-     "ref_high": 900,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": true,
-     "img_ml": "738239-MLB108435633107_032026",
-     "official": true,
-     "link": "https://produto.mercadolivre.com.br/MLB-5724907678-_JM?matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 23,
-     "vendidos": 1000,
-     "alt": {
-      "store": "Shopee",
-      "url": "https://s.shopee.com.br/50b0w8pKWI",
-      "official": true,
-      "price": 899.99,
-      "original_price": null,
-      "pix_price": 736.0,
-      "price_note": "",
-      "event": null,
-      "available": true,
-      "checked_at": "2026-11-29T21:45:55Z",
-      "price_source": "navegador",
-      "seen": [
-       {
-        "t": "2026-11-29T15:04:15Z",
-        "p": 828.0
-       },
-       {
-        "t": "2026-11-29T15:17:10Z",
-        "p": 736.0
-       },
-       {
-        "t": "2026-11-29T21:45:55Z",
-        "p": 736.0
-       }
-      ],
-      "vendidos": 1,
-      "comissao": 5,
-      "lowest_30d": false,
-      "ref_high": 900
-     }
-    },
-    {
-     "n": "Tênis adidas X_PLR Path feminino",
-     "s": "Leve, pro treino e o dia a dia. Nota 4,9",
-     "f": "Tênis",
-     "url": "https://meli.la/1ukpBen",
-     "store": "Mercado Livre",
-     "img": "assets/img/adidas-xplr-path.webp",
-     "price": 357.99,
-     "original_price": 499.99,
-     "price_note": "ou 3x de R$ 126 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T18:38:00Z",
-       "p": 377.99
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 357.99
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 357.99
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 357.99
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 357.99
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 357.99
-      }
-     ],
-     "ref_high": 500,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": true,
-     "img_ml": "613084-MLB114180590829_072026",
-     "official": true,
-     "link": "https://produto.mercadolivre.com.br/MLB-4613868000-_JM?matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 21,
-     "vendidos": 100
-    },
-    {
-     "n": "Top Lupo LSport Seamless Max",
-     "s": "Sem costura, sustentação firme. Nota 4,9",
-     "f": "Feminino",
-     "url": "https://meli.la/2Dh6fgg",
-     "store": "Mercado Livre",
-     "img": "assets/img/top-lupo.webp",
-     "price": 75.9,
-     "original_price": 89.9,
-     "price_note": "ou 3x de R$ 25,30 sem juros",
-     "event": "Black Friday",
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-28T21:49:15Z",
-       "p": 72.1
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 72.1
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 72.1
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 72.1
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 72.1
-      }
-     ],
-     "ref_high": 90,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "available": true,
-     "img_ml": "772493-MLA116445494809_082026",
-     "opcoes": "cores e tamanhos",
-     "official": true,
-     "pix_price": 72.1,
-     "lowest_30d": false,
-     "link": "https://www.mercadolivre.com.br/up/MLBU4827211709?pdp_filters=item_id:MLB7901850918&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 28,
-     "vendidos": 100
-    },
-    {
-     "n": "Legging de compressão",
-     "s": "Não fica transparente no agachamento",
-     "f": "Feminino"
-    },
-    {
-     "n": "Top de sustentação alta",
-     "s": "Pra treino de impacto",
-     "f": "Feminino"
-    },
-    {
-     "n": "Tênis ASICS Novablast 5 feminino",
-     "marca": "ASICS",
-     "s": "Amortecimento macio para os treinos do dia a dia na corrida",
-     "f": "Tênis",
-     "momento": "6h00",
-     "tratamento": "arco",
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "url": "https://meli.la/18bepGW",
-     "link": "https://www.mercadolivre.com.br/up/MLBU5304350391?pdp_filters=item_id:MLB7722347482&matt_word=prendinicaio&matt_tool=34589480",
-     "store": "Mercado Livre",
-     "official": true,
-     "img_ml": "648778-MLB116899527644_092026",
-     "price": 658.0,
-     "original_price": 899.9,
-     "pix_price": null,
-     "price_note": "ou 3x de R$ 219,33 sem juros",
-     "event": null,
-     "available": true,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-29T19:05:31Z",
-       "p": 658.0
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 658.0
-      }
-     ],
-     "ref_high": 900,
-     "vendidos": 4,
-     "comissao": 16,
-     "opcoes": "tamanhos",
-     "lowest_30d": false
-    },
-    {
-     "n": "Tênis Reebok Nano X5 Edge feminino",
-     "marca": "Reebok",
-     "s": "Base firme para musculação e funcional, aguenta pular corda e caixa",
-     "f": "Tênis",
-     "momento": "6h00",
-     "tratamento": "arco",
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "url": "https://meli.la/2V2hEfq",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4998562955?pdp_filters=item_id:MLB5158620123&matt_word=prendinicaio&matt_tool=34589480",
-     "store": "Mercado Livre",
-     "official": true,
-     "img_ml": "784390-MLB115488136800_082026",
-     "price": 769.3,
-     "original_price": 1099.0,
-     "pix_price": null,
-     "price_note": "ou 10x de R$ 76,93 sem juros",
-     "event": null,
-     "available": true,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-29T19:05:31Z",
-       "p": 769.3
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 769.3
-      }
-     ],
-     "ref_high": 1099,
-     "vendidos": 4,
-     "comissao": 16,
-     "opcoes": "tamanhos",
-     "lowest_30d": false
-    },
-    {
-     "n": "Tênis adidas Dropset 4 Power Trainer feminino",
-     "marca": "adidas",
-     "s": "Salto baixo e estável para agachamento e levantamento",
-     "f": "Tênis",
-     "momento": "6h00",
-     "tratamento": "arco",
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "url": "https://meli.la/1hX9S9i",
-     "link": "https://www.mercadolivre.com.br/up/MLBU5154375112?pdp_filters=item_id:MLB7612347050&matt_word=prendinicaio&matt_tool=34589480",
-     "store": "Mercado Livre",
-     "official": true,
-     "img_ml": "847856-MLB117414688669_092026",
-     "price": 749.9,
-     "original_price": null,
-     "pix_price": null,
-     "price_note": "ou 10x de R$ 74,99 sem juros",
-     "event": null,
-     "available": true,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-29T19:05:31Z",
-       "p": 749.9
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 749.9
-      }
-     ],
-     "ref_high": 750,
-     "vendidos": 25,
-     "comissao": 16,
-     "opcoes": "tamanhos",
-     "lowest_30d": false
-    },
-    {
-     "n": "Kit 3 pares de meias Lupo antiderrapantes",
-     "marca": "Lupo",
-     "s": "Sola que segura no reformer e no mat. Nota 4,8, mais de 500 vendidos",
-     "f": "Meias",
-     "momento": "6h00",
-     "tratamento": "arco",
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "url": "https://meli.la/2AMqgcM",
-     "link": "https://produto.mercadolivre.com.br/MLB-4028672473-_JM?matt_word=prendinicaio&matt_tool=34589480",
-     "store": "Mercado Livre",
-     "official": true,
-     "img_ml": "622799-MLB99850141870_122025",
-     "price": 78.99,
-     "original_price": null,
-     "pix_price": 75.04,
-     "price_note": "ou 3x de R$ 26,33 sem juros",
-     "event": null,
-     "available": true,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-29T19:05:31Z",
-       "p": 75.04
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 75.04
-      }
-     ],
-     "ref_high": 79,
-     "vendidos": 500,
-     "comissao": 16,
-     "opcoes": "cores",
-     "lowest_30d": false
-    },
-    {
-     "n": "Meia Puket Pansock antiderrapante",
-     "marca": "Puket",
-     "s": "Sola emborrachada para Pilates e yoga. Nota 4,8, mais de mil vendidos",
-     "f": "Meias",
-     "momento": "6h00",
-     "tratamento": "arco",
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "url": "https://meli.la/2XAqegx",
-     "link": "https://produto.mercadolivre.com.br/MLB-2666181659-_JM?matt_word=prendinicaio&matt_tool=34589480",
-     "store": "Mercado Livre",
-     "official": true,
-     "img_ml": "792109-MLB50186050067_062022",
-     "price": 39.99,
-     "original_price": 49.99,
-     "pix_price": 37.99,
-     "price_note": "",
-     "event": "Black Friday",
-     "available": true,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-29T19:05:31Z",
-       "p": 37.99
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 37.99
-      }
-     ],
-     "ref_high": 50,
-     "vendidos": 1000,
-     "comissao": 16,
-     "opcoes": "cores e tamanhos",
-     "lowest_30d": false
-    },
-    {
-     "n": "Meia sapatilha Trifil antiderrapante",
-     "marca": "Trifil",
-     "s": "Modelo sapatilha, com pontos antiderrapantes. Nota 4,7, mais de mil vendidos",
-     "f": "Meias",
-     "momento": "6h00",
-     "tratamento": "arco",
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "url": "https://meli.la/1qKh2dn",
-     "link": "https://www.mercadolivre.com.br/up/MLBU3967350586?pdp_filters=item_id:MLB6762163272&matt_word=prendinicaio&matt_tool=34589480",
-     "store": "Mercado Livre",
-     "official": true,
-     "img_ml": "737436-MLB111594575931_052026",
-     "price": 24.84,
-     "original_price": 34.99,
-     "pix_price": 23.6,
-     "price_note": "",
-     "event": null,
-     "available": true,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-29T19:05:31Z",
-       "p": 23.6
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 23.6
-      }
-     ],
-     "ref_high": 35,
-     "vendidos": 1000,
-     "comissao": 16,
-     "opcoes": "cores",
-     "lowest_30d": false
-    }
-   ]
-  },
-  {
-   "id": "equipamentos",
-   "icon": "i-eq",
-   "title": "Equipamentos de treino",
-   "sub": "Pra montar uma academia em casa que dura anos, do básico ao completo.",
-   "filters": [
-    "Todos",
-    "Pesos",
-    "Bancos e racks",
-    "Cardio",
-    "Funcional"
-   ],
-   "items": [
-    {
-     "n": "Bike spinning Kikos S1200",
-     "s": "Roda de inércia de 13 kg. Nota 5,0",
-     "f": "Cardio",
-     "url": "https://meli.la/31M8xj2",
-     "store": "Mercado Livre",
-     "img": "assets/img/bike-kikos-s1200.webp",
-     "price": 1659.0,
-     "original_price": null,
-     "price_note": "ou 10x de R$ 165,90 sem juros na opção de compra mais barata do anúncio",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T18:30:00Z",
-       "p": 1708
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 1647.0
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 1526.0
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 1647.0
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 1526.0
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 1526.0
-      }
-     ],
-     "ref_high": 3699,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": 1526.0,
-     "available": true,
-     "lowest_30d": true,
-     "img_ml": "664208-MLA116663653779_082026",
-     "official": true,
-     "link": "https://www.mercadolivre.com.br/p/MLB78208893?pdp_filters=item_id:MLB5132254575&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 16,
-     "vendidos": 25,
-     "alt": {
-      "store": "Shopee",
-      "url": "https://s.shopee.com.br/5AuR8RohBL",
-      "official": true,
-      "price": 1898.9,
-      "original_price": null,
-      "pix_price": 1654.99,
-      "price_note": "",
-      "event": null,
-      "available": true,
-      "checked_at": "2026-11-29T21:45:55Z",
-      "price_source": "navegador",
-      "seen": [
-       {
-        "t": "2026-11-29T15:04:15Z",
-        "p": 1654.99
-       },
-       {
-        "t": "2026-11-29T15:17:10Z",
-        "p": 1654.99
-       },
-       {
-        "t": "2026-11-29T21:45:55Z",
-        "p": 1654.99
-       }
-      ],
-      "vendidos": 0,
-      "comissao": null,
-      "lowest_30d": false,
-      "ref_high": 1899
-     }
-    },
-    {
-     "n": "Bola de pilates 65 cm com bomba",
-     "s": "Antiestouro, suporta até 150 kg. Nota 4,8, mais de mil vendidos",
-     "f": "Funcional",
-     "url": "https://meli.la/18H1vbv",
-     "store": "Mercado Livre",
-     "img": "assets/img/bola-pilates.webp",
-     "price": 44.73,
-     "original_price": 69.9,
-     "price_note": "",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T18:30:00Z",
-       "p": 44.03
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 44.73
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 44.73
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 44.73
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 44.73
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 44.73
-      }
-     ],
-     "ref_high": 70,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": false,
-     "img_ml": "878735-MLA111877899706_062026",
-     "foco": "70% 60% 1.2",
-     "link": "https://www.mercadolivre.com.br/p/MLB73046984?pdp_filters=item_id:MLB6210971618&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 24,
-     "vendidos": 1000
-    },
-    {
-     "n": "Kit halteres e anilhas ajustáveis 15 kg",
-     "s": "Vira halteres, barra ou kettlebell. Nota 4,8, mais de mil vendidos",
-     "f": "Pesos",
-     "url": "https://meli.la/241xkQ1",
-     "store": "Mercado Livre",
-     "img": "assets/img/halteres-15kg.webp",
-     "price": 228.0,
-     "original_price": null,
-     "price_note": "ou 3x de R$ 76 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-22T17:57:00Z",
-       "p": 228
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 228.0
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 228.0
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 228.0
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 228.0
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 228.0
-      }
-     ],
-     "ref_high": 630,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": true,
-     "img_ml": "739433-MLA107121023598_022026",
-     "link": "https://www.mercadolivre.com.br/p/MLB51527013?pdp_filters=item_id:MLB5489182432&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 23,
-     "vendidos": 1000
-    },
-    {
-     "n": "Par de halteres Le Must 5 kg · Sereia",
-     "s": "Dois de 2,5 kg, emborrachados, com bolsa de nylon. Nota 5,0",
-     "f": "Pesos",
-     "url": "https://meli.la/1fE2qYs",
-     "store": "Mercado Livre",
-     "img": "assets/img/halteres-le-must-sereia.webp",
-     "price": 311.2,
-     "original_price": 389.0,
-     "price_note": "ou 6x de R$ 51,87 sem juros",
-     "event": "Black Friday",
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-28T09:47:00Z",
-       "p": 311.2
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 311.2
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 311.2
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 311.2
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 311.2
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 311.2
-      }
-     ],
-     "ref_high": 389,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "opcoes": "3 cores",
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": false,
-     "img_ml": "847087-MLB116711904753_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4676737944?pdp_filters=item_id:MLB7377396722&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 22,
-     "vendidos": 25
-    },
-    {
-     "n": "Par de halteres Le Must 4 kg · Peach",
-     "s": "Dois de 2 kg, emborrachados, com bolsa de nylon",
-     "f": "Pesos",
-     "url": "https://meli.la/2ijny6y",
-     "store": "Mercado Livre",
-     "img": "assets/img/halteres-le-must-4kg-peach.webp",
-     "price": 289.49,
-     "original_price": 339.0,
-     "price_note": "ou 6x de R$ 48,25 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-28T09:56:00Z",
-       "p": 289.49
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 289.49
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 289.49
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 289.49
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 289.49
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 289.49
-      }
-     ],
-     "ref_high": 339,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "opcoes": "6 cores",
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": false,
-     "img_ml": "861582-MLB115302276476_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4648731395?pdp_filters=item_id:MLB7377388876&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 22,
-     "vendidos": 25
-    },
-    {
-     "n": "Pesos de pulso e tornozelo Le Must Duo 2,7 kg · Sereia",
-     "s": "1,35 kg cada, para pulsos ou tornozelos, com bolsa",
-     "f": "Pesos",
-     "url": "https://meli.la/1PwzaGQ",
-     "store": "Mercado Livre",
-     "img": "assets/img/braceletes-le-must-sereia.webp",
-     "price": 313.47,
-     "original_price": 389.0,
-     "price_note": "ou 6x de R$ 52,25 sem juros",
-     "event": "Black Friday",
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-28T09:56:00Z",
-       "p": 313.47
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 313.47
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 313.47
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 313.47
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 313.47
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 313.47
-      }
-     ],
-     "ref_high": 389,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "opcoes": "5 cores",
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": false,
-     "img_ml": "806999-MLB116714534403_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4648429037?pdp_filters=item_id:MLB7376980244&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 22,
-     "vendidos": 5
-    },
-    {
-     "n": "Kit Le Must pesos de pulso 1,8 kg + halteres 4 kg · Greige",
-     "s": "Dois pares para treino em casa: pulso/tornozelo e halteres",
-     "f": "Pesos",
-     "url": "https://meli.la/13xwq3D",
-     "store": "Mercado Livre",
-     "img": "assets/img/kit-le-must-greige.webp",
-     "price": 459.9,
-     "original_price": 621.89,
-     "price_note": "ou 9x de R$ 51,10 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-28T09:56:00Z",
-       "p": 459.9
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 459.9
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 459.9
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 459.9
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 459.9
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 459.9
-      }
-     ],
-     "ref_high": 622,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": false,
-     "img_ml": "948719-MLB114586763914_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4695250104?pdp_filters=item_id:MLB7385458014&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 16,
-     "vendidos": 0
-    },
-    {
-     "n": "Kit Le Must Glow: pesos de pulso 2,7 kg + halteres 5 kg · Peach",
-     "s": "Kit completo de pesos de pulso/tornozelo e halteres",
-     "f": "Pesos",
-     "url": "https://meli.la/2xjoZEt",
-     "store": "Mercado Livre",
-     "img": "assets/img/kit-le-must-glow-peach.webp",
-     "price": 554.29,
-     "original_price": 632.19,
-     "price_note": "ou 10x de R$ 55,43 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-28T09:56:00Z",
-       "p": 554.29
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 554.29
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 554.29
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 554.29
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 554.29
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 554.29
-      }
-     ],
-     "ref_high": 633,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": false,
-     "img_ml": "921530-MLB114590431520_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4667883231?pdp_filters=item_id:MLB5039976805&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 16,
-     "vendidos": 1
-    },
-    {
-     "n": "Tapete de yoga e pilates Le Must PU 5 mm · Dark Grey",
-     "s": "Superfície em PU antiderrapante, 5 mm de espessura",
-     "f": "Funcional",
-     "url": "https://meli.la/25oGxA9",
-     "store": "Mercado Livre",
-     "img": "assets/img/tapete-le-must-dark-grey.webp",
-     "price": 273.32,
-     "original_price": 389.0,
-     "price_note": "ou 6x de R$ 45,55 sem juros",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-28T09:56:00Z",
-       "p": 273.32
-      },
-      {
-       "t": "2026-11-28T20:35:00Z",
-       "p": 273.32
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 273.32
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 273.32
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 273.32
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 273.32
-      }
-     ],
-     "ref_high": 389,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": false,
-     "img_ml": "887264-MLB116714334375_082026",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4681634978?pdp_filters=item_id:MLB5034279093&matt_word=prendinicaio&matt_tool=34589480",
-     "comissao": 22,
-     "vendidos": 1
-    },
-    {
-     "n": "Par de halteres rosa 1 kg · peso de mão",
-     "s": "Emborrachados, 15,5 × 4 cm, para pilates e treino de braço",
-     "f": "Pesos",
-     "url": "https://s.shopee.com.br/4fy8cBISLQ",
-     "store": "Shopee",
-     "img": "assets/img/halteres-rosa-1kg-shopee.webp",
-     "price": 115.99,
-     "pix_price": 110.2,
-     "original_price": null,
-     "price_note": "",
-     "event": null,
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-28T10:03:00Z",
-       "p": 110.2
-      },
-      {
-       "t": "2026-11-28T20:40:23Z",
-       "p": 110.2
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 110.2
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 110.2
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 110.2
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 110.2
-      }
-     ],
-     "ref_high": 116,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "opcoes": "1 kg, 1,5 kg e 2 kg",
-     "available": true,
-     "lowest_30d": false,
-     "vendidos": 12
-    },
-    {
-     "n": "Kettlebell macio antiderrapante",
-     "s": "Revestimento macio que protege o piso, com luvas. Mais de mil vendidos",
-     "f": "Pesos",
-     "url": "https://s.shopee.com.br/3VmBEBO8va",
-     "store": "Shopee",
-     "img": "assets/img/kettlebell-macio.webp",
-     "price": 59.98,
-     "original_price": null,
-     "price_note": "",
-     "event": null,
-     "opcoes": "rosa ou azul, vários pesos",
-     "checked_at": "2026-11-29T21:45:55Z",
-     "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-28T10:05:00Z",
-       "p": 59.98
-      },
-      {
-       "t": "2026-11-28T20:40:23Z",
-       "p": 59.98
-      },
-      {
-       "t": "2026-11-28T21:51:39Z",
-       "p": 59.98
-      },
-      {
-       "t": "2026-11-29T09:09:43Z",
-       "p": 59.98
-      },
-      {
-       "t": "2026-11-29T15:17:10Z",
-       "p": 59.98
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 59.98
-      }
-     ],
-     "ref_high": 60,
-     "curadoria": {
-      "por_que": "",
-      "testado": "",
-      "notas": {},
-      "checou": []
-     },
-     "pix_price": null,
-     "available": true,
-     "lowest_30d": false,
-     "img_shopee": "sg-11134201-825a3-mqhr1ou5kwsgcc",
-     "comissao": 9,
-     "vendidos": 1000
-    },
-    {
-     "n": "Halteres ajustáveis",
-     "s": "Até 24 kg cada, troca de carga em segundos",
-     "f": "Pesos"
-    },
-    {
-     "n": "Kettlebell",
-     "s": "Ferro fundido, de 8 a 24 kg",
-     "f": "Pesos"
-    },
-    {
-     "n": "Kit anilhas + barra",
-     "s": "Barra de 1,5 m com anilhas emborrachadas",
-     "f": "Pesos"
-    },
-    {
-     "n": "Corda de pular com rolamento",
-     "s": "Ajustável, pra cardio rápido",
-     "f": "Cardio"
-    },
-    {
-     "n": "Banco regulável",
-     "s": "Inclinação e declínio, até 250 kg",
-     "f": "Bancos e racks"
-    },
-    {
-     "n": "Esteira dobrável",
-     "s": "Pra quem tem pouco espaço",
-     "f": "Cardio"
-    }
-   ]
-  },
-  {
-   "id": "skincare",
+   "id": "skin",
    "icon": "i-skin",
-   "title": "Skin care",
+   "title": "Skin",
    "sub": "Cuidados pra pele de quem sua, pega sol e treina todo dia.",
    "filters": [
     "Todos",
     "Proteção",
     "Tratamento",
-    "Limpeza",
     "Hidratação",
+    "Limpeza",
     "Lábios",
-    "Ferramentas"
+    "Ritual e ferramentas"
    ],
    "items": [
     {
@@ -7687,22 +5972,1716 @@
    ]
   },
   {
-   "id": "acessorios",
-   "icon": "i-acc",
-   "title": "Acessórios",
-   "sub": "Do treino à recuperação: o que faz diferença no dia a dia.",
+   "id": "moda",
+   "icon": "i-roupa",
+   "title": "Moda fitness",
+   "sub": "Roupas e tênis de treino que aguentam o uso e ficam bem.",
    "filters": [
     "Todos",
-    "Treino",
-    "Recuperação",
-    "Tecnologia",
-    "Hidratação"
+    "Leggings e shorts",
+    "Tops",
+    "Meias",
+    "Tênis"
    ],
    "items": [
     {
+     "n": "Short saia fitness cintura alta",
+     "s": "Com short por baixo, não marca. Nota 4,7, mais de 10 mil vendidos",
+     "f": "Leggings e shorts",
+     "url": "https://meli.la/2HQ1Hvs",
+     "store": "Mercado Livre",
+     "img": "assets/img/short-saia-naraka.webp",
+     "price": 29.9,
+     "original_price": null,
+     "price_note": "",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T18:38:00Z",
+       "p": 29.9
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 28.4
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 28.4
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 29.9
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 28.4
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 28.4
+      }
+     ],
+     "ref_high": 80,
+     "official": true,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": 28.4,
+     "available": true,
+     "lowest_30d": true,
+     "img_ml": "649012-MLB114771724993_072026",
+     "link": "https://produto.mercadolivre.com.br/MLB-4307047663-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 24,
+     "vendidos": 10000
+    },
+    {
+     "n": "Kit 6 pares de meias Lupo cano curto",
+     "s": "Algodão, original. Nota 4,9, mais de 250 mil vendidos",
+     "f": "Meias",
+     "url": "https://meli.la/34dC7Av",
+     "store": "Mercado Livre",
+     "img": "assets/img/meias-lupo-6.webp",
+     "price": 64.98,
+     "original_price": null,
+     "price_note": "ou 3x de R$ 21,66 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T18:38:00Z",
+       "p": 64.99
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 47.49
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 47.49
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 64.99
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 64.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 61.74
+      }
+     ],
+     "ref_high": 160,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": 61.74,
+     "available": true,
+     "lowest_30d": false,
+     "img_ml": "866079-MLB72528733758_102023",
+     "official": true,
+     "link": "https://produto.mercadolivre.com.br/MLB-1895593540-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 250000,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/3B9MklwJEt",
+      "official": true,
+      "price": 56.83,
+      "original_price": 95.99,
+      "pix_price": null,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T21:45:55Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 56.83
+       },
+       {
+        "t": "2026-11-29T15:17:10Z",
+        "p": 56.83
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 56.83
+       }
+      ],
+      "vendidos": 10000,
+      "comissao": 12,
+      "lowest_30d": false,
+      "ref_high": 96
+     }
+    },
+    {
+     "n": "Tênis adidas Adizero Drive RC feminino",
+     "s": "Corrida de performance, entressola Lightstrike. Nota 4,9",
+     "f": "Tênis",
+     "url": "https://meli.la/1ySVVue",
+     "store": "Mercado Livre",
+     "img": "assets/img/adizero-drive-rc.webp",
+     "price": 746.0,
+     "original_price": 899.9,
+     "price_note": "ou 3x de R$ 248,67 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T18:38:00Z",
+       "p": 746
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 746.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 746.0
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 746.0
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 746.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 746.0
+      }
+     ],
+     "ref_high": 900,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": true,
+     "img_ml": "738239-MLB108435633107_032026",
+     "official": true,
+     "link": "https://produto.mercadolivre.com.br/MLB-5724907678-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 23,
+     "vendidos": 1000,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/50b0w8pKWI",
+      "official": true,
+      "price": 899.99,
+      "original_price": null,
+      "pix_price": 736.0,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T21:45:55Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 828.0
+       },
+       {
+        "t": "2026-11-29T15:17:10Z",
+        "p": 736.0
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 736.0
+       }
+      ],
+      "vendidos": 1,
+      "comissao": 5,
+      "lowest_30d": false,
+      "ref_high": 900
+     }
+    },
+    {
+     "n": "Tênis adidas X_PLR Path feminino",
+     "s": "Leve, pro treino e o dia a dia. Nota 4,9",
+     "f": "Tênis",
+     "url": "https://meli.la/1ukpBen",
+     "store": "Mercado Livre",
+     "img": "assets/img/adidas-xplr-path.webp",
+     "price": 357.99,
+     "original_price": 499.99,
+     "price_note": "ou 3x de R$ 126 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T18:38:00Z",
+       "p": 377.99
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 357.99
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 357.99
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 357.99
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 357.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 357.99
+      }
+     ],
+     "ref_high": 500,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": true,
+     "img_ml": "613084-MLB114180590829_072026",
+     "official": true,
+     "link": "https://produto.mercadolivre.com.br/MLB-4613868000-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 21,
+     "vendidos": 100
+    },
+    {
+     "n": "Top Lupo LSport Seamless Max",
+     "s": "Sem costura, sustentação firme. Nota 4,9",
+     "f": "Tops",
+     "url": "https://meli.la/2Dh6fgg",
+     "store": "Mercado Livre",
+     "img": "assets/img/top-lupo.webp",
+     "price": 75.9,
+     "original_price": 89.9,
+     "price_note": "ou 3x de R$ 25,30 sem juros",
+     "event": "Black Friday",
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-28T21:49:15Z",
+       "p": 72.1
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 72.1
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 72.1
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 72.1
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 72.1
+      }
+     ],
+     "ref_high": 90,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "available": true,
+     "img_ml": "772493-MLA116445494809_082026",
+     "opcoes": "cores e tamanhos",
+     "official": true,
+     "pix_price": 72.1,
+     "lowest_30d": false,
+     "link": "https://www.mercadolivre.com.br/up/MLBU4827211709?pdp_filters=item_id:MLB7901850918&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 28,
+     "vendidos": 100
+    },
+    {
+     "n": "Legging de compressão",
+     "s": "Não fica transparente no agachamento",
+     "f": "Leggings e shorts"
+    },
+    {
+     "n": "Top de sustentação alta",
+     "s": "Pra treino de impacto",
+     "f": "Tops"
+    },
+    {
+     "n": "Tênis ASICS Novablast 5 feminino",
+     "marca": "ASICS",
+     "s": "Amortecimento macio para os treinos do dia a dia na corrida",
+     "f": "Tênis",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/18bepGW",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5304350391?pdp_filters=item_id:MLB7722347482&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "648778-MLB116899527644_092026",
+     "price": 658.0,
+     "original_price": 899.9,
+     "pix_price": null,
+     "price_note": "ou 3x de R$ 219,33 sem juros",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 658.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 658.0
+      }
+     ],
+     "ref_high": 900,
+     "vendidos": 4,
+     "comissao": 16,
+     "opcoes": "tamanhos",
+     "lowest_30d": false
+    },
+    {
+     "n": "Tênis Reebok Nano X5 Edge feminino",
+     "marca": "Reebok",
+     "s": "Base firme para musculação e funcional, aguenta pular corda e caixa",
+     "f": "Tênis",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2V2hEfq",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4998562955?pdp_filters=item_id:MLB5158620123&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "784390-MLB115488136800_082026",
+     "price": 769.3,
+     "original_price": 1099.0,
+     "pix_price": null,
+     "price_note": "ou 10x de R$ 76,93 sem juros",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 769.3
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 769.3
+      }
+     ],
+     "ref_high": 1099,
+     "vendidos": 4,
+     "comissao": 16,
+     "opcoes": "tamanhos",
+     "lowest_30d": false
+    },
+    {
+     "n": "Tênis adidas Dropset 4 Power Trainer feminino",
+     "marca": "adidas",
+     "s": "Salto baixo e estável para agachamento e levantamento",
+     "f": "Tênis",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1hX9S9i",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5154375112?pdp_filters=item_id:MLB7612347050&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "847856-MLB117414688669_092026",
+     "price": 749.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "ou 10x de R$ 74,99 sem juros",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 749.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 749.9
+      }
+     ],
+     "ref_high": 750,
+     "vendidos": 25,
+     "comissao": 16,
+     "opcoes": "tamanhos",
+     "lowest_30d": false
+    },
+    {
+     "n": "Kit 3 pares de meias Lupo antiderrapantes",
+     "marca": "Lupo",
+     "s": "Sola que segura no reformer e no mat. Nota 4,8, mais de 500 vendidos",
+     "f": "Meias",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2AMqgcM",
+     "link": "https://produto.mercadolivre.com.br/MLB-4028672473-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "622799-MLB99850141870_122025",
+     "price": 78.99,
+     "original_price": null,
+     "pix_price": 75.04,
+     "price_note": "ou 3x de R$ 26,33 sem juros",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 75.04
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 75.04
+      }
+     ],
+     "ref_high": 79,
+     "vendidos": 500,
+     "comissao": 16,
+     "opcoes": "cores",
+     "lowest_30d": false
+    },
+    {
+     "n": "Meia Puket Pansock antiderrapante",
+     "marca": "Puket",
+     "s": "Sola emborrachada para Pilates e yoga. Nota 4,8, mais de mil vendidos",
+     "f": "Meias",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2XAqegx",
+     "link": "https://produto.mercadolivre.com.br/MLB-2666181659-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "792109-MLB50186050067_062022",
+     "price": 39.99,
+     "original_price": 49.99,
+     "pix_price": 37.99,
+     "price_note": "",
+     "event": "Black Friday",
+     "available": true,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 37.99
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 37.99
+      }
+     ],
+     "ref_high": 50,
+     "vendidos": 1000,
+     "comissao": 16,
+     "opcoes": "cores e tamanhos",
+     "lowest_30d": false
+    },
+    {
+     "n": "Meia sapatilha Trifil antiderrapante",
+     "marca": "Trifil",
+     "s": "Modelo sapatilha, com pontos antiderrapantes. Nota 4,7, mais de mil vendidos",
+     "f": "Meias",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1qKh2dn",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3967350586?pdp_filters=item_id:MLB6762163272&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "737436-MLB111594575931_052026",
+     "price": 24.84,
+     "original_price": 34.99,
+     "pix_price": 23.6,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-29T19:05:31Z",
+       "p": 23.6
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 23.6
+      }
+     ],
+     "ref_high": 35,
+     "vendidos": 1000,
+     "comissao": 16,
+     "opcoes": "cores",
+     "lowest_30d": false
+    }
+   ]
+  },
+  {
+   "id": "suplementos",
+   "icon": "i-sup",
+   "title": "Suplementos",
+   "sub": "Só de lojas oficiais e vendedores com reputação máxima. Nada de pote sem procedência.",
+   "filters": [
+    "Todos",
+    "Proteína",
+    "Creatina",
+    "Café e energia",
+    "Vitaminas e minerais"
+   ],
+   "items": [
+    {
+     "n": "Whey Adaptogen Tasty 3W 900 g · Chocomaltine",
+     "s": "24 g de proteína por dose. Nota 4,9, mais de 50 mil vendidos",
+     "f": "Proteína",
+     "url": "https://meli.la/1jBchXw",
+     "store": "Mercado Livre",
+     "img": "assets/img/whey-tasty-chocomaltine.webp",
+     "price": 225.0,
+     "original_price": 320.0,
+     "price_note": "ou 3x de R$ 75 sem juros",
+     "event": "Black Friday",
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-28T21:49:15Z",
+       "p": 225
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 225.0
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 225.0
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 202.5
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 202.5
+      }
+     ],
+     "ref_high": 320,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "available": true,
+     "img_ml": "729208-MLB89539135099_082025",
+     "official": true,
+     "pix_price": 202.5,
+     "lowest_30d": false,
+     "link": "https://www.mercadolivre.com.br/up/MLBU3054902346?pdp_filters=item_id:MLB3994461287&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 12,
+     "vendidos": 1000,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/4fyAXWqbCC",
+      "official": true,
+      "price": 307.99,
+      "original_price": null,
+      "pix_price": 292.6,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T21:45:55Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 292.6
+       },
+       {
+        "t": "2026-11-29T15:17:10Z",
+        "p": 292.6
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 292.6
+       }
+      ],
+      "vendidos": 5000,
+      "comissao": 13,
+      "lowest_30d": false,
+      "ref_high": 308
+     }
+    },
+    {
+     "n": "Whey Adaptogen Tasty 3W 912 g · Brigadeiro",
+     "s": "24 g de proteína por dose. Nota 4,9, mais de mil vendidos",
+     "f": "Proteína",
+     "url": "https://meli.la/1oRAmxt",
+     "store": "Mercado Livre",
+     "img": "assets/img/whey-tasty-brigadeiro.webp",
+     "price": 216.0,
+     "original_price": null,
+     "price_note": "ou 3x de R$ 72 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T18:38:00Z",
+       "p": 216
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 216.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 216.0
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 216.0
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 216.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 216.0
+      }
+     ],
+     "ref_high": 249,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": true,
+     "img_ml": "756341-MLA99964932045_112025",
+     "official": true,
+     "link": "https://www.mercadolivre.com.br/p/MLB53586075?pdp_filters=item_id:MLB4487302227&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 12,
+     "vendidos": 1000
+    },
+    {
+     "n": "Whey JoyPro Shark Pro 900 g · Brigadeiro",
+     "s": "20 g de proteína por dose, zero glúten. Nota 4,8, mais de mil vendidos",
+     "f": "Proteína",
+     "url": "https://meli.la/1xL7bZp",
+     "store": "Mercado Livre",
+     "img": "assets/img/whey-joypro.webp",
+     "price": 114.9,
+     "original_price": null,
+     "price_note": "ou 3x de R$ 38,30 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T18:38:00Z",
+       "p": 107.1
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 114.9
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 114.9
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 114.9
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 114.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 108.01
+      }
+     ],
+     "ref_high": 160,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": 108.01,
+     "available": true,
+     "lowest_30d": false,
+     "img_ml": "957634-MLA105967054178_022026",
+     "link": "https://www.mercadolivre.com.br/p/MLB65263900?pdp_filters=item_id:MLB8041718308&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 12,
+     "vendidos": 1000
+    },
+    {
+     "n": "Caffeine Army Supercoffee Língua de Gato 220 g",
+     "s": "Café funcional com cafeína pra energia e foco. Nota 4,9, mais de 10 mil vendidos",
+     "f": "Café e energia",
+     "url": "https://meli.la/14iJDRJ",
+     "store": "Mercado Livre",
+     "img": "assets/img/supercoffee.webp",
+     "price": 109.0,
+     "original_price": null,
+     "price_note": "ou 4x de R$ 27,25 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T17:57:00Z",
+       "p": 119.29
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 99.45
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 99.45
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 99.45
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 117.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 109.0
+      }
+     ],
+     "ref_high": 155,
+     "official": true,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": false,
+     "img_ml": "650348-MLA99505729600_112025",
+     "link": "https://www.mercadolivre.com.br/p/MLB42563317?pdp_filters=item_id:MLB5342811416&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 12,
+     "vendidos": 10000,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/4qHajppxrF",
+      "official": true,
+      "price": 154.9,
+      "original_price": null,
+      "pix_price": 140.51,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T21:45:55Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 140.51
+       },
+       {
+        "t": "2026-11-29T15:17:10Z",
+        "p": 140.51
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 140.51
+       }
+      ],
+      "vendidos": 448,
+      "comissao": null,
+      "lowest_30d": false,
+      "ref_high": 155
+     }
+    },
+    {
+     "n": "Kit Creatina Gummy My Fit (2 potes)",
+     "s": "Creatina em goma, sabores chiclete e maçã verde, zero açúcar",
+     "f": "Creatina",
+     "url": "https://meli.la/314AWDD",
+     "store": "Mercado Livre",
+     "img": "assets/img/creatina-gummy.webp",
+     "price": 150.34,
+     "original_price": 208.95,
+     "price_note": "ou 3x de R$ 50,11 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T17:57:00Z",
+       "p": 150.34
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 150.34
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 150.34
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 150.34
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 150.34
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 150.34
+      }
+     ],
+     "ref_high": 209,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": true,
+     "img_ml": "652217-MLA117087009027_092026",
+     "official": true,
+     "link": "https://www.mercadolivre.com.br/p/MLB78842938?pdp_filters=item_id:MLB7612043898&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 20,
+     "vendidos": 100
+    },
+    {
+     "n": "Whey isolado 900 g",
+     "s": "Mais proteína por dose, menos lactose",
+     "f": "Proteína"
+    },
+    {
+     "n": "Creatina Max Titanium 300 g",
+     "s": "Creatina monohidratada pura, 0% sódio, sem glúten",
+     "f": "Creatina",
+     "url": "https://s.shopee.com.br/7pv1WfxoBY",
+     "store": "Shopee",
+     "img": "assets/img/creatina-max-titanium.webp",
+     "price": 41.0,
+     "price_note": "",
+     "official": true,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T20:44:00Z",
+       "p": 35.7
+      },
+      {
+       "t": "2026-11-28T20:40:23Z",
+       "p": 41.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 41.0
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 41.0
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 41.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 41.0
+      }
+     ],
+     "ref_high": 41,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "original_price": null,
+     "pix_price": null,
+     "event": null,
+     "available": true,
+     "lowest_30d": false,
+     "comissao": null,
+     "vendidos": 60000
+    },
+    {
+     "n": "Pré-treino",
+     "s": "Com cafeína, dose clara no rótulo",
+     "f": "Café e energia"
+    },
+    {
+     "n": "Multivitamínico",
+     "s": "Uso diário, 60 cápsulas",
+     "f": "Vitaminas e minerais"
+    },
+    {
+     "n": "Ômega 3",
+     "s": "Alta concentração de EPA e DHA",
+     "f": "Vitaminas e minerais"
+    }
+   ]
+  },
+  {
+   "id": "alimentacao",
+   "title": "Alimentação",
+   "sub": "Snacks, bebidas e eletrólitos para antes e depois do treino.",
+   "icon": "i-sup",
+   "filters": [
+    "Todos",
+    "Barrinhas",
+    "Pastas",
+    "Lanches",
+    "Bebidas",
+    "Eletrólitos"
+   ],
+   "items": []
+  },
+  {
+   "id": "equipamentos-tech",
+   "title": "Equipamentos e tecnologia",
+   "sub": "Treino em casa, relógio, recuperação e o que vai na bolsa.",
+   "icon": "i-eq",
+   "filters": [
+    "Todos",
+    "Treino em casa",
+    "Tecnologia",
+    "Recuperação",
+    "Dia a dia"
+   ],
+   "items": [
+    {
+     "n": "Bike spinning Kikos S1200",
+     "s": "Roda de inércia de 13 kg. Nota 5,0",
+     "f": "Treino em casa",
+     "url": "https://meli.la/31M8xj2",
+     "store": "Mercado Livre",
+     "img": "assets/img/bike-kikos-s1200.webp",
+     "price": 1659.0,
+     "original_price": null,
+     "price_note": "ou 10x de R$ 165,90 sem juros na opção de compra mais barata do anúncio",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T18:30:00Z",
+       "p": 1708
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 1647.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 1526.0
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 1647.0
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 1526.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 1526.0
+      }
+     ],
+     "ref_high": 3699,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": 1526.0,
+     "available": true,
+     "lowest_30d": true,
+     "img_ml": "664208-MLA116663653779_082026",
+     "official": true,
+     "link": "https://www.mercadolivre.com.br/p/MLB78208893?pdp_filters=item_id:MLB5132254575&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 25,
+     "alt": {
+      "store": "Shopee",
+      "url": "https://s.shopee.com.br/5AuR8RohBL",
+      "official": true,
+      "price": 1898.9,
+      "original_price": null,
+      "pix_price": 1654.99,
+      "price_note": "",
+      "event": null,
+      "available": true,
+      "checked_at": "2026-11-29T21:45:55Z",
+      "price_source": "navegador",
+      "seen": [
+       {
+        "t": "2026-11-29T15:04:15Z",
+        "p": 1654.99
+       },
+       {
+        "t": "2026-11-29T15:17:10Z",
+        "p": 1654.99
+       },
+       {
+        "t": "2026-11-29T21:45:55Z",
+        "p": 1654.99
+       }
+      ],
+      "vendidos": 0,
+      "comissao": null,
+      "lowest_30d": false,
+      "ref_high": 1899
+     }
+    },
+    {
+     "n": "Bola de pilates 65 cm com bomba",
+     "s": "Antiestouro, suporta até 150 kg. Nota 4,8, mais de mil vendidos",
+     "f": "Treino em casa",
+     "url": "https://meli.la/18H1vbv",
+     "store": "Mercado Livre",
+     "img": "assets/img/bola-pilates.webp",
+     "price": 44.73,
+     "original_price": 69.9,
+     "price_note": "",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T18:30:00Z",
+       "p": 44.03
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 44.73
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 44.73
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 44.73
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 44.73
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 44.73
+      }
+     ],
+     "ref_high": 70,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": false,
+     "img_ml": "878735-MLA111877899706_062026",
+     "foco": "70% 60% 1.2",
+     "link": "https://www.mercadolivre.com.br/p/MLB73046984?pdp_filters=item_id:MLB6210971618&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 24,
+     "vendidos": 1000
+    },
+    {
+     "n": "Kit halteres e anilhas ajustáveis 15 kg",
+     "s": "Vira halteres, barra ou kettlebell. Nota 4,8, mais de mil vendidos",
+     "f": "Treino em casa",
+     "url": "https://meli.la/241xkQ1",
+     "store": "Mercado Livre",
+     "img": "assets/img/halteres-15kg.webp",
+     "price": 228.0,
+     "original_price": null,
+     "price_note": "ou 3x de R$ 76 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-22T17:57:00Z",
+       "p": 228
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 228.0
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 228.0
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 228.0
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 228.0
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 228.0
+      }
+     ],
+     "ref_high": 630,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": true,
+     "img_ml": "739433-MLA107121023598_022026",
+     "link": "https://www.mercadolivre.com.br/p/MLB51527013?pdp_filters=item_id:MLB5489182432&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 23,
+     "vendidos": 1000
+    },
+    {
+     "n": "Par de halteres Le Must 5 kg · Sereia",
+     "s": "Dois de 2,5 kg, emborrachados, com bolsa de nylon. Nota 5,0",
+     "f": "Treino em casa",
+     "url": "https://meli.la/1fE2qYs",
+     "store": "Mercado Livre",
+     "img": "assets/img/halteres-le-must-sereia.webp",
+     "price": 311.2,
+     "original_price": 389.0,
+     "price_note": "ou 6x de R$ 51,87 sem juros",
+     "event": "Black Friday",
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-28T09:47:00Z",
+       "p": 311.2
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 311.2
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 311.2
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 311.2
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 311.2
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 311.2
+      }
+     ],
+     "ref_high": 389,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "3 cores",
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": false,
+     "img_ml": "847087-MLB116711904753_082026",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4676737944?pdp_filters=item_id:MLB7377396722&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 22,
+     "vendidos": 25
+    },
+    {
+     "n": "Par de halteres Le Must 4 kg · Peach",
+     "s": "Dois de 2 kg, emborrachados, com bolsa de nylon",
+     "f": "Treino em casa",
+     "url": "https://meli.la/2ijny6y",
+     "store": "Mercado Livre",
+     "img": "assets/img/halteres-le-must-4kg-peach.webp",
+     "price": 289.49,
+     "original_price": 339.0,
+     "price_note": "ou 6x de R$ 48,25 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-28T09:56:00Z",
+       "p": 289.49
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 289.49
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 289.49
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 289.49
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 289.49
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 289.49
+      }
+     ],
+     "ref_high": 339,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "6 cores",
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": false,
+     "img_ml": "861582-MLB115302276476_082026",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4648731395?pdp_filters=item_id:MLB7377388876&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 22,
+     "vendidos": 25
+    },
+    {
+     "n": "Pesos de pulso e tornozelo Le Must Duo 2,7 kg · Sereia",
+     "s": "1,35 kg cada, para pulsos ou tornozelos, com bolsa",
+     "f": "Treino em casa",
+     "url": "https://meli.la/1PwzaGQ",
+     "store": "Mercado Livre",
+     "img": "assets/img/braceletes-le-must-sereia.webp",
+     "price": 313.47,
+     "original_price": 389.0,
+     "price_note": "ou 6x de R$ 52,25 sem juros",
+     "event": "Black Friday",
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-28T09:56:00Z",
+       "p": 313.47
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 313.47
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 313.47
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 313.47
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 313.47
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 313.47
+      }
+     ],
+     "ref_high": 389,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "5 cores",
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": false,
+     "img_ml": "806999-MLB116714534403_082026",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4648429037?pdp_filters=item_id:MLB7376980244&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 22,
+     "vendidos": 5
+    },
+    {
+     "n": "Kit Le Must pesos de pulso 1,8 kg + halteres 4 kg · Greige",
+     "s": "Dois pares para treino em casa: pulso/tornozelo e halteres",
+     "f": "Treino em casa",
+     "url": "https://meli.la/13xwq3D",
+     "store": "Mercado Livre",
+     "img": "assets/img/kit-le-must-greige.webp",
+     "price": 459.9,
+     "original_price": 621.89,
+     "price_note": "ou 9x de R$ 51,10 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-28T09:56:00Z",
+       "p": 459.9
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 459.9
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 459.9
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 459.9
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 459.9
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 459.9
+      }
+     ],
+     "ref_high": 622,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": false,
+     "img_ml": "948719-MLB114586763914_082026",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4695250104?pdp_filters=item_id:MLB7385458014&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 0
+    },
+    {
+     "n": "Kit Le Must Glow: pesos de pulso 2,7 kg + halteres 5 kg · Peach",
+     "s": "Kit completo de pesos de pulso/tornozelo e halteres",
+     "f": "Treino em casa",
+     "url": "https://meli.la/2xjoZEt",
+     "store": "Mercado Livre",
+     "img": "assets/img/kit-le-must-glow-peach.webp",
+     "price": 554.29,
+     "original_price": 632.19,
+     "price_note": "ou 10x de R$ 55,43 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-28T09:56:00Z",
+       "p": 554.29
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 554.29
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 554.29
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 554.29
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 554.29
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 554.29
+      }
+     ],
+     "ref_high": 633,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": false,
+     "img_ml": "921530-MLB114590431520_082026",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4667883231?pdp_filters=item_id:MLB5039976805&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 16,
+     "vendidos": 1
+    },
+    {
+     "n": "Tapete de yoga e pilates Le Must PU 5 mm · Dark Grey",
+     "s": "Superfície em PU antiderrapante, 5 mm de espessura",
+     "f": "Treino em casa",
+     "url": "https://meli.la/25oGxA9",
+     "store": "Mercado Livre",
+     "img": "assets/img/tapete-le-must-dark-grey.webp",
+     "price": 273.32,
+     "original_price": 389.0,
+     "price_note": "ou 6x de R$ 45,55 sem juros",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-28T09:56:00Z",
+       "p": 273.32
+      },
+      {
+       "t": "2026-11-28T20:35:00Z",
+       "p": 273.32
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 273.32
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 273.32
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 273.32
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 273.32
+      }
+     ],
+     "ref_high": 389,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": false,
+     "img_ml": "887264-MLB116714334375_082026",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4681634978?pdp_filters=item_id:MLB5034279093&matt_word=prendinicaio&matt_tool=34589480",
+     "comissao": 22,
+     "vendidos": 1
+    },
+    {
+     "n": "Par de halteres rosa 1 kg · peso de mão",
+     "s": "Emborrachados, 15,5 × 4 cm, para pilates e treino de braço",
+     "f": "Treino em casa",
+     "url": "https://s.shopee.com.br/4fy8cBISLQ",
+     "store": "Shopee",
+     "img": "assets/img/halteres-rosa-1kg-shopee.webp",
+     "price": 115.99,
+     "pix_price": 110.2,
+     "original_price": null,
+     "price_note": "",
+     "event": null,
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-28T10:03:00Z",
+       "p": 110.2
+      },
+      {
+       "t": "2026-11-28T20:40:23Z",
+       "p": 110.2
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 110.2
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 110.2
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 110.2
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 110.2
+      }
+     ],
+     "ref_high": 116,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "opcoes": "1 kg, 1,5 kg e 2 kg",
+     "available": true,
+     "lowest_30d": false,
+     "vendidos": 12
+    },
+    {
+     "n": "Kettlebell macio antiderrapante",
+     "s": "Revestimento macio que protege o piso, com luvas. Mais de mil vendidos",
+     "f": "Treino em casa",
+     "url": "https://s.shopee.com.br/3VmBEBO8va",
+     "store": "Shopee",
+     "img": "assets/img/kettlebell-macio.webp",
+     "price": 59.98,
+     "original_price": null,
+     "price_note": "",
+     "event": null,
+     "opcoes": "rosa ou azul, vários pesos",
+     "checked_at": "2026-11-29T21:45:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-28T10:05:00Z",
+       "p": 59.98
+      },
+      {
+       "t": "2026-11-28T20:40:23Z",
+       "p": 59.98
+      },
+      {
+       "t": "2026-11-28T21:51:39Z",
+       "p": 59.98
+      },
+      {
+       "t": "2026-11-29T09:09:43Z",
+       "p": 59.98
+      },
+      {
+       "t": "2026-11-29T15:17:10Z",
+       "p": 59.98
+      },
+      {
+       "t": "2026-11-29T21:45:55Z",
+       "p": 59.98
+      }
+     ],
+     "ref_high": 60,
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "pix_price": null,
+     "available": true,
+     "lowest_30d": false,
+     "img_shopee": "sg-11134201-825a3-mqhr1ou5kwsgcc",
+     "comissao": 9,
+     "vendidos": 1000
+    },
+    {
+     "n": "Halteres ajustáveis",
+     "s": "Até 24 kg cada, troca de carga em segundos",
+     "f": "Treino em casa"
+    },
+    {
+     "n": "Kettlebell",
+     "s": "Ferro fundido, de 8 a 24 kg",
+     "f": "Treino em casa"
+    },
+    {
+     "n": "Corda de pular com rolamento",
+     "s": "Ajustável, pra cardio rápido",
+     "f": "Treino em casa"
+    },
+    {
+     "n": "Esteira dobrável",
+     "s": "Pra quem tem pouco espaço",
+     "f": "Treino em casa"
+    },
+    {
      "n": "Coqueteleira Zelvi 500 ml com 3 compartimentos",
      "s": "Porta-suplemento e cápsulas, mola de inox, livre de BPA. Nota 4,8",
-     "f": "Hidratação",
+     "f": "Dia a dia",
      "url": "https://meli.la/1HoQjwv",
      "store": "Mercado Livre",
      "img": "assets/img/coqueteleira-zelvi.webp",
@@ -7757,7 +7736,7 @@
     {
      "n": "Coqueteleira de aço inox 900 ml",
      "s": "Com mola misturadora e compartimento pro whey. Nota 4,9, mais de mil vendidos",
-     "f": "Hidratação",
+     "f": "Dia a dia",
      "url": "https://meli.la/31s5EVS",
      "store": "Mercado Livre",
      "img": "assets/img/coqueteleira-inox-900.webp",
@@ -7811,7 +7790,7 @@
     {
      "n": "Garrafa térmica Stanley Aerolight Transit 591 ml · Rose Quartz",
      "s": "Leve, mantém gelado por horas e cabe no porta-copo do carro",
-     "f": "Hidratação",
+     "f": "Dia a dia",
      "url": "https://meli.la/2KU2yLZ",
      "store": "Mercado Livre",
      "img_ml": "676373-MLA111923889600_062026",
@@ -7858,7 +7837,7 @@
     {
      "n": "Kit 3 mini hip bands EX",
      "s": "Faixas elásticas de tecido em 3 intensidades. Nota 4,6, mais de 5 mil vendidos",
-     "f": "Treino",
+     "f": "Treino em casa",
      "url": "https://meli.la/1QDnWBx",
      "store": "Mercado Livre",
      "img": "assets/img/hip-bands-ex.webp",
@@ -7913,7 +7892,7 @@
     {
      "n": "Kit 3 faixas de cabelo para treino",
      "s": "Unissex, segura o suor e o cabelo. Nota 4,6, mais de mil vendidos",
-     "f": "Treino",
+     "f": "Dia a dia",
      "url": "https://meli.la/2h7M7d7",
      "store": "Mercado Livre",
      "img": "assets/img/faixas-cabelo.webp",
@@ -8129,16 +8108,6 @@
      "link": "https://www.mercadolivre.com.br/p/MLB54112151?pdp_filters=item_id:MLB7345630164&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 24,
      "vendidos": 1000
-    },
-    {
-     "n": "Strap e munhequeira",
-     "s": "Mais pegada no levantamento terra",
-     "f": "Treino"
-    },
-    {
-     "n": "Cinto de musculação",
-     "s": "Couro, apoio lombar",
-     "f": "Treino"
     },
     {
      "n": "Pistola de massagem",

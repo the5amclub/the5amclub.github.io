@@ -17,7 +17,7 @@ Formato de leituras.json (uma entrada por produto lido):
     {"url": "https://s.shopee.com.br/7pv1WfxoBY", "available": false}
   ]
 Campos opcionais: original_price, pix_price, price_note, event, page_url,
-vendidos (número: "+10 mil vendidos" → 10000), comissao (% de ganho do afiliado, ex.: 12),
+vendidos (número: "+10 mil vendidos" → 10000), comissao (% da barra "GANHOS" do ML, lida com robo/ganhos.js em toda rodada),
 img_ml (id da foto do Mercado Livre, ex.: "658143-MLA117210276732_102026") e img_shopee (id do arquivo da foto na Shopee).
 "price" é o preço à vista que a página mostra em destaque. Produto sem estoque: "available": false.
 """
@@ -70,6 +70,9 @@ def cmd_lista():
     out = [{"n": it["n"] + ("" if o is it else " (outra loja)"), "categoria": c["id"],
             "loja": o.get("store", "Mercado Livre"), "url": o["url"],
             "link_direto": o.get("link"), "page_url": o.get("page_url") or o.get("ml_url"),
+            # página do produto onde aparece a barra "GANHOS X%" (só ML): abrir em toda rodada e rodar robo/ganhos.js
+            "ler_ganhos": o.get("link") if o.get("store", "Mercado Livre") == "Mercado Livre" else None,
+            "comissao_atual": o.get("comissao"),
             "ultimo_preco": o.get("price")} for c, it, o in offers(data)]
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
@@ -89,7 +92,7 @@ def cmd_aplicar(path):
     by_url = {o["url"]: o for _, _, o in offers(data)}
     nomes = {o["url"]: it["n"] + ("" if o is it else " (outra loja)") for _, it, o in offers(data)}
     t = now_iso()
-    ok, esgotados, suspeitos, faltando = 0, 0, [], []
+    ok, esgotados, suspeitos, faltando, comissoes = 0, 0, [], [], []
     print("COMPARATIVO (antes → agora)")
     for r in leituras:
         it = by_url.get(r.get("url"))
@@ -99,9 +102,13 @@ def cmd_aplicar(path):
         nome = nomes[r["url"]]
         if r.get("page_url"):
             it["page_url"] = r["page_url"]
-        for k in ("vendidos", "comissao"):  # dados para a matriz e para os destaques
-            if r.get(k) is not None:
-                it[k] = r[k]
+        if r.get("vendidos") is not None:  # dados para a matriz e para os destaques
+            it["vendidos"] = r["vendidos"]
+        if r.get("comissao") is not None:  # barra GANHOS do ML (robo/ganhos.js), lida em toda rodada
+            antes = it.get("comissao")
+            it["comissao"], it["comissao_em"] = r["comissao"], t
+            if antes is not None and antes != r["comissao"]:
+                comissoes.append(f"{nome}: {antes}% → {r['comissao']}%")
         for k in ("img_ml", "img_shopee"):  # foto principal do anúncio, lida pelo robô
             if r.get(k):
                 it[k] = r[k]
@@ -147,6 +154,10 @@ def cmd_aplicar(path):
     save(data)
     print(f"\nResumo: {ok} atualizados, {esgotados} esgotados, {len(faltando)} sem preço, "
           f"{len(suspeitos)} suspeitos, {len(nao_lidos)} não lidos, de {len(by_url)} produtos")
+    lidas = sum(1 for r in leituras if r.get("comissao") is not None)
+    print(f"Comissão lida em {lidas} anúncios; {len(comissoes)} mudaram")
+    for c in comissoes:
+        print(f"[comissão] {c}")
     for s in suspeitos:
         print(f"[suspeito, não gravado] {s}")
     for n in faltando + nao_lidos:

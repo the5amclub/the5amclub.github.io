@@ -12,14 +12,14 @@
 <meta property="og:site_name" content="The 5am Club">
 <meta property="og:url" content="https://the5amclub.github.io/">
 <meta property="og:title" content="The 5am Club · curadoria para o seu melhor horário">
-<meta property="og:description" content="Skincare, moda fit, suplementos e equipamentos escolhidos um a um para a sua rotina da manhã.">
+<meta property="og:description" content="Skincare, corpo e cabelo, moda fit, suplementos e equipamentos escolhidos um a um para a sua rotina da manhã.">
 <meta property="og:image" content="https://the5amclub.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The 5am Club: curadoria para o seu melhor horário">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://the5amclub.github.io/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The 5am Club","sameAs":["https://www.instagram.com/the5amclub.br/"],"url":"https://the5amclub.github.io/","inLanguage":"pt-BR","potentialAction":{"@type":"SearchAction","target":"https://the5amclub.github.io/?q={search_term_string}","query-input":"required name=search_term_string"},"description":"Curadoria de skincare, moda fitness, suplementos, equipamentos de treino e acessórios para a rotina da manhã."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The 5am Club","sameAs":["https://www.instagram.com/the5amclub.br/"],"url":"https://the5amclub.github.io/","inLanguage":"pt-BR","potentialAction":{"@type":"SearchAction","target":"https://the5amclub.github.io/?q={search_term_string}","query-input":"required name=search_term_string"},"description":"Curadoria de skincare, corpo e cabelo, moda fitness, suplementos, equipamentos e tecnologia para a rotina da manhã."}</script>
 <link rel="canonical" href="https://the5amclub.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -115,6 +115,7 @@ h1,h2,h3{font-family:var(--display);font-weight:900;text-wrap:balance;margin:0;l
 .sec-head .hand{color:var(--sunrise);font-size:22px;white-space:nowrap}
 
 /* Category rail */
+[hidden]{display:none!important}
 .rail{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 6px;margin:0 -18px;padding-left:18px;padding-right:18px}
 .rail::-webkit-scrollbar{display:none}
 .cat{flex:none;display:flex;flex-direction:column;align-items:center;gap:8px;width:84px;text-align:center;font-size:13px;font-weight:500}
@@ -315,6 +316,7 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
     <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-sup" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="12" width="22" height="31" rx="5"/><path d="M15 12V7h18v5M13 22h22M13 34h22"/></g></symbol>
     <symbol id="i-eq" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="15" width="7" height="18" rx="2"/><rect x="35" y="15" width="7" height="18" rx="2"/><path d="M13 24h22M3 20v8M45 20v8"/></g></symbol>
+    <symbol id="i-alim" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="17" width="36" height="14" rx="5"/><path d="M16 17l-4 14M25 17l-4 14M34 17l-4 14"/></g></symbol>
     <symbol id="i-acc" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20c0-8 6-14 14-14s14 6 14 14"/><path d="M10 20v6a14 14 0 0 0 28 0v-6"/><path d="M10 26h28"/></g></symbol>
     <symbol id="i-tech" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="13" width="22" height="22" rx="6"/><path d="M18 13l2-8h8l2 8M18 35l2 8h8l2-8M19 25h3l2-4 2 7 2-3h2"/></g></symbol>
     <symbol id="i-roupa" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 6l-11 7 5 8 4-2v23h18V19l4 2 5-8-11-7c-1 4-4 6-7 6s-6-2-7-6z"/></g></symbol>
@@ -327,12 +329,12 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
   <div class="wrap">
     <a href="#topo" class="logo" aria-label="The 5am Club, início"><i>the</i><b>5am</b><svg class="sun" viewBox="0 0 100 62" style="color:var(--sunrise)"><use href="#i-sun"/></svg><b>club</b></a>
     <ul>
-      <li><a href="#skincare">Skincare</a></li>
-      <li><a href="#corpo-cabelo">Corpo e cabelo</a></li>
-      <li><a href="#moda">Moda fit</a></li>
-      <li><a href="#suplementos">Suplementos</a></li>
-      <li><a href="#equipamentos">Equipamentos</a></li>
-      <li><a href="#acessorios">Acessórios</a></li>
+      <li><a href="#skin" data-cat="skin">Skincare</a></li>
+      <li><a href="#corpo-cabelo" data-cat="corpo-cabelo">Corpo e cabelo</a></li>
+      <li><a href="#moda" data-cat="moda">Moda fit</a></li>
+      <li><a href="#suplementos" data-cat="suplementos">Suplementos</a></li>
+      <li><a href="#alimentacao" data-cat="alimentacao">Alimentação</a></li>
+      <li><a href="#equipamentos-tech" data-cat="equipamentos-tech">Equipamentos</a></li>
     </ul>
     <span class="spacer"></span>
     <a class="find" href="#busca" aria-label="Buscar produtos"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
@@ -370,12 +372,12 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
     </form>
     <p class="search-info" id="buscaInfo" role="status" aria-live="polite"></p>
     <nav class="rail" aria-label="Categorias">
-      <a class="cat" href="#skincare"><span class="c bg-rosa"><svg><use href="#i-skin"/></svg></span>skincare</a>
-      <a class="cat" href="#corpo-cabelo"><span class="c bg-ceu"><svg><use href="#i-corpo"/></svg></span>corpo e cabelo</a>
-      <a class="cat" href="#moda"><span class="c bg-lima"><svg><use href="#i-roupa"/></svg></span>moda fit</a>
-      <a class="cat" href="#suplementos"><span class="c bg-ceu"><svg><use href="#i-sup"/></svg></span>suplementos</a>
-      <a class="cat" href="#equipamentos"><span class="c bg-sunrise"><svg><use href="#i-eq"/></svg></span>equipamentos</a>
-      <a class="cat" href="#acessorios"><span class="c" style="background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)"><svg><use href="#i-acc"/></svg></span>acessórios</a>
+      <a class="cat" href="#skin" data-cat="skin"><span class="c bg-rosa"><svg><use href="#i-skin"/></svg></span>skincare</a>
+      <a class="cat" href="#corpo-cabelo" data-cat="corpo-cabelo"><span class="c bg-ceu"><svg><use href="#i-corpo"/></svg></span>corpo e cabelo</a>
+      <a class="cat" href="#moda" data-cat="moda"><span class="c bg-lima"><svg><use href="#i-roupa"/></svg></span>moda fit</a>
+      <a class="cat" href="#suplementos" data-cat="suplementos"><span class="c bg-ceu"><svg><use href="#i-sup"/></svg></span>suplementos</a>
+      <a class="cat" href="#alimentacao" data-cat="alimentacao"><span class="c" style="background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)"><svg><use href="#i-alim"/></svg></span>alimentação</a>
+      <a class="cat" href="#equipamentos-tech" data-cat="equipamentos-tech"><span class="c bg-sunrise"><svg><use href="#i-eq"/></svg></span>equipamentos e tech</a>
     </nav>
 
     <section id="manha" aria-labelledby="manhaTitle">
@@ -420,7 +422,9 @@ const brl0 = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maxi
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const slug = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const COLORS = {rosa:"var(--rosa)", sunrise:"var(--sunrise)", lima:"var(--lima)", ceu:"var(--ceu)"};
-const CAT_COLOR = {skincare:"var(--rosa)", "corpo-cabelo":"var(--ceu)", moda:"var(--lima)", suplementos:"var(--ceu)", equipamentos:"var(--sunrise)", acessorios:"var(--ceu)"};
+const CAT_COLOR = {skin:"var(--rosa)", "corpo-cabelo":"var(--ceu)", moda:"var(--lima)", suplementos:"var(--ceu)", alimentacao:"var(--lima)", "equipamentos-tech":"var(--sunrise)"};
+/* endereços antigos das categorias (links compartilhados antes da migração de 30/11/2026) */
+const OLD_CAT = {skincare:"skin", equipamentos:"equipamentos-tech", acessorios:"equipamentos-tech"};
 const ITEMS = {};   // id -> {it, cat}
 let sealN = 0;
 
@@ -659,7 +663,10 @@ function renderHero(MANHA, CATS){
 /* ---------- Prateleiras por categoria ---------- */
 const TOP_N = 4;  // destaques por categoria; o resto abre em "ver todos"
 function render(CATS){
-  document.getElementById("shelves").innerHTML = CATS.map(c => {
+  // categoria sem produto ainda (ex.: alimentação) não aparece, nem no menu
+  const vazias = CATS.filter(c=>!c.items.some(it=>it.url)).map(c=>c.id);
+  document.querySelectorAll("[data-cat]").forEach(a=>{ if(vazias.includes(a.dataset.cat)) (a.closest("li")||a).hidden = true; });
+  document.getElementById("shelves").innerHTML = CATS.filter(c=>!vazias.includes(c.id)).map(c => {
     const ok = c.items.filter(it=>it.url).length;
     return `<section class="shelf" id="${c.id}">
     <div class="wrap">
@@ -693,6 +700,28 @@ function render(CATS){
       });
     });
   });
+}
+
+/* ---------- Dados estruturados para o Google (Product + Offer) ----------
+   Gerados a partir do products.json, só com o que é verdade: nome, marca, foto, loja e o preço lido pelo robô.
+   Sem nota nem avaliação (o clube não dá nota de uso). Produto sem preço atualizado sai sem oferta. */
+function seoData(CATS){
+  const abs = u => u && !/^https?:/.test(u) ? new URL(u, location.origin + "/").href : u;
+  const list = [];
+  for(const c of CATS) for(const it of c.items){
+    if(!it.url || !photo(it)) continue;
+    const {fresh, best} = priceInfo(it);
+    const prod = {"@type":"Product", name: it.n, image: abs(pics(it)[1]), category: c.title,
+      url: location.origin + "/#ficha-" + it._id, description: (it.curadoria||{}).por_que || shortSpec(it.s) || it.n};
+    if(it.marca) prod.brand = {"@type":"Brand", name: it.marca};
+    if(fresh) prod.offers = {"@type":"Offer", price: best.toFixed(2), priceCurrency:"BRL", url: go(it),
+      availability:"https://schema.org/InStock", seller:{"@type":"Organization", name: storeName(it)}};
+    list.push(prod);
+  }
+  const el = document.createElement("script"); el.type = "application/ld+json"; el.id = "ld-produtos";
+  el.textContent = JSON.stringify({"@context":"https://schema.org","@type":"ItemList","name":"Curadoria The 5am Club",
+    itemListElement: list.map((p,i)=>({"@type":"ListItem", position:i+1, item:p}))});
+  document.head.appendChild(el);
 }
 
 /* ---------- Busca ---------- */
@@ -755,10 +784,15 @@ fetch("data/products.json", {cache:"no-store"}).then(r=>r.json()).then(d=>{
   renderManha(d.manha, CATS);
   render(CATS);
   setupSearch(CATS);
+  seoData(CATS);
   document.getElementById("shelves").removeAttribute("aria-busy");
   const h = decodeURIComponent(location.hash);
   if(h.startsWith("#ficha-")) openFicha(h.slice(7), false);
-  else if(h.length>1){ const el = document.getElementById(h.slice(1)); if(el) el.scrollIntoView(); }
+  else if(h.length>1){
+    const alvo = OLD_CAT[h.slice(1)] || h.slice(1);
+    if(alvo!==h.slice(1)) history.replaceState(null, "", "#"+alvo);
+    const el = document.getElementById(alvo); if(el) el.scrollIntoView();
+  }
 }).catch(()=>{ document.getElementById("shelves").innerHTML = '<section class="shelf"><div class="wrap"><p>Não foi possível carregar o catálogo agora. Recarregue a página.</p></div></section>'; });
 
 /* Configurações do site (data/site.json): contato, WhatsApp e Google Analytics com consentimento. */
