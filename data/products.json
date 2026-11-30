@@ -2,8 +2,8 @@
  "updated_at": "2026-11-29T21:45:55Z",
  "manha": [
   {
-   "hora": "5:00",
    "titulo": "skincare antes de tudo",
+   "sub": "limpeza, sérum e protetor para começar o dia",
    "cor": "rosa",
    "regras": [
     {
@@ -12,8 +12,8 @@
    ]
   },
   {
-   "hora": "5:20",
-   "titulo": "café e suplemento",
+   "titulo": "pré-treino e suplemento",
+   "sub": "café e suplemento para dar um gás",
    "cor": "sunrise",
    "regras": [
     {
@@ -22,8 +22,8 @@
    ]
   },
   {
-   "hora": "6:00",
-   "titulo": "pilates e corrida",
+   "titulo": "hora do movimento",
+   "sub": "roupa, tênis e acessório para a hora da endorfina",
    "cor": "lima",
    "regras": [
     {
@@ -37,18 +37,40 @@
      "f": "Funcional"
     },
     {
+     "cat": "equipamentos",
+     "f": "Pesos"
+    },
+    {
+     "cat": "equipamentos",
+     "f": "Cardio"
+    },
+    {
      "cat": "acessorios",
      "f": "Treino"
     }
    ]
   },
   {
-   "hora": "7:30",
    "titulo": "pós-treino",
+   "sub": "banho, cabelo, hidratante e recuperação",
    "cor": "ceu",
    "regras": [
     {
      "m": "7h30"
+    },
+    {
+     "cat": "acessorios",
+     "f": "Recuperação"
+    }
+   ]
+  },
+  {
+   "titulo": "o resto do dia",
+   "sub": "snacks, garrafa, bolsa e a rotina da noite",
+   "cor": "matcha",
+   "regras": [
+    {
+     "m": "dia-todo"
     },
     {
      "cat": "acessorios",
@@ -57,18 +79,6 @@
     {
      "cat": "acessorios",
      "f": "Tecnologia"
-    },
-    {
-     "cat": "acessorios",
-     "f": "Recuperação"
-    },
-    {
-     "cat": "equipamentos",
-     "f": "Cardio"
-    },
-    {
-     "cat": "equipamentos",
-     "f": "Pesos"
     }
    ]
   }

@@ -127,15 +127,15 @@ def check_catalog():
         for r in m.get("regras", []):
             if r.get("m"):
                 if r["m"] not in ("5h00", "5h20", "6h00", "7h30", "dia-todo"):
-                    err(f"manhã {m.get('hora')}: momento '{r['m']}' não existe")
+                    err(f"rotina '{m.get('titulo')}': momento '{r['m']}' não existe")
                 if not r.get("cat"):
                     continue
             if r.get("cat") not in ids:
-                err(f"manhã {m.get('hora')}: categoria '{r.get('cat')}' não existe")
+                err(f"rotina '{m.get('titulo')}': categoria '{r.get('cat')}' não existe")
             else:
                 cat = next(c for c in cats if c["id"] == r["cat"])
                 if r.get("f") and r["f"] not in cat.get("filters", []):
-                    err(f"manhã {m.get('hora')}: filtro '{r['f']}' não existe em {r['cat']}")
+                    err(f"rotina '{m.get('titulo')}': filtro '{r['f']}' não existe em {r['cat']}")
     print(f"catálogo: {len(cats)} categorias, {reais} produtos com link")
 
 

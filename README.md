@@ -17,7 +17,7 @@ Campos novos, todos opcionais:
 
 | Campo | Onde | Para que serve |
 | --- | --- | --- |
-| `manha` | topo do arquivo | Horários da vitrine "compre pela sua manhã". Cada horário tem `hora`, `titulo`, `cor` (`rosa`, `sunrise`, `lima` ou `ceu`) e `regras`, que dizem quais categorias (`cat`) e filtros (`f`) entram. |
+| `manha` | topo do arquivo | Etapas da vitrine "compre pela sua rotina", na ordem do dia. Cada etapa tem `titulo`, `sub` (linha curta embaixo do título), `cor` (`rosa`, `sunrise`, `lima`, `ceu` ou `matcha`) e `regras`, que dizem quais momentos (`m`), categorias (`cat`) e filtros (`f`) entram. Sem horário. |
 | `marca` | produto | Nome da marca, aparece em cima do nome no card e na ficha. |
 | `curadoria.por_que` | produto | A frase "por que entrou no clube". Aparece escrita à mão no card e no topo da ficha. Vazio: o site mostra a descrição do produto (`s`). |
 | `curadoria.testado` | produto | Não usar. O clube não informa teste de produto, e o site não mostra esse campo. |
@@ -38,7 +38,7 @@ A ideia é uma automação (no mesmo estilo do robô de preços) que pega `img`,
 A cada mudança na `main` (e em todo PR), o GitHub roda a "Checagem do site":
 
 1. `tests/check_data.py`: catálogo válido, todo produto com foto, link do Mercado Livre/Shopee e filtro que existe; páginas com título e descrição; nenhum link interno quebrado.
-2. `tests/browser_test.py`: abre o site no celular (360 px) e no computador e testa cards, fotos, links de compra, filtros, "compre pela sua manhã", ficha do clube, páginas legais, rolagem lateral e erros de JavaScript.
+2. `tests/browser_test.py`: abre o site no celular (360 px) e no computador e testa cards, fotos, links de compra, filtros, "compre pela sua rotina", ficha do clube, páginas legais, rolagem lateral e erros de JavaScript.
 3. Lighthouse no celular: nota de desempenho, acessibilidade, boas práticas e SEO (avisa abaixo de 80, não bloqueia).
 
 Os prints e o relatório ficam em Actions → execução → "prints-e-relatorio". Para rodar no computador: `python tests/check_data.py` e `python tests/browser_test.py`.

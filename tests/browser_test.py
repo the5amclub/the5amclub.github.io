@@ -70,11 +70,11 @@ def run(browser, base, nome, viewport, mobile):
         check(ok, f"filtro '{f}' mostra só os produtos daquele filtro")
         chips.nth(0).click()
 
-    # compre pela sua manhã
+    # compre pela sua rotina
     tcs = page.locator("#times .tc")
     if tcs.count() > 1:
         tcs.nth(1).click()
-        check(tcs.nth(1).get_attribute("aria-pressed") == "true", "trocar o horário da manhã funciona")
+        check(tcs.nth(1).get_attribute("aria-pressed") == "true", "trocar o momento da rotina funciona")
 
     # ficha do clube
     page.locator("section.shelf .seal").first.click()
