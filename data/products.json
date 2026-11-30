@@ -2,8 +2,8 @@
  "updated_at": "2026-11-30T19:46:12Z",
  "manha": [
   {
-   "hora": "5:00",
    "titulo": "skincare antes de tudo",
+   "sub": "limpeza, sérum e protetor para começar o dia",
    "cor": "rosa",
    "regras": [
     {
@@ -12,18 +12,18 @@
    ]
   },
   {
-   "hora": "5:20",
-   "titulo": "café e suplemento",
+   "titulo": "pré-treino e suplemento",
+   "sub": "café e suplemento para dar um gás",
    "cor": "sunrise",
    "regras": [
     {
-     "cat": "suplementos"
+     "m": "5h20"
     }
    ]
   },
   {
-   "hora": "6:00",
-   "titulo": "pilates e corrida",
+   "titulo": "hora do movimento",
+   "sub": "roupa, tênis e acessório para a hora da endorfina",
    "cor": "lima",
    "regras": [
     {
@@ -39,8 +39,8 @@
    ]
   },
   {
-   "hora": "7:30",
    "titulo": "pós-treino",
+   "sub": "banho, cabelo, hidratante e recuperação",
    "cor": "ceu",
    "regras": [
     {
@@ -49,14 +49,24 @@
     {
      "cat": "equipamentos-tech",
      "f": "Recuperação"
-    },
+    }
+   ]
+  },
+  {
+   "titulo": "o resto do dia",
+   "sub": "snacks, garrafa, bolsa e a rotina da noite",
+   "cor": "matcha",
+   "regras": [
     {
-     "cat": "equipamentos-tech",
-     "f": "Tecnologia"
+     "m": "dia-todo"
     },
     {
      "cat": "equipamentos-tech",
      "f": "Dia a dia"
+    },
+    {
+     "cat": "equipamentos-tech",
+     "f": "Tecnologia"
     }
    ]
   }
@@ -121,7 +131,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum de ácido mandélico da Creamy, para usar à noite. A marca indica para pele oleosa e com tom irregular; de manhã, protetor é obrigatório."
      },
      "available": true,
      "img_ml": "704267-MLB92894995461_092025",
@@ -178,7 +189,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme hidratante coreano com vitamina C e niacinamida. Textura leve, que vai bem de manhã antes do protetor."
      },
      "available": true,
      "img_ml": "763786-MLA99393711732_112025",
@@ -274,7 +286,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum da Sallve com peptídeos e ácido hialurônico, para usar de dia e de noite. Textura leve, que absorve rápido."
      },
      "pix_price": null,
      "available": true,
@@ -335,7 +348,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bastão com niacinamida e zinco para controlar o brilho ao longo do dia. Cabe na bolsa e dá para passar por cima da maquiagem."
      },
      "pix_price": null,
      "available": true,
@@ -396,7 +410,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Kit da Principia com gel de limpeza, hidratante e protetor FPS 60 para pele sensível. A rotina básica inteira, numa compra só."
      },
      "pix_price": null,
      "available": true,
@@ -455,7 +470,8 @@
       "por_que": "Versão sem cor do Fusion Water.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor facial de textura aquosa, que some na pele e não deixa brilho. A versão sem cor do Fusion Water, um dos mais amados da ISDIN."
      },
      "url": "https://meli.la/1gjTGLc",
      "link": "https://www.mercadolivre.com.br/up/MLBU1096157517?pdp_filters=item_id:MLB1945260012&matt_word=prendinicaio&matt_tool=34589480",
@@ -500,7 +516,8 @@
       "por_que": "Versão com cor.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O Fusion Water com cor, que uniformiza a pele de leve. Textura fluida, ótima para dias em que você não quer usar base."
      },
      "opcoes": "outras cores",
      "url": "https://meli.la/1aLEbzs",
@@ -576,7 +593,8 @@
       "por_que": "Não arde os olhos no suor: corrida, hot pilates, hot yoga.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor em bastão transparente, que não escorre para os olhos com o suor. Ideal para reaplicar na corrida e no hot pilates."
      },
      "url": "https://meli.la/31Q4Fd6",
      "link": "https://www.mercadolivre.com.br/p/MLB43534172?pdp_filters=item_id:MLB3924949655&matt_word=prendinicaio&matt_tool=34589480",
@@ -621,7 +639,8 @@
       "por_que": "Versão para esporte, não arde ao suar.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Versão esportiva do Fusion Water, criada com o tenista Carlos Alcaraz. Feita para quem sua e não quer o olho ardendo."
      },
      "url": "https://meli.la/2myLhMz",
      "link": "https://www.mercadolivre.com.br/p/MLB50026130?pdp_filters=item_id:MLB8004211006&matt_word=prendinicaio&matt_tool=34589480",
@@ -666,7 +685,8 @@
       "por_que": "Não arde os olhos no suor.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "BB cream com proteção solar pensado para esporte: fica no rosto mesmo com suor e água. Cobertura leve, que dá cara de pele descansada."
      },
      "url": "https://meli.la/2hnSmRr",
      "link": "https://www.mercadolivre.com.br/p/MLB22873369?pdp_filters=item_id:MLB3684555479&matt_word=prendinicaio&matt_tool=34589480",
@@ -711,7 +731,8 @@
       "por_que": "Tem versões com cor (tint 10 a 50).",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor fluido da Pink Cheeks, de toque seco, com versões com cor. Feito pensando em quem treina e sua."
      },
      "opcoes": "outras cores",
      "url": "https://meli.la/1MJ7Yjv",
@@ -756,7 +777,8 @@
       "por_que": "Várias cores (5km a 60km).",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bastão com cor e FPS 90, com tons batizados de 5km a 60km. Prático para reaplicar no rosto antes de voltar a correr."
      },
      "opcoes": "outras cores",
      "url": "https://meli.la/2Bu5xhq",
@@ -802,7 +824,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor bifásico para rosto e corpo, em spray. É só agitar e borrifar, inclusive por cima da maquiagem."
      },
      "url": "https://meli.la/1fipWoH",
      "link": "https://www.mercadolivre.com.br/up/MLBU5966013908?pdp_filters=item_id:MLB5578571041&matt_word=prendinicaio&matt_tool=34589480",
@@ -846,7 +869,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor da Pink Cheeks com proposta antioleosidade, para pele com tendência a acne. Toque seco que segura o brilho do treino."
      },
      "url": "https://meli.la/1BcFmvu",
      "link": "https://www.mercadolivre.com.br/up/MLBU4711600406?pdp_filters=item_id:MLB7399290990&matt_word=prendinicaio&matt_tool=34589480",
@@ -891,7 +915,8 @@
       "por_que": "Maquiagem básica para treinar, com proteção solar.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Blush cremoso com proteção solar, que dá cor nas bochechas e nos lábios. A maquiagem mínima para ir treinar."
      },
      "url": "https://s.shopee.com.br/4B1uAHg4Vq",
      "official": true,
@@ -935,7 +960,8 @@
       "por_que": "Não arde os olhos no suor.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor de textura aquosa da Dermage, resistente à água e ao suor. Não arde os olhos quando você sua."
      },
      "url": "https://meli.la/2qC9KfQ",
      "link": "https://www.mercadolivre.com.br/p/MLB19782262?pdp_filters=item_id:MLB6087516320&matt_word=prendinicaio&matt_tool=34589480",
@@ -980,7 +1006,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum com 10% de vitamina C da Dermage, para usar de manhã antes do protetor. Marca de dermocosmético brasileira."
      },
      "url": "https://meli.la/1Z6GNUu",
      "link": "https://www.mercadolivre.com.br/up/MLBU5867605409?pdp_filters=item_id:MLB7996006592&matt_word=prendinicaio&matt_tool=34589480",
@@ -1024,7 +1051,8 @@
       "por_que": "Cores #10 a #50.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bastão com cor e FPS 95, que cabe no bolso da legging. Tem tons do #10 ao #50 para reaplicar sem espelho."
      },
      "opcoes": "outras cores",
      "url": "https://meli.la/2jqktYx",
@@ -1096,7 +1124,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O bastão da Ollie na versão incolor, que vai em qualquer tom de pele. Bom para reaplicar por cima da maquiagem."
      },
      "url": "https://meli.la/1M2w5E9",
      "link": "https://www.mercadolivre.com.br/p/MLB66199677?pdp_filters=item_id:MLB7945100410&matt_word=prendinicaio&matt_tool=34589480",
@@ -1171,7 +1200,8 @@
       "por_que": "Sem fragrância.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor com filtro mineral e sem fragrância, para pele sensível. Textura fluida que espalha fácil."
      },
      "url": "https://meli.la/1NT6exT",
      "link": "https://www.mercadolivre.com.br/up/MLBU6052512356?pdp_filters=item_id:MLB8053745312&matt_word=prendinicaio&matt_tool=34589480",
@@ -1215,7 +1245,8 @@
       "por_que": "Opção de blush.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bastão com cor que vira blush, batom e sombra, com FPS 95. Um produto só para sair do treino com cara de arrumada."
      },
      "url": "https://meli.la/2mcKk39",
      "link": "https://www.mercadolivre.com.br/p/MLB37834843?pdp_filters=item_id:MLB8066522786&matt_word=prendinicaio&matt_tool=34589480",
@@ -1290,7 +1321,8 @@
       "por_que": "Protetor labial.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Hidratante labial com FPS 50. Lábio também queima no sol da corrida."
      },
      "url": "https://meli.la/1gw3Kgh",
      "link": "https://www.mercadolivre.com.br/p/MLB37855312?pdp_filters=item_id:MLB3961504249&matt_word=prendinicaio&matt_tool=34589480",
@@ -1331,7 +1363,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Discos de algodão embebidos em ácidos suaves, da Medicube. Passa no rosto depois da limpeza, de manhã ou à noite."
      },
      "url": "https://meli.la/2pMar36",
      "link": "https://www.mercadolivre.com.br/p/MLB68667674?pdp_filters=item_id:MLB7166729968&matt_word=prendinicaio&matt_tool=34589480",
@@ -1406,7 +1439,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Patch de gel para a área dos olhos, com colágeno e PDRN. Fica gelado na pele e é ótimo para as manhãs de pouco sono."
      },
      "url": "https://meli.la/1cAVSEd",
      "link": "https://www.mercadolivre.com.br/up/MLBU4111324245?pdp_filters=item_id:MLB6984097012&matt_word=prendinicaio&matt_tool=34589480",
@@ -1451,7 +1485,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum rosado da Medicube com PDRN e peptídeos, um dos coreanos que mais viralizaram. Textura leve, para manhã e noite."
      },
      "url": "https://meli.la/2tBjafS",
      "link": "https://www.mercadolivre.com.br/up/MLBU5875043030?pdp_filters=item_id:MLB5541086051&matt_word=prendinicaio&matt_tool=34589480",
@@ -1486,7 +1521,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme da linha Zero Pore da Medicube, de textura leve, para pele oleosa e com poros aparentes."
      },
      "url": "https://meli.la/2B74Z11",
      "link": "https://www.mercadolivre.com.br/up/MLBU5525757107?pdp_filters=item_id:MLB5409093661&matt_word=prendinicaio&matt_tool=34589480",
@@ -1560,7 +1596,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Máscara de gel com colágeno para dormir. Aplica à noite, como último passo, e tira de manhã."
      },
      "url": "https://meli.la/1N4TFJ6",
      "link": "https://www.mercadolivre.com.br/p/MLB73892081?pdp_filters=item_id:MLB7166705836&matt_word=prendinicaio&matt_tool=34589480",
@@ -1605,7 +1642,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor em sérum com ácido hialurônico e centella. Textura aquosa, que não deixa a pele branca nem pesada."
      },
      "url": "https://meli.la/1SzEwWV",
      "link": "https://www.mercadolivre.com.br/up/MLBU5414963920?pdp_filters=item_id:MLB5341568827&matt_word=prendinicaio&matt_tool=34589480",
@@ -1649,7 +1687,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Ampola com extrato de centella asiática de Madagascar. A marca indica para acalmar a pele, de manhã e à noite."
      },
      "url": "https://meli.la/26wRoTv",
      "link": "https://www.mercadolivre.com.br/p/MLB38519621?pdp_filters=item_id:MLB7101142940&matt_word=prendinicaio&matt_tool=34589480",
@@ -1694,7 +1733,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Óleo de limpeza leve que tira protetor e maquiagem. Primeiro passo da limpeza à noite, antes do gel."
      },
      "url": "https://meli.la/2GwhEMK",
      "link": "https://www.mercadolivre.com.br/up/MLBU3816590976?pdp_filters=item_id:MLB6297534942&matt_word=prendinicaio&matt_tool=34589480",
@@ -1738,7 +1778,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum coreano com 10% de niacinamida e 4% de ácido tranexâmico. A marca indica para manchas e tom irregular."
      },
      "url": "https://meli.la/2oaHfwV",
      "link": "https://www.mercadolivre.com.br/up/MLBU5811111248?pdp_filters=item_id:MLB7939918936&matt_word=prendinicaio&matt_tool=34589480",
@@ -1782,7 +1823,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Máscara de hidrogel que você aplica à noite e vai ficando transparente. Um dos rituais coreanos mais compartilhados no TikTok."
      },
      "url": "https://meli.la/2d3dLFN",
      "link": "https://www.mercadolivre.com.br/up/MLBU4075097180?pdp_filters=item_id:MLB4752149009&matt_word=prendinicaio&matt_tool=34589480",
@@ -1857,7 +1899,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bastão multifuncional da Creamy com FPS 99, para reaplicar o protetor ao longo do dia sem sujar a mão."
      },
      "url": "https://meli.la/1u6b8hn",
      "link": "https://www.mercadolivre.com.br/up/MLBU5797306122?pdp_filters=item_id:MLB5505899811&matt_word=prendinicaio&matt_tool=34589480",
@@ -1931,7 +1974,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum de vitamina C da Creamy, para usar de manhã antes do protetor. Textura leve, de marca brasileira que a gente conhece."
      },
      "url": "https://meli.la/26Dypsd",
      "link": "https://www.mercadolivre.com.br/up/MLBU771784608?pdp_filters=item_id:MLB3740690689&matt_word=prendinicaio&matt_tool=34589480",
@@ -2006,7 +2050,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Gel de limpeza suave da Creamy, para usar de manhã e à noite. Limpa sem deixar a pele repuxando."
      },
      "url": "https://meli.la/1jxL7yV",
      "link": "https://www.mercadolivre.com.br/p/MLB50914862?pdp_filters=item_id:MLB7511295570&matt_word=prendinicaio&matt_tool=34589480",
@@ -2071,7 +2116,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor de textura aquosa, que espalha fácil e some na pele. Bom para o dia a dia, por baixo da maquiagem."
      },
      "url": "https://meli.la/1Bz4ofe",
      "link": "https://www.mercadolivre.com.br/up/MLBU3817977073?pdp_filters=item_id:MLB6405188662&matt_word=prendinicaio&matt_tool=34589480",
@@ -2146,7 +2192,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Gel-creme da Creamy para pele sensibilizada. Textura fresca, que vai bem depois de ácidos ou de muito sol."
      },
      "url": "https://meli.la/1eqQMhU",
      "link": "https://www.mercadolivre.com.br/up/MLBU3404171322?pdp_filters=item_id:MLB5663918742&matt_word=prendinicaio&matt_tool=34589480",
@@ -2221,7 +2268,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Tratamento da Creamy pensado para poros aparentes e oleosidade. Leve, para manhã e noite."
      },
      "url": "https://meli.la/2VJWaPX",
      "link": "https://www.mercadolivre.com.br/up/MLBU3965533788?pdp_filters=item_id:MLB6756636086&matt_word=prendinicaio&matt_tool=34589480",
@@ -2266,7 +2314,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme com retinol da Creamy, para a rotina da noite. Comece aos poucos e use protetor de manhã."
      },
      "url": "https://meli.la/2Xjmby2",
      "link": "https://www.mercadolivre.com.br/up/MLBU4460861625?pdp_filters=item_id:MLB7275002196&matt_word=prendinicaio&matt_tool=34589480",
@@ -2310,7 +2359,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme com peptídeos da Creamy, de textura confortável, para usar de dia ou à noite."
      },
      "url": "https://meli.la/2d6YiDE",
      "link": "https://www.mercadolivre.com.br/up/MLBU4790613504?pdp_filters=item_id:MLB5081610817&matt_word=prendinicaio&matt_tool=34589480",
@@ -2384,7 +2434,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bastão com cor e FPS 90 da Sallve, com proposta antimanchas. Cabe na bolsa para reaplicar no meio do dia."
      },
      "opcoes": "outras cores",
      "url": "https://meli.la/1dsk49w",
@@ -2456,7 +2507,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bastão da Sallve feito para aguentar suor e água. Bom para reaplicar no treino e na praia."
      },
      "url": "https://meli.la/33xFbpD",
      "link": "https://www.mercadolivre.com.br/up/MLBU2761849762?pdp_filters=item_id:MLB4781525880&matt_word=prendinicaio&matt_tool=34589480",
@@ -2531,7 +2583,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor facial de toque seco da Sallve. Segura o brilho e vai bem por baixo da maquiagem."
      },
      "opcoes": "outras cores",
      "url": "https://meli.la/1XFe7c6",
@@ -2577,7 +2630,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum de vitamina C da Sallve, para a rotina da manhã, antes do protetor."
      },
      "url": "https://meli.la/1m9y1Nt",
      "link": "https://www.mercadolivre.com.br/up/MLBU5898428342?pdp_filters=item_id:MLB7984989700&matt_word=prendinicaio&matt_tool=34589480",
@@ -2651,7 +2705,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum da Sallve pensado para manchas e tom irregular. Textura leve, para manhã e noite."
      },
      "url": "https://meli.la/26xfcM3",
      "link": "https://www.mercadolivre.com.br/p/MLB35090915?pdp_filters=item_id:MLB4781423910&matt_word=prendinicaio&matt_tool=34589480",
@@ -2696,7 +2751,8 @@
       "por_que": "Para skincare noturno.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme noturno da Sallve com nano retinol. Bom primeiro passo para quem quer começar no retinol."
      },
      "url": "https://meli.la/1i2gzXp",
      "link": "https://www.mercadolivre.com.br/up/MLBU3244874574?pdp_filters=item_id:MLB4096654143&matt_word=prendinicaio&matt_tool=34589480",
@@ -2741,7 +2797,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Limpador em gel que vira espuma, da Sallve. Embalagem grande, que dura meses usando de manhã e à noite."
      },
      "url": "https://meli.la/16VZ3kd",
      "link": "https://www.mercadolivre.com.br/p/MLB24309853?pdp_filters=item_id:MLB3473293265&matt_word=prendinicaio&matt_tool=34589480",
@@ -2786,7 +2843,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor facial da Principia, de toque seco e preço amigo. Um dos mais usados por quem segue rotina de skincare no Brasil."
      },
      "url": "https://meli.la/2KjLVPw",
      "link": "https://www.mercadolivre.com.br/up/MLBU5591491252?pdp_filters=item_id:MLB7838516228&matt_word=prendinicaio&matt_tool=34589480",
@@ -2861,7 +2919,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme da Principia para acalmar e reparar a pele. Vai bem quando ela está sensibilizada por ácido, sol ou frio."
      },
      "url": "https://meli.la/2q1HDEx",
      "link": "https://www.mercadolivre.com.br/p/MLB28364235?pdp_filters=item_id:MLB4238647818&matt_word=prendinicaio&matt_tool=34589480",
@@ -2936,7 +2995,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum com 10% de vitamina C da Principia, para usar de manhã antes do protetor."
      },
      "url": "https://meli.la/1kKh5yJ",
      "link": "https://www.mercadolivre.com.br/up/MLBU5913095064?pdp_filters=item_id:MLB7991860370&matt_word=prendinicaio&matt_tool=34589480",
@@ -2981,7 +3041,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum de niacinamida da Principia, indicado pela marca para oleosidade e poros. Leve e barato."
      },
      "url": "https://meli.la/2SqDRcY",
      "link": "https://www.mercadolivre.com.br/p/MLB19489040?pdp_filters=item_id:MLB5510439979&matt_word=prendinicaio&matt_tool=34589480",
@@ -3026,7 +3087,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum de retinol da Principia, para a rotina da noite. Comece duas ou três vezes por semana."
      },
      "url": "https://meli.la/2kQmxXv",
      "link": "https://www.mercadolivre.com.br/p/MLB19132085?pdp_filters=item_id:MLB5322005201&matt_word=prendinicaio&matt_tool=34589480",
@@ -3071,7 +3133,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum hidratante de ácido hialurônico da Principia. Passa antes do creme, de manhã ou à noite."
      },
      "url": "https://meli.la/1W5e4ju",
      "link": "https://www.mercadolivre.com.br/up/MLBU3789869407?pdp_filters=item_id:MLB4476623889&matt_word=prendinicaio&matt_tool=34589480",
@@ -3116,7 +3179,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Hidratante em gel com ácido hialurônico, que absorve na hora. Clássico para pele oleosa que precisa de hidratação."
      },
      "url": "https://meli.la/1kYc8cu",
      "link": "https://www.mercadolivre.com.br/up/MLBU4975205160?pdp_filters=item_id:MLB5140433795&matt_word=prendinicaio&matt_tool=34589480",
@@ -3191,7 +3255,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Gel de limpeza da linha Hydro Boost, que limpa sem ressecar."
      },
      "url": "https://meli.la/32YWqfA",
      "link": "https://www.mercadolivre.com.br/p/MLB62109489?pdp_filters=item_id:MLB5460419867&matt_word=prendinicaio&matt_tool=34589480",
@@ -3236,7 +3301,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor em bastão da L'Oréal Paris, de acabamento matte. Prático para reaplicar no meio do dia."
      },
      "url": "https://meli.la/1JGaEVR",
      "link": "https://www.mercadolivre.com.br/p/MLB79785292?pdp_filters=item_id:MLB7875269250&matt_word=prendinicaio&matt_tool=34589480",
@@ -3311,7 +3377,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Booster coreano com retinal, um derivado da vitamina A. Para a noite, em pouca quantidade, sempre com protetor no dia seguinte."
      },
      "url": "https://meli.la/1xnTCqh",
      "link": "https://www.mercadolivre.com.br/up/MLBU5805206239?pdp_filters=item_id:MLB7964210412&matt_word=prendinicaio&matt_tool=34589480",
@@ -3385,7 +3452,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme coreano com niacinamida e ácido tranexâmico, pensado pela marca para poros e manchas."
      },
      "url": "https://meli.la/2EbCALd",
      "link": "https://www.mercadolivre.com.br/p/MLB48107384?pdp_filters=item_id:MLB8053419040&matt_word=prendinicaio&matt_tool=34589480",
@@ -3456,7 +3524,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Patch de gel para os olhos com colágeno e extrato de rosa de Jericó. Hidrata a área dos olhos enquanto você toma café."
      },
      "url": "https://meli.la/1FhJjJ5",
      "link": "https://www.mercadolivre.com.br/p/MLB79419963?pdp_filters=item_id:MLB7952112074&matt_word=prendinicaio&matt_tool=34589480",
@@ -3501,7 +3570,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Patch para os olhos com PDRN e retinal, para usar à noite. Uma forma suave de levar retinal para a área dos olhos."
      },
      "url": "https://meli.la/2K4KqpW",
      "link": "https://www.mercadolivre.com.br/up/MLBU5886660570?pdp_filters=item_id:MLB7979535190&matt_word=prendinicaio&matt_tool=34589480",
@@ -3545,7 +3615,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum de vitamina C da La Roche-Posay com proposta de controle de oleosidade. Para a manhã, antes do protetor."
      },
      "url": "https://meli.la/1ynnprr",
      "link": "https://www.mercadolivre.com.br/up/MLBU3625204379?pdp_filters=item_id:MLB5971254862&matt_word=prendinicaio&matt_tool=34589480",
@@ -3619,7 +3690,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bálsamo reparador da La Roche-Posay para pele irritada ou ressecada. Coringa para pós-sol, nariz assado e lábio rachado."
      },
      "url": "https://meli.la/2MJPdzw",
      "link": "https://www.mercadolivre.com.br/p/MLB25904875?pdp_filters=item_id:MLB3954266250&matt_word=prendinicaio&matt_tool=34589480",
@@ -3664,7 +3736,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Gel de limpeza da linha Effaclar, para pele oleosa e com tendência a acne. Clássico da La Roche-Posay."
      },
      "url": "https://meli.la/2xpzgmd",
      "link": "https://www.mercadolivre.com.br/p/MLB2097745502?pdp_filters=item_id:MLB3460507095&matt_word=prendinicaio&matt_tool=34589480",
@@ -3709,7 +3782,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Hidratante labial clássico da Nivea. Barato e fácil de achar, para deixar um na bolsa e outro na mochila."
      },
      "opcoes": "outras versões",
      "url": "https://meli.la/2ZZzMpw",
@@ -3755,7 +3829,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Gel de limpeza da CeraVe para pele oleosa, com ceramidas. Limpa sem tirar a barreira da pele."
      },
      "url": "https://meli.la/1QjXNWv",
      "link": "https://www.mercadolivre.com.br/p/MLB19913464?pdp_filters=item_id:MLB3179161295&matt_word=prendinicaio&matt_tool=34589480",
@@ -3800,7 +3875,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Hidratante em gel da CeraVe com ácido hialurônico e ceramidas. Leve, bom para pele oleosa e para o calor."
      },
      "url": "https://meli.la/1f1YH37",
      "link": "https://www.mercadolivre.com.br/p/MLB69963190?pdp_filters=item_id:MLB5601058779&matt_word=prendinicaio&matt_tool=34589480",
@@ -3875,7 +3951,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Loção hidratante da CeraVe com proposta de controle de oleosidade. Para quem acha creme pesado demais."
      },
      "url": "https://s.shopee.com.br/7fbmKkJ8jB",
      "official": true,
@@ -3919,7 +3996,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor coreano com extrato de arroz e probióticos. Textura cremosa e leve, que virou febre entre quem segue K-beauty."
      },
      "url": "https://meli.la/1touCS1",
      "link": "https://www.mercadolivre.com.br/up/MLBU5154592354?pdp_filters=item_id:MLB5208947591&matt_word=prendinicaio&matt_tool=34589480",
@@ -3963,7 +4041,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Essência com 96% de mucina de caracol da COSRX. Hidrata e deixa a pele com aspecto de glow, de manhã e à noite."
      },
      "url": "https://meli.la/33QS9dU",
      "link": "https://www.mercadolivre.com.br/p/MLB40332326?pdp_filters=item_id:MLB7940259780&matt_word=prendinicaio&matt_tool=34589480",
@@ -4008,7 +4087,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Máscara labial para dormir da Laneige. Passa à noite e acorda com o lábio macio. Compre só em loja oficial: é muito falsificada."
      },
      "url": "https://meli.la/1FFMwhy",
      "link": "https://www.mercadolivre.com.br/p/MLB28691642?pdp_filters=item_id:MLB6616204780&matt_word=prendinicaio&matt_tool=34589480",
@@ -4053,7 +4133,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Gel-creme da Garnier com ácido hialurônico e toque seco. Hidratação leve e barata para o dia a dia."
      },
      "url": "https://meli.la/1zf2CHm",
      "link": "https://www.mercadolivre.com.br/up/MLBU4345284072?pdp_filters=item_id:MLB4903201741&matt_word=prendinicaio&matt_tool=34589480",
@@ -4097,7 +4178,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Hidratante da Garnier com vitamina C e toque seco, com proposta antimanchas. Opção acessível para a manhã."
      },
      "url": "https://meli.la/1Sv5gPN",
      "link": "https://www.mercadolivre.com.br/up/MLBU3246900270?pdp_filters=item_id:MLB5442713486&matt_word=prendinicaio&matt_tool=34589480",
@@ -4142,7 +4224,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Hidratante da Garnier com ácido salicílico, para pele com tendência a acne. Toque seco que não pesa."
      },
      "url": "https://meli.la/32aZXbx",
      "link": "https://www.mercadolivre.com.br/up/MLBU3284868923?pdp_filters=item_id:MLB5491244318&matt_word=prendinicaio&matt_tool=34589480",
@@ -4217,7 +4300,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Hidratante facial da Garnier com colágeno e toque seco, para usar de dia ou à noite."
      },
      "url": "https://meli.la/2MygpzB",
      "link": "https://www.mercadolivre.com.br/up/MLBU3958585861?pdp_filters=item_id:MLB6766142306&matt_word=prendinicaio&matt_tool=34589480",
@@ -4291,7 +4375,8 @@
       "por_que": "May: é o stick multifuncional Cotton Soft FPS 90.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Stick multifuncional com FPS 90 e acabamento aveludado. Bom para reaplicar no treino sem melar a mão."
      },
      "url": "https://meli.la/2CbRw1R",
      "link": "https://www.mercadolivre.com.br/p/MLB2124322529?pdp_filters=item_id:MLB5568396159&matt_word=prendinicaio&matt_tool=34589480",
@@ -4335,7 +4420,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Lip balm vegano da Alva, marca brasileira de cuidados naturais. Hidrata e cabe em qualquer bolso."
      },
      "url": "https://meli.la/14d8LAg",
      "link": "https://www.mercadolivre.com.br/up/MLBU4194345273?pdp_filters=item_id:MLB4841929769&matt_word=prendinicaio&matt_tool=34589480",
@@ -4409,7 +4495,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O hidratante labial que virou febre, com várias versões e sabores. Prático para usar ao longo do dia."
      },
      "opcoes": "outras versões",
      "url": "https://s.shopee.com.br/50b19qbxA8",
@@ -4454,7 +4541,8 @@
       "por_que": "Pedido da May (29/11).",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Óleo demaquilante japonês da Bioré, que tira protetor à prova d'água e maquiagem. Primeiro passo da limpeza à noite."
      },
      "url": "https://meli.la/2a7KSrU",
      "link": "https://www.mercadolivre.com.br/p/MLB19675670?pdp_filters=item_id:MLB7853999696&matt_word=prendinicaio&matt_tool=34589480",
@@ -4499,7 +4587,8 @@
       "por_que": "Pedido da May (29/11).",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Óleo de limpeza japonês da Hada Labo, que remove protetor e maquiagem e sai fácil com água."
      },
      "url": "https://meli.la/1uyRrDu",
      "link": "https://www.mercadolivre.com.br/up/MLBU3758465355?pdp_filters=item_id:MLB6210314176&matt_word=prendinicaio&matt_tool=34589480",
@@ -4544,7 +4633,8 @@
       "por_que": "Pedido da May (29/11).",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Protetor japonês de textura aquosa, levíssimo, que não deixa a pele branca. Um dos protetores mais amados da Ásia."
      },
      "url": "https://meli.la/1RVzmEE",
      "link": "https://www.mercadolivre.com.br/p/MLB26894445?pdp_filters=item_id:MLB7758715372&matt_word=prendinicaio&matt_tool=34589480",
@@ -4589,7 +4679,8 @@
       "por_que": "Pedido da May (29/11).",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme reparador da Avène para pele irritada ou sensibilizada. Bom para ter em casa depois de sol ou de tratamento."
      },
      "url": "https://meli.la/2b9bkiq",
      "link": "https://www.mercadolivre.com.br/p/MLB25575456?pdp_filters=item_id:MLB4914149280&matt_word=prendinicaio&matt_tool=34589480",
@@ -4634,7 +4725,8 @@
       "por_que": "Pedido da May (29/11).",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Pomada multiuso da Eucerin para lábios, cutículas e pele ressecada. Um tubo resolve várias coisas."
      },
      "url": "https://meli.la/1Ybr3S3",
      "link": "https://www.mercadolivre.com.br/up/MLBU739357369?pdp_filters=item_id:MLB1945951350&matt_word=prendinicaio&matt_tool=34589480",
@@ -4692,7 +4784,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Óleo para as pontas do cabelo, de marca brasileira. Algumas gotas depois do banho já dão brilho e menos frizz."
      },
      "url": "https://meli.la/1PZ6LGt",
      "link": "https://www.mercadolivre.com.br/p/MLB66823283?pdp_filters=item_id:MLB6545206998&matt_word=prendinicaio&matt_tool=34589480",
@@ -4736,7 +4829,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O óleo clássico da Kérastase, que dá brilho e controla o frizz. Um desejo de muita gente. Compre só em loja oficial."
      },
      "url": "https://meli.la/2VVUFZA",
      "link": "https://www.mercadolivre.com.br/up/MLBU2358771084?pdp_filters=item_id:MLB3834999061&matt_word=prendinicaio&matt_tool=34589480",
@@ -4781,7 +4875,8 @@
       "por_que": "Incluir leave-in e óleo.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Óleo finalizador da Braé, para usar depois do banho. Dá brilho e deixa o cabelo com cheiro bom o dia todo."
      },
      "url": "https://meli.la/1u6dvSv",
      "link": "https://www.mercadolivre.com.br/up/MLBU1731507879?pdp_filters=item_id:MLB3528417735&matt_word=prendinicaio&matt_tool=34589480",
@@ -4826,7 +4921,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O óleo finalizador da Elseve, fácil de achar e acessível. Uma gota nas pontas antes ou depois de secar."
      },
      "url": "https://meli.la/18EEvai",
      "link": "https://www.mercadolivre.com.br/up/MLBU1095007560?pdp_filters=item_id:MLB1510312498&matt_word=prendinicaio&matt_tool=34589480",
@@ -4901,7 +4997,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Óleo da linha Absolut Repair, de salão, com vários benefícios num produto só. Para cabelo que sofre com secador e química."
      },
      "url": "https://meli.la/2aVfyuw",
      "link": "https://www.mercadolivre.com.br/up/MLBU5715629663?pdp_filters=item_id:MLB5492399633&matt_word=prendinicaio&matt_tool=34589480",
@@ -4945,7 +5042,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Leave-in da Elseve para cabelo liso, para passar antes do secador ou da chapinha."
      },
      "url": "https://s.shopee.com.br/4fyAlEdDq6",
      "official": true,
@@ -4989,7 +5087,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Finalizador bifásico da Dove, com óleo e sérum. Agita e aplica depois do banho, nas pontas."
      },
      "url": "https://meli.la/2jcwYki",
      "link": "https://www.mercadolivre.com.br/up/MLBU5965547895?pdp_filters=item_id:MLB5599118421&matt_word=prendinicaio&matt_tool=34589480",
@@ -5063,7 +5162,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Leave-in em spray que facilita desembaraçar o cabelo depois do banho pós-treino."
      },
      "url": "https://meli.la/1CEQ5Fn",
      "link": "https://www.mercadolivre.com.br/up/MLBU4102872453?pdp_filters=item_id:MLB4786439427&matt_word=prendinicaio&matt_tool=34589480",
@@ -5098,7 +5198,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Óleo multifuncional da Hidratei para finalizar o cabelo depois do banho."
      },
      "url": "https://meli.la/1jd3poJ",
      "link": "https://www.mercadolivre.com.br/up/MLBU4103133011?pdp_filters=item_id:MLB6978189232&matt_word=prendinicaio&matt_tool=34589480",
@@ -5143,7 +5244,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Cera para baixar o frizz e os fios soltos do rabo de cavalo. Pequena, cabe na mochila."
      },
      "url": "https://meli.la/1Kac12C",
      "link": "https://www.mercadolivre.com.br/up/MLBU5977085604?pdp_filters=item_id:MLB5582635553&matt_word=prendinicaio&matt_tool=34589480",
@@ -5187,7 +5289,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Óleo de salão da Wella que deixa o cabelo com muito brilho. Algumas gotas bastam."
      },
      "url": "https://meli.la/1FmyHsG",
      "link": "https://www.mercadolivre.com.br/p/MLB20615204?pdp_filters=item_id:MLB5569051931&matt_word=prendinicaio&matt_tool=34589480",
@@ -5232,7 +5335,8 @@
       "por_que": "Incluir os dois.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O leave-in mais famoso da Truss, que prepara o cabelo antes do secador e da chapinha."
      },
      "url": "https://meli.la/1aRvLL3",
      "link": "https://www.mercadolivre.com.br/up/MLBU1981457491?pdp_filters=item_id:MLB3897903816&matt_word=prendinicaio&matt_tool=34589480",
@@ -5276,7 +5380,8 @@
       "por_que": "Incluir os dois.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Tratamento noturno da Truss: aplica antes de dormir e acorda com o cabelo tratado."
      },
      "url": "https://meli.la/2YW47TU",
      "link": "https://www.mercadolivre.com.br/p/MLB78801744?pdp_filters=item_id:MLB5315357107&matt_word=prendinicaio&matt_tool=34589480",
@@ -5321,7 +5426,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Cera para cabelo criada com a Manu Cit, para segurar os fios do coque e do rabo de cavalo no treino."
      },
      "url": "https://meli.la/1dLanPH",
      "link": "https://www.mercadolivre.com.br/up/MLBU4681824571?pdp_filters=item_id:MLB7398313820&matt_word=prendinicaio&matt_tool=34589480",
@@ -5396,7 +5502,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Leave-in para passar antes do treino, da linha Anti Shock da Pink Cheeks. Feito para cabelo que sofre com suor e calor."
      },
      "url": "https://meli.la/16GK1S9",
      "link": "https://www.mercadolivre.com.br/up/MLBU4710537530?pdp_filters=item_id:MLB7398519212&matt_word=prendinicaio&matt_tool=34589480",
@@ -5471,7 +5578,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Shampoo em pó para o pós-treino, sem lavar. Tira a oleosidade da raiz quando não dá tempo de lavar o cabelo."
      },
      "url": "https://meli.la/1ePLkM5",
      "link": "https://www.mercadolivre.com.br/up/MLBU4710408604?pdp_filters=item_id:MLB5047771625&matt_word=prendinicaio&matt_tool=34589480",
@@ -5516,7 +5624,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Shampoo a seco em spray, pensado para o pós-treino. Borrifa na raiz, espera e espalha."
      },
      "url": "https://meli.la/2KR57KC",
      "link": "https://www.mercadolivre.com.br/up/MLBU3966729772?pdp_filters=item_id:MLB6760504156&matt_word=prendinicaio&matt_tool=34589480",
@@ -5560,7 +5669,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O shampoo a seco mais conhecido. Dá volume e tira o aspecto oleoso da raiz entre uma lavagem e outra."
      },
      "url": "https://meli.la/1ehRP6k",
      "link": "https://www.mercadolivre.com.br/up/MLBU4354679386?pdp_filters=item_id:MLB4907555887&matt_word=prendinicaio&matt_tool=34589480",
@@ -5605,7 +5715,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Loção suave da Cetaphil para corpo e rosto, para pele sensível. Frasco grande com válvula."
      },
      "url": "https://meli.la/24W7RM4",
      "link": "https://www.mercadolivre.com.br/up/MLBU4016209685?pdp_filters=item_id:MLB4719520725&matt_word=prendinicaio&matt_tool=34589480",
@@ -5649,7 +5760,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Loção corporal da CeraVe com ceramidas, para pele seca. Textura leve, que não deixa a pele grudando."
      },
      "url": "https://meli.la/2pRH7qj",
      "link": "https://www.mercadolivre.com.br/p/MLB21361292?pdp_filters=item_id:MLB3269837602&matt_word=prendinicaio&matt_tool=34589480",
@@ -5694,7 +5806,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme da Neutrogena para pele muito seca, que repara áreas ásperas como cotovelo e joelho."
      },
      "url": "https://meli.la/1WsEwEy",
      "link": "https://www.mercadolivre.com.br/up/MLBU1980824142?pdp_filters=item_id:MLB3661207699&matt_word=prendinicaio&matt_tool=34589480",
@@ -5739,7 +5852,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Loção da linha Norwegian da Neutrogena, para hidratar o corpo inteiro depois do banho."
      },
      "url": "https://meli.la/27F4yQS",
      "link": "https://www.mercadolivre.com.br/up/MLBU3404540029?pdp_filters=item_id:MLB4195057541&matt_word=prendinicaio&matt_tool=34589480",
@@ -5812,7 +5926,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Sérum corporal da Dove com niacinamida. Textura leve, para passar depois do banho."
      },
      "url": "https://meli.la/21h3k3w",
      "link": "https://www.mercadolivre.com.br/up/MLBU3690344728?pdp_filters=item_id:MLB6073809538&matt_word=prendinicaio&matt_tool=34589480",
@@ -5857,7 +5972,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Óleo de banho que limpa e hidrata ao mesmo tempo. Para os dias de pressa no pós-treino."
      },
      "url": "https://meli.la/2gGcLBu",
      "link": "https://www.mercadolivre.com.br/p/MLB47289160?pdp_filters=item_id:MLB5448091273&matt_word=prendinicaio&matt_tool=34589480",
@@ -5902,7 +6018,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Lâmina depilatória da Alva, marca brasileira. Prática para levar na necessaire."
      },
      "url": "https://meli.la/1Kw4W41",
      "link": "https://www.mercadolivre.com.br/up/MLBU5833510724?pdp_filters=item_id:MLB7952243228&matt_word=prendinicaio&matt_tool=34589480",
@@ -5946,7 +6063,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Aparelho de depilação da Gillette Venus, com cabeça que acompanha as curvas do corpo."
      },
      "url": "https://meli.la/1szLHyr",
      "link": "https://www.mercadolivre.com.br/p/MLB16525011?pdp_filters=item_id:MLB5582804073&matt_word=prendinicaio&matt_tool=34589480",
@@ -5991,7 +6109,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Antitranspirante de fórmula clínica da Secret. A marca indica aplicar à noite para render no dia seguinte."
      },
      "url": "https://meli.la/1viQuip",
      "link": "https://www.mercadolivre.com.br/up/MLBU4786203143?pdp_filters=item_id:MLB5087748271&matt_word=prendinicaio&matt_tool=34589480",
@@ -6035,7 +6154,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Desodorante em creme da Herbíssimo. Uma alternativa para quem não se dá com spray nem roll-on."
      },
      "opcoes": "outras fragrâncias",
      "url": "https://meli.la/2fwefyG",
@@ -6080,7 +6200,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Antitranspirante roll-on da Nivea, da linha Derma Control, pensado para pele sensível."
      },
      "url": "https://meli.la/23kuuvX",
      "link": "https://www.mercadolivre.com.br/p/MLB53153008?pdp_filters=item_id:MLB7377418622&matt_word=prendinicaio&matt_tool=34589480",
@@ -6125,7 +6246,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Antitranspirante clínico para quem sua muito. Aplica à noite, na pele seca, poucas vezes por semana."
      },
      "url": "https://meli.la/1K95oqS",
      "link": "https://www.mercadolivre.com.br/p/MLB17018491?pdp_filters=item_id:MLB8061122834&matt_word=prendinicaio&matt_tool=34589480",
@@ -6170,7 +6292,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Desodorante de pedra de cristal da Alva, sem perfume. Dura muito tempo."
      },
      "url": "https://meli.la/2Ct4LAR",
      "link": "https://www.mercadolivre.com.br/up/MLBU1462960865?pdp_filters=item_id:MLB4084171338&matt_word=prendinicaio&matt_tool=34589480",
@@ -6214,7 +6337,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Antitranspirante clínico em creme da Rexona. A marca indica aplicar à noite."
      },
      "url": "https://meli.la/2btcLjn",
      "link": "https://www.mercadolivre.com.br/up/MLBU5670452921?pdp_filters=item_id:MLB7896514752&matt_word=prendinicaio&matt_tool=34589480",
@@ -6259,7 +6383,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Body splash da Bloom Body, com várias fragrâncias. Para borrifar depois do banho do treino."
      },
      "opcoes": "outras fragrâncias",
      "url": "https://meli.la/25U4rCr",
@@ -6305,7 +6430,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Body splash da Aura Beauty, marca da Jade Picon. Perfume leve para usar no dia a dia."
      },
      "url": "https://meli.la/2Kg78GG",
      "link": "https://www.mercadolivre.com.br/p/MLB43498620?pdp_filters=item_id:MLB4249894307&matt_word=prendinicaio&matt_tool=34589480",
@@ -6350,7 +6476,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Body splash da Noma para borrifar depois do banho. Perfume leve que acompanha o resto do dia."
      },
      "url": "https://meli.la/2bsE3ho",
      "link": "https://www.mercadolivre.com.br/up/MLBU3766037037?pdp_filters=item_id:MLB4458320187&matt_word=prendinicaio&matt_tool=34589480",
@@ -6394,7 +6521,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Body splash da Braé, com o mesmo cheiro gostoso da linha de cabelo da marca."
      },
      "url": "https://meli.la/2B5oRtP",
      "link": "https://www.mercadolivre.com.br/p/MLB69249635?pdp_filters=item_id:MLB5095238007&matt_word=prendinicaio&matt_tool=34589480",
@@ -6439,7 +6567,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Body splash da Spoiler, marca da Viih Tube. Fragrância leve, que vai bem depois do banho."
      },
      "url": "https://meli.la/1e3EgWA",
      "link": "https://www.mercadolivre.com.br/up/MLBU3593467370?pdp_filters=item_id:MLB5954853980&matt_word=prendinicaio&matt_tool=34589480",
@@ -6484,7 +6613,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme corporal da Beleza Brasileira para a região da barriga, de textura leve. Passa depois do banho."
      },
      "url": "https://meli.la/2STB4AY",
      "link": "https://www.mercadolivre.com.br/up/MLBU5214674899?pdp_filters=item_id:MLB5261787771&matt_word=prendinicaio&matt_tool=34589480",
@@ -6528,7 +6658,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creme corporal hidratante da Beleza Brasileira, famoso pelo cheiro. Passa depois do banho."
      },
      "url": "https://meli.la/1EX78P9",
      "link": "https://www.mercadolivre.com.br/p/MLB67588293?pdp_filters=item_id:MLB7826967388&matt_word=prendinicaio&matt_tool=34589480",
@@ -6624,7 +6755,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Saia de treino com short por baixo e cintura alta. Dá liberdade para agachar e correr sem ficar ajeitando."
      },
      "pix_price": 28.4,
      "available": true,
@@ -6682,7 +6814,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Kit de meias de algodão da Lupo, cano curto, que some dentro do tênis. Seis pares para a semana inteira de treino."
      },
      "pix_price": null,
      "available": true,
@@ -6776,7 +6909,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Tênis de corrida da linha Adizero, com espuma Lightstrike. Leve e responsivo, pensado para quem já corre com frequência."
      },
      "pix_price": null,
      "available": true,
@@ -6866,7 +7000,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Tênis leve, de visual casual, que vai do treino leve ao dia a dia. Fácil de combinar com legging ou jeans."
      },
      "pix_price": null,
      "available": true,
@@ -6921,7 +7056,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Top sem costura da linha esportiva da Lupo, com sustentação firme. Não marca por baixo da regata."
      },
      "available": true,
      "img_ml": "772493-MLA116445494809_082026",
@@ -6954,7 +7090,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Tênis de corrida com amortecimento macio e bastante retorno. A ASICS indica para os treinos do dia a dia, de rodagem a longão."
      },
      "url": "https://meli.la/18bepGW",
      "link": "https://www.mercadolivre.com.br/up/MLBU5304350391?pdp_filters=item_id:MLB7722347482&matt_word=prendinicaio&matt_tool=34589480",
@@ -7000,7 +7137,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "A linha Nano é feita para treino funcional. Base firme e estável para pular corda, caixa e fazer agachamento."
      },
      "url": "https://meli.la/2V2hEfq",
      "link": "https://www.mercadolivre.com.br/up/MLBU4998562955?pdp_filters=item_id:MLB5158620123&matt_word=prendinicaio&matt_tool=34589480",
@@ -7042,7 +7180,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Tênis de academia com salto baixo e base estável, pensado para agachamento e levantamento. Firme no chão, sem balançar."
      },
      "url": "https://meli.la/1hX9S9i",
      "link": "https://www.mercadolivre.com.br/up/MLBU5154375112?pdp_filters=item_id:MLB7612347050&matt_word=prendinicaio&matt_tool=34589480",
@@ -7088,7 +7227,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Meias com sola antiderrapante para não escorregar no reformer nem no mat. Três pares, para não faltar meia limpa na aula."
      },
      "url": "https://meli.la/2AMqgcM",
      "link": "https://produto.mercadolivre.com.br/MLB-4028672473-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7134,7 +7274,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Meia com sola emborrachada da Puket, para pilates e yoga. Segura bem no aparelho e é confortável descalça em casa."
      },
      "url": "https://meli.la/2XAqegx",
      "link": "https://produto.mercadolivre.com.br/MLB-2666181659-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7180,7 +7321,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Meia modelo sapatilha, que fica escondida, com pontos antiderrapantes na sola. Prática para pilates e yoga."
      },
      "url": "https://meli.la/1qKh2dn",
      "link": "https://www.mercadolivre.com.br/up/MLBU3967350586?pdp_filters=item_id:MLB6762163272&matt_word=prendinicaio&matt_tool=34589480",
@@ -7227,7 +7369,8 @@
       "por_que": "Sem costura com preço amigo.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Legging sem costura da Lupo, com preço amigo. Boa para ter mais de uma na gaveta e revezar na semana."
      },
      "url": "https://meli.la/2DVWDvB",
      "link": "https://produto.mercadolivre.com.br/MLB-4480497305-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7263,7 +7406,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Top sem bojo e de alta sustentação, pensado para treino com impacto. Vai bem com a legging Max da mesma linha."
      },
      "url": "https://meli.la/1Uy3Cxm",
      "link": "https://www.mercadolivre.com.br/up/MLBU4036554864?pdp_filters=item_id:MLB6864662842&matt_word=prendinicaio&matt_tool=34589480",
@@ -7299,7 +7443,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Macaquinho sem costura da Lupo: uma peça só, sem cós para ajeitar no meio da aula."
      },
      "url": "https://meli.la/1dYZTdE",
      "link": "https://www.mercadolivre.com.br/up/MLBU4708571142?pdp_filters=item_id:MLB5046943429&matt_word=prendinicaio&matt_tool=34589480",
@@ -7336,7 +7481,8 @@
       "por_que": "Cobre a calcinha sem costura.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Calcinha sem costura que não marca na legging. Detalhe pequeno que faz diferença com roupa colada."
      },
      "url": "https://meli.la/2JLF7WE",
      "link": "https://produto.mercadolivre.com.br/MLB-4231486895-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7372,7 +7518,8 @@
       "por_que": "A marca brasileira mais próxima da estética Alo.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Top da Live!, marca brasileira de moda fitness com visual limpo e cores que combinam entre si."
      },
      "url": "https://meli.la/2YfknQZ",
      "link": "https://www.mercadolivre.com.br/up/MLBU5782065979?pdp_filters=item_id:MLB7952620440&matt_word=prendinicaio&matt_tool=34589480",
@@ -7409,7 +7556,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Legging da linha Icon da Live!, de tecido encorpado. Combina com o top Icon Neo."
      },
      "url": "https://meli.la/1osbJQE",
      "link": "https://www.mercadolivre.com.br/up/MLBU5782062597?pdp_filters=item_id:MLB7991199648&matt_word=prendinicaio&matt_tool=34589480",
@@ -7445,7 +7593,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Short de treino da Live! para os dias de calor ou de corrida, quando a legging pesa."
      },
      "url": "https://meli.la/2GRsjRw",
      "link": "https://www.mercadolivre.com.br/up/MLBU5782066973?pdp_filters=item_id:MLB7991167202&matt_word=prendinicaio&matt_tool=34589480",
@@ -7481,7 +7630,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Macaquinho curto da Live!, peça única que resolve o look do treino em um minuto."
      },
      "url": "https://meli.la/1WfZBp1",
      "link": "https://www.mercadolivre.com.br/up/MLBU5976160022?pdp_filters=item_id:MLB5582267897&matt_word=prendinicaio&matt_tool=34589480",
@@ -7518,7 +7668,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Legging com proteção UV 50+ da Hering, boa para correr ao ar livre de manhã."
      },
      "url": "https://meli.la/1GS9MgA",
      "link": "https://produto.mercadolivre.com.br/MLB-3578788281-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7554,7 +7705,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Top da Hering Sports com proteção UV 50+, para quem treina ao ar livre."
      },
      "url": "https://meli.la/1RgKkvP",
      "link": "https://produto.mercadolivre.com.br/MLB-5157006562-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7591,7 +7743,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Legging canelada sem costura da Hering. Serve para o treino e para o resto do dia com um moletom por cima."
      },
      "url": "https://meli.la/17srC4P",
      "link": "https://produto.mercadolivre.com.br/MLB-5588042744-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7627,7 +7780,8 @@
       "por_que": "Moda fitness com loja oficial no ML.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Conjunto de top e short da Arm Fitness, vendido na loja oficial. Já sai combinando."
      },
      "url": "https://meli.la/1kwKHae",
      "link": "https://produto.mercadolivre.com.br/MLB-5735150006-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7663,7 +7817,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Macaquinho de poliamida da Arm Fitness, peça única para pilates e funcional."
      },
      "url": "https://meli.la/1Dy61Mr",
      "link": "https://produto.mercadolivre.com.br/MLB-4202927591-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7700,7 +7855,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Legging com bolso lateral que segura o celular durante a caminhada ou a corrida."
      },
      "url": "https://meli.la/1xKb8tZ",
      "link": "https://produto.mercadolivre.com.br/MLB-4222212825-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7737,7 +7893,8 @@
       "por_que": "Cores fora do preto.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Legging da Alto Giro com cós de sustentação, em cores que fogem do preto."
      },
      "url": "https://meli.la/1BXGdR9",
      "link": "https://www.mercadolivre.com.br/up/MLBU4204710152?pdp_filters=item_id:MLB4837050627&matt_word=prendinicaio&matt_tool=34589480",
@@ -7773,7 +7930,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Top nadador da Authen, marca de corrida, com costas livres para os movimentos."
      },
      "url": "https://meli.la/1UXF7u1",
      "link": "https://www.mercadolivre.com.br/up/MLBU5922621408?pdp_filters=item_id:MLB5560788747&matt_word=prendinicaio&matt_tool=34589480",
@@ -7809,7 +7967,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Viseira para tirar o sol do rosto na corrida sem esquentar a cabeça como um boné."
      },
      "url": "https://meli.la/2443phb",
      "link": "https://www.mercadolivre.com.br/up/MLBU3857670457?pdp_filters=item_id:MLB4558365119&matt_word=prendinicaio&matt_tool=34589480",
@@ -7846,7 +8005,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Calcinha cintura alta da Hope, de microfibra e sem costura, que não aparece sob a legging."
      },
      "url": "https://meli.la/21bBj77",
      "link": "https://produto.mercadolivre.com.br/MLB-5336145844-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7883,7 +8043,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Top sem costura e sem bojo da Hope, macio para yoga, pilates e para o dia todo."
      },
      "url": "https://meli.la/25pRuwQ",
      "link": "https://produto.mercadolivre.com.br/MLB-5229305676-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -7920,7 +8081,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "A legging clássica de três listras da adidas, básica que combina com qualquer top."
      },
      "url": "https://meli.la/2KkjKZL",
      "link": "https://www.mercadolivre.com.br/up/MLBU3894331824?pdp_filters=item_id:MLB6589195684&matt_word=prendinicaio&matt_tool=34589480",
@@ -7956,7 +8118,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Top de suporte médio da adidas, bom para pilates, yoga e musculação leve."
      },
      "url": "https://meli.la/2UcD7YB",
      "link": "https://www.mercadolivre.com.br/up/MLBU3950248928?pdp_filters=item_id:MLB6723020832&matt_word=prendinicaio&matt_tool=34589480",
@@ -7992,7 +8155,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Viseira da adidas com tecido que seca rápido, para correr no sol."
      },
      "url": "https://meli.la/1xxdgUE",
      "link": "https://www.mercadolivre.com.br/up/MLBU4035006608?pdp_filters=item_id:MLB6862657498&matt_word=prendinicaio&matt_tool=34589480",
@@ -8028,7 +8192,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O top Swoosh da Nike, um dos mais conhecidos para treino do dia a dia."
      },
      "url": "https://meli.la/1F9MZmd",
      "link": "https://www.mercadolivre.com.br/up/MLBU4173924840?pdp_filters=item_id:MLB4818753953&matt_word=prendinicaio&matt_tool=34589480",
@@ -8065,7 +8230,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Legging Nike One, de tecido macio e cintura alta, para treino e para o dia todo."
      },
      "url": "https://meli.la/1Em5ViP",
      "link": "https://www.mercadolivre.com.br/up/MLBU5701913325?pdp_filters=item_id:MLB7911479086&matt_word=prendinicaio&matt_tool=34589480",
@@ -8102,7 +8268,8 @@
       "por_que": "O tênis de corrida nacional que as run clubs adotaram.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O tênis de corrida nacional que as run clubs adotaram. Uma porta de entrada para quem começou a correr."
      },
      "url": "https://meli.la/2XDTAbe",
      "link": "https://www.mercadolivre.com.br/up/MLBU4063993043?pdp_filters=item_id:MLB4753976851&matt_word=prendinicaio&matt_tool=34589480",
@@ -8139,7 +8306,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Tênis leve da Olympikus para corrida e treino do dia a dia, com preço de marca nacional."
      },
      "url": "https://meli.la/24G2iqR",
      "link": "https://produto.mercadolivre.com.br/MLB-5295851558-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -8176,7 +8344,8 @@
       "por_que": "Tênis-uniforme das run clubs.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O Clifton da Hoka, com bastante amortecimento. Virou quase uniforme das run clubs."
      },
      "url": "https://meli.la/2d2xjZP",
      "link": "https://produto.mercadolivre.com.br/MLB-4325305221-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -8261,7 +8430,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey com três tipos de proteína (concentrada, isolada e hidrolisada) e 24 g por dose. O sabor Chocomaltine é o queridinho de quem bate com leite gelado."
      },
      "available": true,
      "img_ml": "729208-MLB89539135099_082025",
@@ -8355,7 +8525,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O mesmo 3W da Adaptogen, com 24 g de proteína por dose, no sabor brigadeiro. Boa opção para quem quer whey com gosto de sobremesa."
      },
      "pix_price": null,
      "available": true,
@@ -8414,7 +8585,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey com 20 g de proteína por dose e sem glúten. Uma alternativa mais em conta para começar a usar proteína no pós-treino."
      },
      "pix_price": null,
      "available": true,
@@ -8473,7 +8645,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Café solúvel com cafeína e sabor de chocolate branco Língua de Gato. É só misturar na água ou no leite antes do treino."
      },
      "pix_price": 99.45,
      "available": true,
@@ -8566,7 +8739,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creatina em goma, sem açúcar, nos sabores chiclete e maçã verde. Para quem esquece ou não gosta de misturar o pó na água."
      },
      "pix_price": null,
      "available": true,
@@ -8629,7 +8803,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creatina monohidratada pura, sem sabor e sem glúten, de uma das marcas mais conhecidas do país. Vai em qualquer bebida."
      },
      "original_price": null,
      "pix_price": null,
@@ -8666,7 +8841,8 @@
       "por_que": "Proteína com sabor de mercado e loja oficial.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey isolado da +Mu em pote pequeno, sabor chocolate. Bom para experimentar antes de comprar o pote grande."
      },
      "url": "https://meli.la/132tHpp",
      "link": "https://www.mercadolivre.com.br/up/MLBU1444348357?pdp_filters=item_id:MLB3468443945&matt_word=prendinicaio&matt_tool=34589480",
@@ -8702,7 +8878,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey em sachê individual, sabor brownie. Cabe na bolsa e resolve o pós-treino fora de casa."
      },
      "url": "https://meli.la/1mueN1C",
      "link": "https://www.mercadolivre.com.br/up/MLBU5219909052?pdp_filters=item_id:MLB7651346782&matt_word=prendinicaio&matt_tool=34589480",
@@ -8738,7 +8915,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creatina monohidratada da +Mu em pote de 200 g, para misturar em qualquer bebida."
      },
      "url": "https://meli.la/1hnDZEX",
      "link": "https://www.mercadolivre.com.br/p/MLB22384316?pdp_filters=item_id:MLB4110145667&matt_word=prendinicaio&matt_tool=34589480",
@@ -8773,7 +8951,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Pré-treino de nitrato da +Mu, sabor laranja e acerola. Leia o rótulo antes de usar."
      },
      "url": "https://meli.la/13P6CXC",
      "link": "https://www.mercadolivre.com.br/p/MLB65450437?pdp_filters=item_id:MLB6258441126&matt_word=prendinicaio&matt_tool=34589480",
@@ -8809,7 +8988,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Nitrato de beterraba da Dobro, marca querida de quem corre, sabor frutas vermelhas."
      },
      "url": "https://meli.la/2o2QVsS",
      "link": "https://www.mercadolivre.com.br/p/MLB37056470?pdp_filters=item_id:MLB4713896022&matt_word=prendinicaio&matt_tool=34589480",
@@ -8845,7 +9025,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Gel de carboidrato da Dobro para levar no bolso em corrida longa. Caixa com 10, sabor maracujá."
      },
      "url": "https://meli.la/136ABqE",
      "link": "https://www.mercadolivre.com.br/p/MLB45847900?pdp_filters=item_id:MLB7913082116&matt_word=prendinicaio&matt_tool=34589480",
@@ -8881,7 +9062,8 @@
       "por_que": "Tem cafeína: não é para menores de idade nem para gestantes.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Gel de beterraba da Dobro com cafeína, para treino longo. Tem cafeína: não é para menores de idade nem para gestantes."
      },
      "url": "https://meli.la/2KWPoDq",
      "link": "https://www.mercadolivre.com.br/p/MLB25731973?pdp_filters=item_id:MLB7913084380&matt_word=prendinicaio&matt_tool=34589480",
@@ -8916,7 +9098,8 @@
       "por_que": "A beta-alanina pode dar um formigamento leve na pele, que passa sozinho.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Beta-alanina da Dobro. Pode dar um formigamento leve na pele, que passa sozinho."
      },
      "url": "https://meli.la/1ikLWQh",
      "link": "https://www.mercadolivre.com.br/p/MLB44016093?pdp_filters=item_id:MLB3920467107&matt_word=prendinicaio&matt_tool=34589480",
@@ -8952,7 +9135,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Proteína com colágeno da Selvs, sabor baunilha, para o shake ou o iogurte do pós-treino."
      },
      "url": "https://meli.la/2FbK1of",
      "link": "https://www.mercadolivre.com.br/up/MLBU3538089736?pdp_filters=item_id:MLB5893190486&matt_word=prendinicaio&matt_tool=34589480",
@@ -8988,7 +9172,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Nitrato vegano da Plant Power, sabor beterraba e laranja, para tomar antes do treino."
      },
      "url": "https://meli.la/2iSqaoG",
      "link": "https://www.mercadolivre.com.br/p/MLB74955281?pdp_filters=item_id:MLB7138666238&matt_word=prendinicaio&matt_tool=34589480",
@@ -9024,7 +9209,8 @@
       "por_que": "Tem cafeína: não é para menores de idade nem para gestantes.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Café funcional vegano da Plant Power, sabor chocolate. Tem cafeína: não é para menores de idade nem para gestantes."
      },
      "url": "https://meli.la/1QjH7u3",
      "link": "https://www.mercadolivre.com.br/p/MLB36077864?pdp_filters=item_id:MLB7141643142&matt_word=prendinicaio&matt_tool=34589480",
@@ -9060,7 +9246,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Carboidrato em sachê da Jungle, sabor neutro, para misturar na garrafa em treino longo."
      },
      "url": "https://meli.la/13CSuB2",
      "link": "https://www.mercadolivre.com.br/up/MLBU5834077473?pdp_filters=item_id:MLB7980275590&matt_word=prendinicaio&matt_tool=34589480",
@@ -9096,7 +9283,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Colágeno da Puravida em pó, marca conhecida por fórmulas limpas. Vai no suco ou no shake."
      },
      "url": "https://meli.la/25xjHsQ",
      "link": "https://www.mercadolivre.com.br/up/MLBU3754211373?pdp_filters=item_id:MLB6203405694&matt_word=prendinicaio&matt_tool=34589480",
@@ -9131,7 +9319,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bebida noturna da Puravida, sabor baunilha e lavanda, para fechar o dia com um ritual quentinho."
      },
      "url": "https://meli.la/2WYLx56",
      "link": "https://www.mercadolivre.com.br/p/MLB52717179?pdp_filters=item_id:MLB4234214073&matt_word=prendinicaio&matt_tool=34589480",
@@ -9167,7 +9356,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creatina com selo Creapure, matéria-prima alemã, em pote da Puravida."
      },
      "url": "https://meli.la/1VmtMij",
      "link": "https://www.mercadolivre.com.br/p/MLB19549586?pdp_filters=item_id:MLB5765132868&matt_word=prendinicaio&matt_tool=34589480",
@@ -9202,7 +9392,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Vitamina D3 da Puravida em cápsulas. Vale conversar com seu médico antes de suplementar."
      },
      "url": "https://meli.la/2TeuZG5",
      "link": "https://www.mercadolivre.com.br/up/MLBU5328866099?pdp_filters=item_id:MLB5321367183&matt_word=prendinicaio&matt_tool=34589480",
@@ -9237,7 +9428,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Coenzima Q10 da Puravida, 200 mg por cápsula. Converse com seu médico antes de começar."
      },
      "url": "https://meli.la/2p5KsPK",
      "link": "https://www.mercadolivre.com.br/p/MLB43666636?pdp_filters=item_id:MLB4234329139&matt_word=prendinicaio&matt_tool=34589480",
@@ -9272,7 +9464,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Vitamina C em cápsula da Puravida, para quem prefere suplementar a tomar efervescente."
      },
      "url": "https://meli.la/1cnRA5D",
      "link": "https://www.mercadolivre.com.br/p/MLB19590263?pdp_filters=item_id:MLB3952650625&matt_word=prendinicaio&matt_tool=34589480",
@@ -9307,7 +9500,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Vitamina B12 em gotas da Puravida, prática para quem não gosta de cápsula."
      },
      "url": "https://meli.la/1X9QE3c",
      "link": "https://www.mercadolivre.com.br/up/MLBU3316515922?pdp_filters=item_id:MLB4132180355&matt_word=prendinicaio&matt_tool=34589480",
@@ -9342,7 +9536,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Ômega 3 com EPA e DHA da Puravida, com vitamina E na fórmula."
      },
      "url": "https://meli.la/112xCG1",
      "link": "https://www.mercadolivre.com.br/up/MLBU3747394490?pdp_filters=item_id:MLB6184378952&matt_word=prendinicaio&matt_tool=34589480",
@@ -9378,7 +9573,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creatina em goma da Suplemind, sabor framboesa. Para quem esquece de misturar o pó."
      },
      "url": "https://meli.la/161VRaR",
      "link": "https://www.mercadolivre.com.br/up/MLBU3464161606?pdp_filters=item_id:MLB5605490446&matt_word=prendinicaio&matt_tool=34589480",
@@ -9413,7 +9609,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Fibra em pó da Suplemind para misturar na água ou no suco."
      },
      "url": "https://meli.la/1S6t5wB",
      "link": "https://www.mercadolivre.com.br/up/MLBU5243431172?pdp_filters=item_id:MLB7665406080&matt_word=prendinicaio&matt_tool=34589480",
@@ -9449,7 +9646,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Proteína com colágeno da Gloryful em sachês, que viraram queridinhos no TikTok."
      },
      "url": "https://meli.la/33gvsMr",
      "link": "https://www.mercadolivre.com.br/up/MLBU3906355957?pdp_filters=item_id:MLB4621065749&matt_word=prendinicaio&matt_tool=34589480",
@@ -9485,7 +9683,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "A versão matcha da proteína com colágeno da Gloryful, em sachê para levar na bolsa."
      },
      "url": "https://meli.la/1ZFYLxK",
      "link": "https://www.mercadolivre.com.br/up/MLBU3895877505?pdp_filters=item_id:MLB4607499993&matt_word=prendinicaio&matt_tool=34589480",
@@ -9520,7 +9719,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Fibra prebiótica em goma da Gloryful, para quem não gosta de fibra em pó."
      },
      "url": "https://meli.la/13AmDnQ",
      "link": "https://www.mercadolivre.com.br/p/MLB75075352?pdp_filters=item_id:MLB4893883573&matt_word=prendinicaio&matt_tool=34589480",
@@ -9555,7 +9755,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Ômega 3 em goma da Gloryful, sem a cápsula grande e sem gosto de peixe."
      },
      "url": "https://meli.la/16AaXfK",
      "link": "https://www.mercadolivre.com.br/up/MLBU5185137477?pdp_filters=item_id:MLB5245228335&matt_word=prendinicaio&matt_tool=34589480",
@@ -9591,7 +9792,8 @@
       "por_que": "Já está no site.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O 3W da Adaptogen, com três tipos de proteína, no sabor chocolate suíço."
      },
      "url": "https://meli.la/29nrW9Y",
      "link": "https://www.mercadolivre.com.br/p/MLB74102445?pdp_filters=item_id:MLB3994158647&matt_word=prendinicaio&matt_tool=34589480",
@@ -9627,7 +9829,8 @@
       "por_que": "O café funcional que substitui o termogênico. Já está no site. Tem cafeína: não é para menores de idade nem para gestantes.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O café funcional da Caffeine Army, sabor baunilha, para tomar antes do treino. Tem cafeína: não é para menores de idade nem para gestantes."
      },
      "url": "https://meli.la/1WVnF5X",
      "link": "https://www.mercadolivre.com.br/p/MLB73057949?pdp_filters=item_id:MLB5342848358&matt_word=prendinicaio&matt_tool=34589480",
@@ -9662,7 +9865,8 @@
       "por_que": "Shot matinal em pó, bem no ritual das 5h20. Tem cafeína: não é para menores de idade nem para gestantes.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Shot matinal em pó da Caffeine Army, sabor limão, para o momento do pré-treino. Tem cafeína: não é para menores de idade nem para gestantes."
      },
      "url": "https://meli.la/2oA6Zcj",
      "link": "https://www.mercadolivre.com.br/p/MLB22242326?pdp_filters=item_id:MLB4068485849&matt_word=prendinicaio&matt_tool=34589480",
@@ -9697,7 +9901,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bebida noturna da Caffeine Army, sabor chocolate, para o ritual antes de dormir."
      },
      "url": "https://meli.la/2jjfMpq",
      "link": "https://www.mercadolivre.com.br/p/MLB43453701?pdp_filters=item_id:MLB5399102234&matt_word=prendinicaio&matt_tool=34589480",
@@ -9733,7 +9938,8 @@
       "por_que": "Creatina em goma, que tira o medo de 'pó de academia'.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creatina em goma da Guday, sabor maçã verde. Tira o medo do pó de academia."
      },
      "url": "https://meli.la/2AcF3ee",
      "link": "https://www.mercadolivre.com.br/p/MLB68606353?pdp_filters=item_id:MLB5620450041&matt_word=prendinicaio&matt_tool=34589480",
@@ -9768,7 +9974,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Melatonina em goma da Guday, sabor uva. Converse com seu médico antes de usar."
      },
      "url": "https://meli.la/1Q8uFZx",
      "link": "https://www.mercadolivre.com.br/p/MLB50027030?pdp_filters=item_id:MLB5510548567&matt_word=prendinicaio&matt_tool=34589480",
@@ -9803,7 +10010,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Vinagre de maçã em goma da Guday, sem o gosto forte do líquido."
      },
      "url": "https://meli.la/2JHVysz",
      "link": "https://www.mercadolivre.com.br/p/MLB52717540?pdp_filters=item_id:MLB5540930143&matt_word=prendinicaio&matt_tool=34589480",
@@ -9838,7 +10046,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Goma da Guday com coenzima Q10 e matcha, no formato que dispensa cápsula."
      },
      "url": "https://meli.la/21qJwm4",
      "link": "https://www.mercadolivre.com.br/up/MLBU4394493854?pdp_filters=item_id:MLB7219826636&matt_word=prendinicaio&matt_tool=34589480",
@@ -9873,7 +10082,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Vitaminas em goma da Guday para cabelo, pele e unhas, sabor pitaya."
      },
      "url": "https://meli.la/2oE9RfQ",
      "link": "https://www.mercadolivre.com.br/p/MLB77048405?pdp_filters=item_id:MLB5205332257&matt_word=prendinicaio&matt_tool=34589480",
@@ -9908,7 +10118,8 @@
       "por_que": "Vitamina em goma que virou hábito de quem cuida do cabelo.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "A vitamina em goma que virou hábito de quem cuida do cabelo, sabor morango."
      },
      "url": "https://meli.la/33FRzQy",
      "link": "https://www.mercadolivre.com.br/up/MLBU2981745351?pdp_filters=item_id:MLB3961920067&matt_word=prendinicaio&matt_tool=34589480",
@@ -9944,7 +10155,8 @@
       "por_que": "Marca premium com loja oficial no ML.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey isolado da Dux, marca premium com loja oficial, sabor morango."
      },
      "url": "https://meli.la/1s2b6fH",
      "link": "https://www.mercadolivre.com.br/p/MLB18512111?pdp_filters=item_id:MLB7107542548&matt_word=prendinicaio&matt_tool=34589480",
@@ -9980,7 +10192,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creatina monohidratada sem sabor da Dux, que some em qualquer bebida."
      },
      "url": "https://meli.la/34h1CzS",
      "link": "https://www.mercadolivre.com.br/p/MLB19698479?pdp_filters=item_id:MLB6879863046&matt_word=prendinicaio&matt_tool=34589480",
@@ -10016,7 +10229,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Colágeno em pó da Dux para misturar no suco ou no shake."
      },
      "url": "https://meli.la/2QQFKJK",
      "link": "https://www.mercadolivre.com.br/p/MLB58823318?pdp_filters=item_id:MLB4846139101&matt_word=prendinicaio&matt_tool=34589480",
@@ -10051,7 +10265,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Multivitamínico da Dux em cápsulas. Converse com seu médico antes de suplementar."
      },
      "url": "https://meli.la/1LjYGcP",
      "link": "https://www.mercadolivre.com.br/up/MLBU5823101552?pdp_filters=item_id:MLB7946742978&matt_word=prendinicaio&matt_tool=34589480",
@@ -10087,7 +10302,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bebida de energia da Dux sem cafeína, para quem treina à noite ou evita estimulante."
      },
      "url": "https://meli.la/2uoY8GV",
      "link": "https://www.mercadolivre.com.br/p/MLB23182241?pdp_filters=item_id:MLB7108627764&matt_word=prendinicaio&matt_tool=34589480",
@@ -10123,7 +10339,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey da Essential Nutrition, marca de fórmula limpa, em pote pequeno sabor frutas vermelhas."
      },
      "url": "https://meli.la/2WHwSmJ",
      "link": "https://www.mercadolivre.com.br/p/MLB28806457?pdp_filters=item_id:MLB6153389986&matt_word=prendinicaio&matt_tool=34589480",
@@ -10159,7 +10376,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creatina em formato de bala sabor caramelo, da Super Nutrition."
      },
      "url": "https://meli.la/1WDaiYz",
      "link": "https://www.mercadolivre.com.br/p/MLB47202828?pdp_filters=item_id:MLB4007239039&matt_word=prendinicaio&matt_tool=34589480",
@@ -10195,7 +10413,8 @@
       "por_que": "Tem cafeína: não é para menores de idade nem para gestantes.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Café funcional da Super Nutrition, sabor chocolate branco. Tem cafeína: não é para menores de idade nem para gestantes."
      },
      "url": "https://meli.la/1RZjvCR",
      "link": "https://www.mercadolivre.com.br/up/MLBU4221096150?pdp_filters=item_id:MLB7094235750&matt_word=prendinicaio&matt_tool=34589480",
@@ -10231,7 +10450,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Proteína da Equaliv sabor baunilha, para o shake do pós-treino."
      },
      "url": "https://meli.la/15HNQvv",
      "link": "https://www.mercadolivre.com.br/p/MLB24005767?pdp_filters=item_id:MLB4660477191&matt_word=prendinicaio&matt_tool=34589480",
@@ -10267,7 +10487,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Colágeno Verisol da Equaliv em sachês individuais, um por dia."
      },
      "url": "https://meli.la/1ShH9F7",
      "link": "https://www.mercadolivre.com.br/up/MLBU3760671858?pdp_filters=item_id:MLB4445383119&matt_word=prendinicaio&matt_tool=34589480",
@@ -10302,7 +10523,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Fibras em sachê da Equaliv, fáceis de levar para o trabalho."
      },
      "url": "https://meli.la/26X4hz4",
      "link": "https://www.mercadolivre.com.br/up/MLBU4286466340?pdp_filters=item_id:MLB4876384211&matt_word=prendinicaio&matt_tool=34589480",
@@ -10338,7 +10560,8 @@
       "por_que": "Colágeno de referência em farmácia.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Colágeno Verisol da Sanavita, o de referência em farmácia, em sachês sabor frutas amarelas."
      },
      "url": "https://meli.la/1LnL3UN",
      "link": "https://www.mercadolivre.com.br/up/MLBU4714477945?pdp_filters=item_id:MLB5064564965&matt_word=prendinicaio&matt_tool=34589480",
@@ -10374,7 +10597,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey da Sanavita sem sabor, que entra em receita, vitamina e iogurte."
      },
      "url": "https://meli.la/2vuWNNn",
      "link": "https://www.mercadolivre.com.br/p/MLB24658346?pdp_filters=item_id:MLB7952784610&matt_word=prendinicaio&matt_tool=34589480",
@@ -10410,7 +10634,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Proteína da Sanavita sabor frutas, em pote menor."
      },
      "url": "https://meli.la/1YjwHE3",
      "link": "https://www.mercadolivre.com.br/p/MLB64860607?pdp_filters=item_id:MLB7419436348&matt_word=prendinicaio&matt_tool=34589480",
@@ -10446,7 +10671,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey gourmet da Growth, sabor banana toffee, para quem gosta de shake doce."
      },
      "url": "https://meli.la/2C4pBVg",
      "link": "https://www.mercadolivre.com.br/p/MLB68094752?pdp_filters=item_id:MLB4612715433&matt_word=prendinicaio&matt_tool=34589480",
@@ -10482,7 +10708,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey isolado da Growth, sabor chocolate, com bom preço por quilo."
      },
      "url": "https://meli.la/1i2oeZE",
      "link": "https://www.mercadolivre.com.br/p/MLB26879184?pdp_filters=item_id:MLB5872215454&matt_word=prendinicaio&matt_tool=34589480",
@@ -10518,7 +10745,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey sem lactose da Growth, sabor chocolate, para quem sente o leite."
      },
      "url": "https://meli.la/1F1EKN2",
      "link": "https://www.mercadolivre.com.br/p/MLB72673464?pdp_filters=item_id:MLB7020302152&matt_word=prendinicaio&matt_tool=34589480",
@@ -10554,7 +10782,8 @@
       "por_que": "Creatina pura com bom preço e loja oficial.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creatina com selo Creapure da Growth, com bom preço e loja oficial."
      },
      "url": "https://meli.la/1RSHVZm",
      "link": "https://www.mercadolivre.com.br/p/MLB51205377?pdp_filters=item_id:MLB5872163614&matt_word=prendinicaio&matt_tool=34589480",
@@ -10590,7 +10819,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Whey da Bold, a marca das barrinhas, sabor cookies & cream."
      },
      "url": "https://meli.la/1ZgahGY",
      "link": "https://www.mercadolivre.com.br/p/MLB48812123?pdp_filters=item_id:MLB6378239110&matt_word=prendinicaio&matt_tool=34589480",
@@ -10626,7 +10856,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Creatina em goma da Briv, para quem prefere mastigar a misturar."
      },
      "url": "https://meli.la/2cf6cc9",
      "link": "https://www.mercadolivre.com.br/up/MLBU5254015889?pdp_filters=item_id:MLB7693800050&matt_word=prendinicaio&matt_tool=34589480",
@@ -10678,7 +10909,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Hidrogel da Dobro sabor neutro, para misturar na garrafa em treino longo."
      },
      "url": "https://meli.la/1WAGGGY",
      "link": "https://www.mercadolivre.com.br/p/MLB53462270?pdp_filters=item_id:MLB5543034754&matt_word=prendinicaio&matt_tool=34589480",
@@ -10714,7 +10946,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Eletrólitos em sachê da Dobro, sabor limão, para repor o que sai no suor."
      },
      "url": "https://meli.la/1CrUreJ",
      "link": "https://www.mercadolivre.com.br/up/MLBU3251107675?pdp_filters=item_id:MLB5452735326&matt_word=prendinicaio&matt_tool=34589480",
@@ -10750,7 +10983,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Tabletes efervescentes de eletrólitos da Dobro: um na garrafa e pronto."
      },
      "url": "https://meli.la/2EyYCb6",
      "link": "https://www.mercadolivre.com.br/p/MLB19773396?pdp_filters=item_id:MLB3244937279&matt_word=prendinicaio&matt_tool=34589480",
@@ -10786,7 +11020,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Eletrólitos em pó da Jungle, sabor morango e limão, em sachês para a bolsa."
      },
      "url": "https://meli.la/322vpUX",
      "link": "https://www.mercadolivre.com.br/p/MLB51198149?pdp_filters=item_id:MLB5304558039&matt_word=prendinicaio&matt_tool=34589480",
@@ -10822,7 +11057,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Isotônico pronto da Jungle, sabor morango e limão, para pegar e sair."
      },
      "url": "https://meli.la/1jMVZWt",
      "link": "https://www.mercadolivre.com.br/p/MLB18308739?pdp_filters=item_id:MLB4976655009&matt_word=prendinicaio&matt_tool=34589480",
@@ -10858,7 +11094,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bebida pronta da Jungle para treino longo, sabor tangerina, em pack com 6."
      },
      "url": "https://meli.la/1EXCuWz",
      "link": "https://www.mercadolivre.com.br/up/MLBU4552223299?pdp_filters=item_id:MLB7322098884&matt_word=prendinicaio&matt_tool=34589480",
@@ -10894,7 +11131,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Eletrólitos em pó da Equaliv, sabor laranja e acerola."
      },
      "url": "https://meli.la/1u2cXwR",
      "link": "https://www.mercadolivre.com.br/p/MLB74822368?pdp_filters=item_id:MLB4972294747&matt_word=prendinicaio&matt_tool=34589480",
@@ -10930,7 +11168,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra de proteína recheada da Growth, em caixa com 12 para a semana."
      },
      "url": "https://meli.la/2JnTwNJ",
      "link": "https://www.mercadolivre.com.br/p/MLB22639801?pdp_filters=item_id:MLB4106823745&matt_word=prendinicaio&matt_tool=34589480",
@@ -10965,7 +11204,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Snack salgado com proteína da Eat Clean, sabor azeite e ervas finas."
      },
      "url": "https://meli.la/2aJ8Rpp",
      "link": "https://www.mercadolivre.com.br/up/MLBU5400162425?pdp_filters=item_id:MLB7771431866&matt_word=prendinicaio&matt_tool=34589480",
@@ -11001,7 +11241,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra de proteína da Dux, em caixa com 12 para deixar na bolsa e no trabalho."
      },
      "url": "https://meli.la/2xaSkFj",
      "link": "https://produto.mercadolivre.com.br/MLB-5511714816-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -11037,7 +11278,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Shake de whey pronto da Dux, sabor cookies. Sai da geladeira direto para o pós-treino."
      },
      "url": "https://meli.la/194azek",
      "link": "https://www.mercadolivre.com.br/p/MLB78780600?pdp_filters=item_id:MLB7880085150&matt_word=prendinicaio&matt_tool=34589480",
@@ -11073,7 +11315,8 @@
       "por_que": "A barrinha que virou acessório de bolsa.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "A barrinha que virou acessório de bolsa, sabor trufa de chocolate."
      },
      "url": "https://meli.la/1EFQYo5",
      "link": "https://www.mercadolivre.com.br/p/MLB19550212?pdp_filters=item_id:MLB4563787623&matt_word=prendinicaio&matt_tool=34589480",
@@ -11109,7 +11352,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Wafer com proteína da Bold em vários sabores, caixa com 12."
      },
      "url": "https://meli.la/1qwRUWt",
      "link": "https://www.mercadolivre.com.br/p/MLB70121692?pdp_filters=item_id:MLB6827582098&matt_word=prendinicaio&matt_tool=34589480",
@@ -11145,7 +11389,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Snack da Bold em tubo, sabor trufa de chocolate, para dividir ou guardar."
      },
      "url": "https://meli.la/2ENqo2Q",
      "link": "https://www.mercadolivre.com.br/p/MLB40302216?pdp_filters=item_id:MLB4563788163&matt_word=prendinicaio&matt_tool=34589480",
@@ -11181,7 +11426,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra crocante da Bold, sabor cookies e cream."
      },
      "url": "https://meli.la/2jDf6hs",
      "link": "https://www.mercadolivre.com.br/up/MLBU5624527778?pdp_filters=item_id:MLB7852884524&matt_word=prendinicaio&matt_tool=34589480",
@@ -11216,7 +11462,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Lascas crocantes de queijo da Zaytas, um salgadinho para a tarde."
      },
      "url": "https://meli.la/1wgc5N2",
      "link": "https://www.mercadolivre.com.br/p/MLB27231935?pdp_filters=item_id:MLB4196049717&matt_word=prendinicaio&matt_tool=34589480",
@@ -11252,7 +11499,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Lascas com proteína e gotas de chocolate da Zaytas, kit com 3."
      },
      "url": "https://meli.la/2favPst",
      "link": "https://www.mercadolivre.com.br/up/MLBU5984524922?pdp_filters=item_id:MLB8025679096&matt_word=prendinicaio&matt_tool=34589480",
@@ -11288,7 +11536,8 @@
       "por_que": "Barrinha nacional com proteína e preço bom.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barrinha nacional da Nutrata, sabor Havanna, com proteína e preço bom."
      },
      "url": "https://meli.la/2zB9Ja8",
      "link": "https://produto.mercadolivre.com.br/MLB-4327188405-_JM?matt_word=prendinicaio&matt_tool=34589480",
@@ -11324,7 +11573,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Snack com proteína da Nutrata em porção pequena, para o meio da tarde."
      },
      "url": "https://meli.la/1VAZDgR",
      "link": "https://www.mercadolivre.com.br/up/MLBU4519410964?pdp_filters=item_id:MLB4971788017&matt_word=prendinicaio&matt_tool=34589480",
@@ -11360,7 +11610,8 @@
       "por_que": "Eletrólito para depois do hot yoga.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Eletrólitos sem açúcar da Liquidz, sabor tangerina. Vai bem depois do hot yoga."
      },
      "url": "https://meli.la/2wVGXr4",
      "link": "https://www.mercadolivre.com.br/up/MLBU3865759759?pdp_filters=item_id:MLB6534374940&matt_word=prendinicaio&matt_tool=34589480",
@@ -11396,7 +11647,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Biscoito recheado de avelã da Lowy, sem açúcar e com proteína."
      },
      "url": "https://meli.la/1khopGT",
      "link": "https://www.mercadolivre.com.br/p/MLB69007202?pdp_filters=item_id:MLB4654376437&matt_word=prendinicaio&matt_tool=34589480",
@@ -11431,7 +11683,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bombom de amendoim da Lowy para o docinho depois do almoço."
      },
      "url": "https://meli.la/1Zrjsy3",
      "link": "https://www.mercadolivre.com.br/p/MLB59400190?pdp_filters=item_id:MLB7855105570&matt_word=prendinicaio&matt_tool=34589480",
@@ -11467,7 +11720,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra de proteína da Chef Whey, display com 12."
      },
      "url": "https://meli.la/2kq4uG9",
      "link": "https://www.mercadolivre.com.br/up/MLBU5578304568?pdp_filters=item_id:MLB7832822198&matt_word=prendinicaio&matt_tool=34589480",
@@ -11502,7 +11756,8 @@
       "por_que": "Doce sem glúten e sem açúcar, com ticket baixo.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Brownie da Belive sem glúten e sem açúcar, com preço baixo."
      },
      "url": "https://meli.la/1VzrH1V",
      "link": "https://www.mercadolivre.com.br/p/MLB19977117?pdp_filters=item_id:MLB6233543152&matt_word=prendinicaio&matt_tool=34589480",
@@ -11537,7 +11792,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Doce de leite sem açúcar da Hey Mu para comer de colher ou pôr na fruta."
      },
      "url": "https://meli.la/1u5hvPe",
      "link": "https://www.mercadolivre.com.br/up/MLBU3976892627?pdp_filters=item_id:MLB6808948336&matt_word=prendinicaio&matt_tool=34589480",
@@ -11572,7 +11828,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Brigadeiro de colher sem açúcar da Hey Mu, para matar a vontade de doce."
      },
      "url": "https://meli.la/2FvHqwp",
      "link": "https://www.mercadolivre.com.br/p/MLB2105354789?pdp_filters=item_id:MLB7597625920&matt_word=prendinicaio&matt_tool=34589480",
@@ -11608,7 +11865,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra de proteína da Pincbar, sabor chocolate, caixa com 12."
      },
      "url": "https://meli.la/2Jf7St4",
      "link": "https://www.mercadolivre.com.br/p/MLB20799976?pdp_filters=item_id:MLB5864312872&matt_word=prendinicaio&matt_tool=34589480",
@@ -11644,7 +11902,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "A versão crocante da Pinc Bar, sabor chocolate."
      },
      "url": "https://meli.la/1gpmfgy",
      "link": "https://www.mercadolivre.com.br/up/MLBU5164930629?pdp_filters=item_id:MLB7640104904&matt_word=prendinicaio&matt_tool=34589480",
@@ -11680,7 +11939,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Wafer proteico da Bendu, sabor cookies'n cream."
      },
      "url": "https://meli.la/178rpff",
      "link": "https://www.mercadolivre.com.br/p/MLB53129939?pdp_filters=item_id:MLB6783164644&matt_word=prendinicaio&matt_tool=34589480",
@@ -11715,7 +11975,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Chips com proteína da Bendu, sabor sour cream, para quem prefere salgado."
      },
      "url": "https://meli.la/2iS4Xkp",
      "link": "https://www.mercadolivre.com.br/p/MLB2090074697?pdp_filters=item_id:MLB7735218008&matt_word=prendinicaio&matt_tool=34589480",
@@ -11751,7 +12012,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra macia da Bendu, sabor chocolate belga."
      },
      "url": "https://meli.la/2eSiwFM",
      "link": "https://www.mercadolivre.com.br/p/MLB43569181?pdp_filters=item_id:MLB5347477805&matt_word=prendinicaio&matt_tool=34589480",
@@ -11787,7 +12049,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Alfajor com proteína da Bendu, caixa com 10."
      },
      "url": "https://meli.la/33ddqYQ",
      "link": "https://www.mercadolivre.com.br/p/MLB69919157?pdp_filters=item_id:MLB4978857255&matt_word=prendinicaio&matt_tool=34589480",
@@ -11823,7 +12086,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra de proteína da Winstage, sabor frutas vermelhas, caixa com 12."
      },
      "url": "https://meli.la/1nApY3W",
      "link": "https://www.mercadolivre.com.br/p/MLB65825955?pdp_filters=item_id:MLB4482056433&matt_word=prendinicaio&matt_tool=34589480",
@@ -11859,7 +12123,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Waffle com proteína da Briv, sabor mel, para o café da manhã rápido."
      },
      "url": "https://meli.la/1pHDDwK",
      "link": "https://www.mercadolivre.com.br/up/MLBU5676889832?pdp_filters=item_id:MLB5453270169&matt_word=prendinicaio&matt_tool=34589480",
@@ -11895,7 +12160,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra de proteína da Briv, display com 12."
      },
      "url": "https://meli.la/2VzXggr",
      "link": "https://www.mercadolivre.com.br/up/MLBU4413667917?pdp_filters=item_id:MLB4942383749&matt_word=prendinicaio&matt_tool=34589480",
@@ -11931,7 +12197,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Mordidas pequenas de proteína da Briv, sabor cookies and cream, em porções de 12 g."
      },
      "url": "https://meli.la/1bc7tcT",
      "link": "https://www.mercadolivre.com.br/up/MLBU5254156287?pdp_filters=item_id:MLB7693869310&matt_word=prendinicaio&matt_tool=34589480",
@@ -11967,7 +12234,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Quadradinho de proteína da Briv, sabor açaí, em porção pequena."
      },
      "url": "https://meli.la/2FboAiR",
      "link": "https://www.mercadolivre.com.br/p/MLB2118241154?pdp_filters=item_id:MLB5283775001&matt_word=prendinicaio&matt_tool=34589480",
@@ -12003,7 +12271,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Grânulos crocantes de whey da Wisehealth para jogar no iogurte ou no açaí."
      },
      "url": "https://meli.la/1NaxmCU",
      "link": "https://www.mercadolivre.com.br/up/MLBU2970105559?pdp_filters=item_id:MLB3957199939&matt_word=prendinicaio&matt_tool=34589480",
@@ -12039,7 +12308,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra de proteína da Wisehealth, sabor chocolate branco, caixa com 12."
      },
      "url": "https://meli.la/2eaA63d",
      "link": "https://www.mercadolivre.com.br/p/MLB44334973?pdp_filters=item_id:MLB3923808577&matt_word=prendinicaio&matt_tool=34589480",
@@ -12075,7 +12345,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Matcha em pó da Push, 15 doses, para o latte antes do treino."
      },
      "url": "https://meli.la/27jipwf",
      "link": "https://www.mercadolivre.com.br/p/MLB45702313?pdp_filters=item_id:MLB6985606132&matt_word=prendinicaio&matt_tool=34589480",
@@ -12111,7 +12382,8 @@
       "por_que": "Granola com proteína para o iogurte do pós-treino.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Granola com proteína da Grano Square em parceria com a Manu Cit. Vai no iogurte do pós-treino."
      },
      "url": "https://meli.la/2XH8uSN",
      "link": "https://www.mercadolivre.com.br/p/MLB74741282?pdp_filters=item_id:MLB4832950493&matt_word=prendinicaio&matt_tool=34589480",
@@ -12147,7 +12419,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Granola sem açúcar da Grano Square para o iogurte ou a fruta."
      },
      "url": "https://meli.la/26wTJYj",
      "link": "https://www.mercadolivre.com.br/up/MLBU3795566266?pdp_filters=item_id:MLB4474060391&matt_word=prendinicaio&matt_tool=34589480",
@@ -12182,7 +12455,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Pipoca artesanal da Mais Pura, sabor doce de leite."
      },
      "url": "https://meli.la/1ne879W",
      "link": "https://www.mercadolivre.com.br/up/MLBU2907499216?pdp_filters=item_id:MLB5225850626&matt_word=prendinicaio&matt_tool=34589480",
@@ -12217,7 +12491,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Pipoca artesanal da Mais Pura, sabor vinagre e sal, em pacote pequeno."
      },
      "url": "https://meli.la/1gwCQbq",
      "link": "https://www.mercadolivre.com.br/p/MLB51161748?pdp_filters=item_id:MLB5239479079&matt_word=prendinicaio&matt_tool=34589480",
@@ -12252,7 +12527,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Snack de pipoca com proteína e sem açúcar da Mais Pura, kit com 3."
      },
      "url": "https://meli.la/222MCFZ",
      "link": "https://www.mercadolivre.com.br/up/MLBU4261178357?pdp_filters=item_id:MLB4874426059&matt_word=prendinicaio&matt_tool=34589480",
@@ -12287,7 +12563,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Pipoca com proteína da Mais Pura, sabor caramelo e flor de sal."
      },
      "url": "https://meli.la/2TxZQtB",
      "link": "https://www.mercadolivre.com.br/up/MLBU4068203013?pdp_filters=item_id:MLB6937136614&matt_word=prendinicaio&matt_tool=34589480",
@@ -12323,7 +12600,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Wafer de avelã da Dr. Peanut em porção pequena, caixa com 12."
      },
      "url": "https://meli.la/16tBaaZ",
      "link": "https://www.mercadolivre.com.br/up/MLBU3637904520?pdp_filters=item_id:MLB5978612454&matt_word=prendinicaio&matt_tool=34589480",
@@ -12359,7 +12637,8 @@
       "por_que": "Pasta de amendoim de pote pequeno, com loja oficial.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Pasta de amendoim com whey da Dr. Peanut, sabor avelã, em pote pequeno e loja oficial."
      },
      "url": "https://meli.la/2p48z3X",
      "link": "https://www.mercadolivre.com.br/p/MLB52969786?pdp_filters=item_id:MLB5414583942&matt_word=prendinicaio&matt_tool=34589480",
@@ -12395,7 +12674,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra de proteína da +Mu, sabor chocolate duo."
      },
      "url": "https://meli.la/2Qo2tQg",
      "link": "https://www.mercadolivre.com.br/p/MLB2077118335?pdp_filters=item_id:MLB6611409520&matt_word=prendinicaio&matt_tool=34589480",
@@ -12431,7 +12711,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Barra de proteína pequena da +Mu, sabor morango, display com 12."
      },
      "url": "https://meli.la/2hQqSzC",
      "link": "https://www.mercadolivre.com.br/p/MLB51616269?pdp_filters=item_id:MLB5476806682&matt_word=prendinicaio&matt_tool=34589480",
@@ -12467,7 +12748,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Wafer de chocolate com whey da +Mu em porção de 25 g."
      },
      "url": "https://meli.la/1WF3MJE",
      "link": "https://www.mercadolivre.com.br/up/MLBU4820659016?pdp_filters=item_id:MLB7449100348&matt_word=prendinicaio&matt_tool=34589480",
@@ -12503,7 +12785,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O Choco Wheyfer da +Mu em embalagem grande, para guardar em casa."
      },
      "url": "https://meli.la/2QHCBAW",
      "link": "https://www.mercadolivre.com.br/up/MLBU4037599929?pdp_filters=item_id:MLB6895847562&matt_word=prendinicaio&matt_tool=34589480",
@@ -12539,7 +12822,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Suco com 20 g de proteína da Noway, pronto para beber depois do treino."
      },
      "url": "https://meli.la/2v46tcC",
      "link": "https://www.mercadolivre.com.br/up/MLBU5983526017?pdp_filters=item_id:MLB5607166113&matt_word=prendinicaio&matt_tool=34589480",
@@ -12575,7 +12859,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Suco verde em pó da Jui, sabor tangerina, para misturar na água de manhã."
      },
      "url": "https://meli.la/2SWuc5y",
      "link": "https://www.mercadolivre.com.br/p/MLB74438554?pdp_filters=item_id:MLB7990244032&matt_word=prendinicaio&matt_tool=34589480",
@@ -12662,7 +12947,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bike de spinning da Kikos com roda de inércia de 13 kg. Para fazer aula de bike em casa, no seu horário."
      },
      "pix_price": null,
      "available": true,
@@ -12756,7 +13042,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Bola de 65 cm, antiestouro, que já vem com bomba. Serve para pilates, alongamento e exercício de core em casa."
      },
      "pix_price": null,
      "available": true,
@@ -12815,7 +13102,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Kit que se monta como halteres, barra ou kettlebell, até 15 kg no total. Ocupa pouco espaço para quem treina em casa."
      },
      "pix_price": null,
      "available": true,
@@ -12873,7 +13161,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Par de halteres de 2,5 kg, emborrachados, na cor sereia, com bolsa de nylon. Bonito o suficiente para ficar à vista."
      },
      "opcoes": "3 cores",
      "pix_price": null,
@@ -12932,7 +13221,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Dois halteres de 2 kg emborrachados, na cor peach, com bolsa. Bom peso para treino de braço e pilates com carga."
      },
      "opcoes": "6 cores",
      "pix_price": null,
@@ -12991,7 +13281,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Pesos de 1,35 kg que prendem no pulso ou no tornozelo. Deixam o pilates, a caminhada e o treino de glúteo mais intensos."
      },
      "opcoes": "5 cores",
      "pix_price": null,
@@ -13050,7 +13341,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Kit com pesos de pulso e tornozelo e um par de halteres, na cor greige. Resolve o treino em casa com dois acessórios."
      },
      "pix_price": null,
      "available": true,
@@ -13108,7 +13400,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Kit completo da Le Must, com pesos de pulso e tornozelo e halteres, na cor peach. Para quem quer montar o cantinho de treino de uma vez."
      },
      "pix_price": null,
      "available": true,
@@ -13166,7 +13459,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Tapete com superfície em PU antiderrapante e 5 mm de espessura. Segura a mão mesmo quando você sua."
      },
      "pix_price": null,
      "available": true,
@@ -13225,7 +13519,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Halteres leves de 1 kg, emborrachados, para pilates e treino de braço. Cabem em qualquer gaveta."
      },
      "opcoes": "1 kg, 1,5 kg e 2 kg",
      "available": true,
@@ -13281,7 +13576,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Kettlebell com revestimento macio, que não marca o piso se cair. Vem com luvas e é bom para treinar em apartamento."
      },
      "pix_price": null,
      "available": true,
@@ -13359,7 +13655,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Coqueteleira com compartimentos para levar o whey e as cápsulas. Mola de inox e livre de BPA."
      },
      "pix_price": null,
      "available": true,
@@ -13417,7 +13714,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Coqueteleira de inox com mola misturadora e espaço para o whey. Não pega cheiro como a de plástico."
      },
      "pix_price": null,
      "available": true,
@@ -13470,7 +13768,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Garrafa térmica leve da Stanley, que mantém a água gelada por horas e cabe no porta-copo do carro."
      },
      "link": "https://www.mercadolivre.com.br/up/MLBU5842847249?pdp_filters=item_id:MLB5550010477&matt_word=prendinicaio&matt_tool=34589480",
      "pix_price": null,
@@ -13527,7 +13826,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Três faixas elásticas de tecido, em três intensidades, para treino de glúteo e pilates. Não enrolam na perna."
      },
      "pix_price": null,
      "available": true,
@@ -13585,7 +13885,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Faixas de tecido que seguram o suor e os fios soltos durante o treino."
      },
      "pix_price": null,
      "available": true,
@@ -13644,7 +13945,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Pulseira inteligente com tela grande, que acompanha treino, sono e batimentos. Bateria que dura dias."
      },
      "pix_price": null,
      "available": true,
@@ -13703,7 +14005,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Relógio da Samsung com conexão própria. Dá para sair para correr sem o celular e continuar recebendo ligação."
      },
      "pix_price": null,
      "available": true,
@@ -13762,7 +14065,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Apple Watch com caixa ouro rosa e pulseira esportiva rosa clarinho. Para quem já usa iPhone."
      },
      "pix_price": null,
      "available": true,
@@ -13827,7 +14131,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Balança da Xiaomi que mostra peso e composição corporal no app do celular."
      },
      "available": true,
      "img_ml": "687658-MLB121761887107_112026",
@@ -13884,7 +14189,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Balança de bioimpedância com visor grande e vidro temperado, da G-Tech."
      },
      "original_price": null,
      "pix_price": 94.91,
@@ -13905,7 +14211,8 @@
       "por_que": "O copo que já aparece no vídeo dela.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O copo Stanley com alça e canudo, que já aparece em todo vídeo de rotina. Cor Ash, de 1,18 L."
      },
      "url": "https://meli.la/2pFyvVA",
      "link": "https://www.mercadolivre.com.br/p/MLB47795633?pdp_filters=item_id:MLB5549881083&matt_word=prendinicaio&matt_tool=34589480",
@@ -13941,7 +14248,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Garrafa térmica leve da Stanley com canudo, do tamanho da bolsa do treino."
      },
      "url": "https://meli.la/1fdWdVH",
      "link": "https://www.mercadolivre.com.br/up/MLBU5872313102?pdp_filters=item_id:MLB7972280258&matt_word=prendinicaio&matt_tool=34589480",
@@ -13977,7 +14285,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O Quencher da Stanley em tamanho menor, 887 ml, mais fácil de carregar."
      },
      "url": "https://meli.la/153GHTg",
      "link": "https://www.mercadolivre.com.br/p/MLB56989521?pdp_filters=item_id:MLB5550011585&matt_word=prendinicaio&matt_tool=34589480",
@@ -14013,7 +14322,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "O Apple Watch de entrada, com GPS e caixa de 40 mm. Para quem já usa iPhone."
      },
      "url": "https://meli.la/29nou95",
      "link": "https://www.mercadolivre.com.br/p/MLB1077865930?pdp_filters=item_id:MLB7619706804&matt_word=prendinicaio&matt_tool=34589480",
@@ -14049,7 +14359,8 @@
       "por_que": "Relógio de corrida com loja oficial no ML.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Relógio de corrida da Garmin com monitor cardíaco e loja oficial no ML."
      },
      "url": "https://meli.la/223AKpL",
      "link": "https://www.mercadolivre.com.br/p/MLB35275350?pdp_filters=item_id:MLB5568198779&matt_word=prendinicaio&matt_tool=34589480",
@@ -14085,7 +14396,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Relógio da Samsung de 40 mm, para quem usa celular Android."
      },
      "url": "https://meli.la/1B5ePdc",
      "link": "https://www.mercadolivre.com.br/p/MLB75829849?pdp_filters=item_id:MLB5000381299&matt_word=prendinicaio&matt_tool=34589480",
@@ -14121,7 +14433,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Os AirPods 4 da Apple, que conectam direto com o iPhone."
      },
      "url": "https://meli.la/1KKTRhz",
      "link": "https://www.mercadolivre.com.br/p/MLB1040520107?pdp_filters=item_id:MLB3847786481&matt_word=prendinicaio&matt_tool=34589480",
@@ -14157,7 +14470,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Fone sem fio da Huawei com cancelamento de ruído, para treinar sem ouvir a academia."
      },
      "url": "https://meli.la/2tNBwJZ",
      "link": "https://www.mercadolivre.com.br/p/MLB64531693?pdp_filters=item_id:MLB7482224842&matt_word=prendinicaio&matt_tool=34589480",
@@ -14193,7 +14507,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Fone sem fio da Samsung com cancelamento de ruído, com preço de linha de entrada."
      },
      "url": "https://meli.la/2MvisPS",
      "link": "https://www.mercadolivre.com.br/p/MLB57497806?pdp_filters=item_id:MLB6556599960&matt_word=prendinicaio&matt_tool=34589480",
@@ -14229,7 +14544,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Mixer portátil sem fio da Black+Decker para bater o whey ou o matcha sem tirar o liquidificador do armário."
      },
      "url": "https://meli.la/1tW9nR6",
      "link": "https://www.mercadolivre.com.br/p/MLB19589318?pdp_filters=item_id:MLB7568397890&matt_word=prendinicaio&matt_tool=34589480",
@@ -14265,7 +14581,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Liquidificador da Oster com duas jarras que viram copo, para levar o shake."
      },
      "url": "https://meli.la/1KDmPxN",
      "link": "https://www.mercadolivre.com.br/p/MLB45544685?pdp_filters=item_id:MLB4238056919&matt_word=prendinicaio&matt_tool=34589480",
@@ -14301,7 +14618,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Mixer de bebidas da Wolff com suporte, para espumar o café e o matcha."
      },
      "url": "https://meli.la/18yS9ym",
      "link": "https://www.mercadolivre.com.br/up/MLBU4408162144?pdp_filters=item_id:MLB4932071533&matt_word=prendinicaio&matt_tool=34589480",
@@ -14336,7 +14654,8 @@
       "por_que": "Marca esportiva nacional para o kit do pilates em casa.",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Tapete de yoga da Acte Sports, com alça para carregar até o estúdio ou o parque."
      },
      "url": "https://meli.la/2T2c64z",
      "link": "https://www.mercadolivre.com.br/p/MLB31920752?pdp_filters=item_id:MLB4657681192&matt_word=prendinicaio&matt_tool=34589480",
@@ -14371,7 +14690,8 @@
       "por_que": "",
       "testado": "",
       "notas": {},
-      "checou": []
+      "checou": [],
+      "resumo": "Mini band rosa da Acte Sports para o pilates em casa e o aquecimento antes da corrida."
      },
      "url": "https://meli.la/1Vxvt68",
      "link": "https://www.mercadolivre.com.br/p/MLB61616057?pdp_filters=item_id:MLB5400441951&matt_word=prendinicaio&matt_tool=34589480",

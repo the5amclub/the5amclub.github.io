@@ -59,22 +59,16 @@ def run(browser, base, nome, viewport, mobile):
     links_loja = page.evaluate("""() => [...document.querySelectorAll('a.buy, a.art-link, a.title-link')].filter(a => !/^https:\\/\\/(meli\\.la|s\\.shopee\\.com\\.br|shopee\\.com\\.br|(www\\.|produto\\.)?mercadolivre\\.com\\.br)\\//.test(a.href) || a.target !== '_blank' || !a.rel.includes('sponsored')).map(a => a.href)""")
     check(not links_loja, f"todo botão/foto/nome leva à loja em nova aba com rel=sponsored {links_loja[:3]}")
 
-    # filtros de categoria
-    shelf = page.locator("section.shelf").first
-    chips = shelf.locator(".chip")
-    if chips.count() > 1:
-        chips.nth(1).click()
-        f = chips.nth(1).get_attribute("data-filter")
-        visiveis = shelf.locator(".card:visible")
-        ok = all(visiveis.nth(i).get_attribute("data-f") == f for i in range(visiveis.count()))
-        check(ok, f"filtro '{f}' mostra só os produtos daquele filtro")
-        chips.nth(0).click()
+    # home enxuta: no máximo 4 cards por categoria e link para a página da categoria
+    por_prateleira = page.evaluate("() => [...document.querySelectorAll('section.shelf')].map(s => s.querySelectorAll('.card').length)")
+    check(max(por_prateleira) <= 4, f"home mostra até 4 produtos por categoria {por_prateleira}")
+    check(page.locator("section.shelf a.see-all").count() > 0, "prateleira tem link 'ver todos' para a página da categoria")
 
-    # compre pela sua manhã
+    # compre pela sua rotina
     tcs = page.locator("#times .tc")
     if tcs.count() > 1:
         tcs.nth(1).click()
-        check(tcs.nth(1).get_attribute("aria-pressed") == "true", "trocar o horário da manhã funciona")
+        check(tcs.nth(1).get_attribute("aria-pressed") == "true", "trocar o momento da rotina funciona")
 
     # ficha do clube
     page.locator("section.shelf .seal").first.click()
@@ -96,6 +90,30 @@ def run(browser, base, nome, viewport, mobile):
     page.wait_for_selector("dialog#ficha[open]", timeout=5000)
     check(True, "link compartilhado de ficha abre a ficha direto")
     page.keyboard.press("Escape")
+
+    # página da categoria: subcategoria, ordenação e carregamento aos poucos
+    page.goto(base + "categoria.html?c=skin", wait_until="networkidle")
+    page.wait_for_selector("#lista .card", timeout=10000)
+    total = page.evaluate("() => +(document.getElementById('listaInfo').textContent.match(/\\d+/)||[0])[0]")
+    iniciais = page.locator("#lista .card").count()
+    check(0 < iniciais <= 12, f"categoria abre com até 12 produtos ({iniciais} de {total})")
+    if total > iniciais:
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        page.wait_for_timeout(600)
+        check(page.locator("#lista .card").count() > iniciais, "rolar até o fim carrega mais produtos")
+    chips = page.locator("#subs .chip")
+    if chips.count() > 1:
+        chips.nth(1).click()
+        f = chips.nth(1).get_attribute("data-filter")
+        cards = page.locator("#lista .card")
+        ok = all(cards.nth(i).get_attribute("data-f") == f for i in range(cards.count()))
+        check(ok and cards.count() > 0, f"filtro '{f}' mostra só os produtos daquele tipo")
+    page.select_option("#ordem", "menor")
+    page.wait_for_timeout(200)
+    precos = page.evaluate("""() => [...document.querySelectorAll('#lista .card .now')].map(e => +e.textContent.replace(/[^\\d,]/g,'').replace(',','.'))""")
+    check(precos == sorted(precos), "ordenar por menor preço funciona")
+    page.goto(base + "categoria.html?c=nao-existe", wait_until="networkidle")
+    check(page.url.rstrip("/").endswith(base.rstrip("/")) or page.url == base, "categoria que não existe volta para a home")
 
     if OUT:
         page.goto(base, wait_until="networkidle")
