@@ -5981,7 +5981,10 @@
     "Leggings e shorts",
     "Tops",
     "Meias",
-    "Tênis"
+    "Tênis",
+    "Macaquinhos",
+    "Calcinhas",
+    "Acessórios de treino"
    ],
    "items": [
     {
@@ -6579,6 +6582,992 @@
      "comissao": 16,
      "opcoes": "cores",
      "lowest_30d": false
+    },
+    {
+     "n": "Calça legging Max esportiva Lupo",
+     "marca": "Lupo",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "Sem costura com preço amigo.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2DVWDvB",
+     "link": "https://produto.mercadolivre.com.br/MLB-4480497305-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "920064-MLB107451548095_022026",
+     "price": 132.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 132.9
+      }
+     ],
+     "ref_high": 133,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Top Lupo Sport Max sem bojo alta sustentação",
+     "marca": "Lupo",
+     "s": "Treino",
+     "f": "Tops",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Uy3Cxm",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4036554864?pdp_filters=item_id:MLB6864662842&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "692143-MLB111408409862_052026",
+     "price": 125.4,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 125.4
+      }
+     ],
+     "ref_high": 126,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Macaquinho Lupo Max LSport sem costura",
+     "marca": "Lupo",
+     "s": "Treino",
+     "f": "Macaquinhos",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1dYZTdE",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4708571142?pdp_filters=item_id:MLB5046943429&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "619007-MLB116028906309_082026",
+     "price": 157.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 157.0
+      }
+     ],
+     "ref_high": 157,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Calcinha básica sem costura Loba Lupo",
+     "marca": "Lupo",
+     "s": "Treino",
+     "f": "Calcinhas",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "Cobre a calcinha sem costura.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2JLF7WE",
+     "link": "https://produto.mercadolivre.com.br/MLB-4231486895-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "918959-MLB118982200496_112026",
+     "price": 37.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 37.9
+      }
+     ],
+     "ref_high": 38,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Top Live! Icon Neo",
+     "marca": "Live!",
+     "s": "Treino",
+     "f": "Tops",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "A marca brasileira mais próxima da estética Alo.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2YfknQZ",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5782065979?pdp_filters=item_id:MLB7952620440&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "885781-MLB121751863625_112026",
+     "price": 179.93,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 179.93
+      }
+     ],
+     "ref_high": 180,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Legging Live! Icon Sense Pro",
+     "marca": "Live!",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1osbJQE",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5782062597?pdp_filters=item_id:MLB7991199648&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "710001-MLB119747161120_112026",
+     "price": 179.93,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 179.93
+      }
+     ],
+     "ref_high": 180,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Shorts de treino feminino Live! Fit",
+     "marca": "Live!",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2GRsjRw",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5782066973?pdp_filters=item_id:MLB7991167202&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "951321-MLB121751315093_112026",
+     "price": 179.93,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 179.93
+      }
+     ],
+     "ref_high": 180,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Macaquinho shorts Live!",
+     "marca": "Live!",
+     "s": "Treino",
+     "f": "Macaquinhos",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1WfZBp1",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5976160022?pdp_filters=item_id:MLB5582267897&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "824886-MLB120240206714_112026",
+     "price": 235.94,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 235.94
+      }
+     ],
+     "ref_high": 236,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Legging esportiva com proteção UV 50+ Hering Sports",
+     "marca": "Hering",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1GS9MgA",
+     "link": "https://produto.mercadolivre.com.br/MLB-3578788281-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "911928-MLB106670775647_022026",
+     "price": 103.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 103.99
+      }
+     ],
+     "ref_high": 104,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Top esportivo proteção UV 50+ Hering Sports",
+     "marca": "Hering",
+     "s": "Treino",
+     "f": "Tops",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1RgKkvP",
+     "link": "https://produto.mercadolivre.com.br/MLB-5157006562-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "876009-MLB115600096903_082026",
+     "price": 94.39,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 94.39
+      }
+     ],
+     "ref_high": 95,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Legging feminina canelada sem costura Hering",
+     "marca": "Hering",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/17srC4P",
+     "link": "https://produto.mercadolivre.com.br/MLB-5588042744-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "674718-MLB115381933801_072026",
+     "price": 146.63,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 146.63
+      }
+     ],
+     "ref_high": 147,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Conjunto fitness Softblack top e short Arm",
+     "marca": "Arm Fitness",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "Moda fitness com loja oficial no ML.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1kwKHae",
+     "link": "https://produto.mercadolivre.com.br/MLB-5735150006-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "836760-MLB93172218811_092025",
+     "price": 88.36,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 88.36
+      }
+     ],
+     "ref_high": 89,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Macaquinho fitness feminino poliamida Arm",
+     "marca": "Arm Fitness",
+     "s": "Treino",
+     "f": "Macaquinhos",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Dy61Mr",
+     "link": "https://produto.mercadolivre.com.br/MLB-4202927591-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "934163-MLB91905039422_092025",
+     "price": 169.11,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 169.11
+      }
+     ],
+     "ref_high": 170,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Legging de academia com bolso lateral Arm Fitness",
+     "marca": "Arm Fitness",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1xKb8tZ",
+     "link": "https://produto.mercadolivre.com.br/MLB-4222212825-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "849708-MLB118456073581_092026",
+     "price": 84.51,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 84.51
+      }
+     ],
+     "ref_high": 85,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Legging Alto Giro Eterna cós de sustentação",
+     "marca": "Alto Giro",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "Cores fora do preto.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1BXGdR9",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4204710152?pdp_filters=item_id:MLB4837050627&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "810288-MLB112812818710_072026",
+     "price": 289.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 289.9
+      }
+     ],
+     "ref_high": 290,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Top Authen Essential Run Stamina nadador",
+     "marca": "Authen",
+     "s": "Treino",
+     "f": "Tops",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1UXF7u1",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5922621408?pdp_filters=item_id:MLB5560788747&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "826096-MLB119821613408_112026",
+     "price": 152.91,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 152.91
+      }
+     ],
+     "ref_high": 153,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Viseira esportiva para corrida Authen",
+     "marca": "Authen",
+     "s": "Treino",
+     "f": "Acessórios de treino",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2443phb",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3857670457?pdp_filters=item_id:MLB4558365119&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "703940-MLB114409947103_072026",
+     "price": 106.51,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 106.51
+      }
+     ],
+     "ref_high": 107,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Calcinha cintura alta Hope sem costura microfibra",
+     "marca": "Hope",
+     "s": "Treino",
+     "f": "Calcinhas",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/21bBj77",
+     "link": "https://produto.mercadolivre.com.br/MLB-5336145844-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "621785-MLB120087717157_102026",
+     "price": 33.25,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 33.25
+      }
+     ],
+     "ref_high": 34,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Top Hope sem costura sem bojo microfibra",
+     "marca": "Hope",
+     "s": "Treino",
+     "f": "Tops",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/25pRuwQ",
+     "link": "https://produto.mercadolivre.com.br/MLB-5229305676-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "714663-MLB85379073837_052025",
+     "price": 41.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 41.9
+      }
+     ],
+     "ref_high": 42,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Legging Essentials 3-Stripes adidas",
+     "marca": "adidas",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2KkjKZL",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3894331824?pdp_filters=item_id:MLB6589195684&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "985917-MLB113355433954_072026",
+     "price": 179.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 179.99
+      }
+     ],
+     "ref_high": 180,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Top esportivo suporte médio Pocket adidas",
+     "marca": "adidas",
+     "s": "Treino",
+     "f": "Tops",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2UcD7YB",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3950248928?pdp_filters=item_id:MLB6723020832&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "939508-MLB121823181537_112026",
+     "price": 168.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 168.99
+      }
+     ],
+     "ref_high": 169,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Viseira de corrida Aeroready adidas",
+     "marca": "adidas",
+     "s": "Treino",
+     "f": "Acessórios de treino",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1xxdgUE",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4035006608?pdp_filters=item_id:MLB6862657498&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "796660-MLB121717494703_112026",
+     "price": 84.59,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 84.59
+      }
+     ],
+     "ref_high": 85,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Top Nike Swoosh feminino",
+     "marca": "Nike",
+     "s": "Treino",
+     "f": "Tops",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1F9MZmd",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4173924840?pdp_filters=item_id:MLB4818753953&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "859557-MLB112626706808_062026",
+     "price": 169.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 169.99
+      }
+     ],
+     "ref_high": 170,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Legging Nike One feminina",
+     "marca": "Nike",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Em5ViP",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5701913325?pdp_filters=item_id:MLB7911479086&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "782746-MLB118791717022_102026",
+     "price": 209.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 209.99
+      }
+     ],
+     "ref_high": 210,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Tênis Olympikus Corre Grafeno 3 feminino",
+     "marca": "Olympikus",
+     "s": "Treino",
+     "f": "Tênis",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "O tênis de corrida nacional que as run clubs adotaram.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2XDTAbe",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4063993043?pdp_filters=item_id:MLB4753976851&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "711472-MLB111821918196_062026",
+     "price": 542.29,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 542.29
+      }
+     ],
+     "ref_high": 543,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Tênis Olympikus Voa 2 feminino",
+     "marca": "Olympikus",
+     "s": "Treino",
+     "f": "Tênis",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/24G2iqR",
+     "link": "https://produto.mercadolivre.com.br/MLB-5295851558-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "946689-MLB82352886104_022025",
+     "price": 179.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 179.99
+      }
+     ],
+     "ref_high": 180,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
+    },
+    {
+     "n": "Tênis Hoka Clifton 10 feminino",
+     "marca": "Hoka",
+     "s": "Treino",
+     "f": "Tênis",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "Tênis-uniforme das run clubs.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2d2xjZP",
+     "link": "https://produto.mercadolivre.com.br/MLB-4325305221-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "836412-MLB98921316996_112025",
+     "price": 987.57,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 987.57
+      }
+     ],
+     "ref_high": 988,
+     "lowest_30d": false,
+     "opcoes": "cores e tamanhos"
     }
    ]
   },
@@ -6591,6 +7580,7 @@
     "Todos",
     "Proteína",
     "Creatina",
+    "Colágeno e beleza",
     "Café e energia",
     "Vitaminas e minerais"
    ],
@@ -6999,6 +7989,2002 @@
      "n": "Ômega 3",
      "s": "Alta concentração de EPA e DHA",
      "f": "Vitaminas e minerais"
+    },
+    {
+     "n": "Muke Whey Isolado (450g) - Chocolate",
+     "marca": "+Mu",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Proteína com sabor de mercado e loja oficial.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/132tHpp",
+     "link": "https://www.mercadolivre.com.br/up/MLBU1444348357?pdp_filters=item_id:MLB3468443945&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "955693-MLB72106510191_102023",
+     "price": 309.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 309.0
+      }
+     ],
+     "ref_high": 309,
+     "lowest_30d": false
+    },
+    {
+     "n": "Whey Protein +Mu sachê 35g brownie",
+     "marca": "+Mu",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1mueN1C",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5219909052?pdp_filters=item_id:MLB7651346782&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "773238-MLB116262060128_092026",
+     "price": 20.44,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 20.44
+      }
+     ],
+     "ref_high": 21,
+     "lowest_30d": false
+    },
+    {
+     "n": "Creatina Monohidratada +Mu 200g",
+     "marca": "+Mu",
+     "s": "Antes do treino",
+     "f": "Creatina",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1hnDZEX",
+     "link": "https://www.mercadolivre.com.br/p/MLB22384316?pdp_filters=item_id:MLB4110145667&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "873568-MLA99453197486_112025",
+     "price": 75.98,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 75.98
+      }
+     ],
+     "ref_high": 76,
+     "lowest_30d": false
+    },
+    {
+     "n": "Pré-Treino Exquenta Nitrato Laranja e Acerola 450g +Mu",
+     "marca": "+Mu",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/13P6CXC",
+     "link": "https://www.mercadolivre.com.br/p/MLB65450437?pdp_filters=item_id:MLB6258441126&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "632347-MLA106919731103_022026",
+     "price": 107.72,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 107.72
+      }
+     ],
+     "ref_high": 108,
+     "lowest_30d": false
+    },
+    {
+     "n": "Dobro Bt 400 Nitrato 450g Red Berry",
+     "marca": "Dobro",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2o2QVsS",
+     "link": "https://www.mercadolivre.com.br/p/MLB37056470?pdp_filters=item_id:MLB4713896022&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "804743-MLA118781663867_102026",
+     "price": 114.4,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 114.4
+      }
+     ],
+     "ref_high": 115,
+     "lowest_30d": false
+    },
+    {
+     "n": "Carbs Gel Dobro Maracujá 10 unidades",
+     "marca": "Dobro",
+     "s": "Durante o treino",
+     "f": "Café e energia",
+     "momento": "6h00",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/136ABqE",
+     "link": "https://www.mercadolivre.com.br/p/MLB45847900?pdp_filters=item_id:MLB7913082116&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "623567-MLA101432316585_122025",
+     "price": 79.11,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 79.11
+      }
+     ],
+     "ref_high": 80,
+     "lowest_30d": false
+    },
+    {
+     "n": "BT Gel Dobro beterraba com cafeína 10un",
+     "marca": "Dobro",
+     "s": "Durante o treino",
+     "f": "Café e energia",
+     "momento": "6h00",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Tem cafeína: não é para menores de idade nem para gestantes.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2KWPoDq",
+     "link": "https://www.mercadolivre.com.br/p/MLB25731973?pdp_filters=item_id:MLB7913084380&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "653635-MLA117207873714_102026",
+     "price": 63.45,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 63.45
+      }
+     ],
+     "ref_high": 64,
+     "lowest_30d": false
+    },
+    {
+     "n": "Beta-alanina Dobro 150g",
+     "marca": "Dobro",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "A beta-alanina pode dar um formigamento leve na pele, que passa sozinho.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1ikLWQh",
+     "link": "https://www.mercadolivre.com.br/p/MLB44016093?pdp_filters=item_id:MLB3920467107&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "720995-MLA117211319938_102026",
+     "price": 33.44,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 33.44
+      }
+     ],
+     "ref_high": 34,
+     "lowest_30d": false
+    },
+    {
+     "n": "Selvs Collagen Protein Baunilha 500g",
+     "marca": "Selvs",
+     "s": "Depois do treino",
+     "f": "Colágeno e beleza",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2FbK1of",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3538089736?pdp_filters=item_id:MLB5893190486&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "943614-MLB119050539007_102026",
+     "price": 202.5,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 202.5
+      }
+     ],
+     "ref_high": 203,
+     "lowest_30d": false
+    },
+    {
+     "n": "Nitro400 Plant Power Beterraba e Laranja 270g",
+     "marca": "Plant Power",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2iSqaoG",
+     "link": "https://www.mercadolivre.com.br/p/MLB74955281?pdp_filters=item_id:MLB7138666238&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "993740-MLA114113962919_072026",
+     "price": 139.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 139.0
+      }
+     ],
+     "ref_high": 139,
+     "lowest_30d": false
+    },
+    {
+     "n": "Ultracoffee Chocolate Plant Power 220g",
+     "marca": "Plant Power",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Tem cafeína: não é para menores de idade nem para gestantes.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1QjH7u3",
+     "link": "https://www.mercadolivre.com.br/p/MLB36077864?pdp_filters=item_id:MLB7141643142&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "674853-MLA99388379280_112025",
+     "price": 65.55,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 65.55
+      }
+     ],
+     "ref_high": 66,
+     "lowest_30d": false
+    },
+    {
+     "n": "Jungle Endurance Carbo Neutro 10 sachês 40g",
+     "marca": "Jungle (Plant Power)",
+     "s": "Durante o treino",
+     "f": "Café e energia",
+     "momento": "6h00",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/13CSuB2",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5834077473?pdp_filters=item_id:MLB7980275590&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "885071-MLB120098057912_112026",
+     "price": 139.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 139.9
+      }
+     ],
+     "ref_high": 140,
+     "lowest_30d": false
+    },
+    {
+     "n": "Puravida Collagen Pro Beauty Blend 540g",
+     "marca": "Puravida",
+     "s": "Depois do treino",
+     "f": "Colágeno e beleza",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/25xjHsQ",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3754211373?pdp_filters=item_id:MLB6203405694&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "985867-MLB105347688515_012026",
+     "price": 217.42,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 217.42
+      }
+     ],
+     "ref_high": 218,
+     "lowest_30d": false
+    },
+    {
+     "n": "Puravida Blue Calm baunilha e lavanda 175g",
+     "marca": "Puravida",
+     "s": "Noite",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2WYLx56",
+     "link": "https://www.mercadolivre.com.br/p/MLB52717179?pdp_filters=item_id:MLB4234214073&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "786553-MLA99993571377_112025",
+     "price": 96.96,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 96.96
+      }
+     ],
+     "ref_high": 97,
+     "lowest_30d": false
+    },
+    {
+     "n": "Creatina Creapure Puravida 300g",
+     "marca": "Puravida",
+     "s": "Antes do treino",
+     "f": "Creatina",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1VmtMij",
+     "link": "https://www.mercadolivre.com.br/p/MLB19549586?pdp_filters=item_id:MLB5765132868&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "725144-MLA99483177390_112025",
+     "price": 159.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 159.9
+      }
+     ],
+     "ref_high": 160,
+     "lowest_30d": false
+    },
+    {
+     "n": "Vitamina D3 + Synergy Puravida Bio Vit 60 cápsulas",
+     "marca": "Puravida",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2TeuZG5",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5328866099?pdp_filters=item_id:MLB5321367183&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "833855-MLB117337712424_102026",
+     "price": 66.4,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 66.4
+      }
+     ],
+     "ref_high": 67,
+     "lowest_30d": false
+    },
+    {
+     "n": "Coenzima Q10+ 200 mg Puravida, 60 cápsulas",
+     "marca": "Puravida",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2p5KsPK",
+     "link": "https://www.mercadolivre.com.br/p/MLB43666636?pdp_filters=item_id:MLB4234329139&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "805482-MLA113883723409_062026",
+     "price": 99.58,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 99.58
+      }
+     ],
+     "ref_high": 100,
+     "lowest_30d": false
+    },
+    {
+     "n": "Vitamina C Puravida Bio Vit C+ 60 cápsulas",
+     "marca": "Puravida",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1cnRA5D",
+     "link": "https://www.mercadolivre.com.br/p/MLB19590263?pdp_filters=item_id:MLB3952650625&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "689462-MLA95106329839_102025",
+     "price": 47.4,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 47.4
+      }
+     ],
+     "ref_high": 48,
+     "lowest_30d": false
+    },
+    {
+     "n": "Bio Vit B12 Drops Puravida metilcobalamina",
+     "marca": "Puravida",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1X9QE3c",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3316515922?pdp_filters=item_id:MLB4132180355&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "776026-MLB114542687922_082026",
+     "price": 74.95,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 74.95
+      }
+     ],
+     "ref_high": 75,
+     "lowest_30d": false
+    },
+    {
+     "n": "Ômega 3 EPA DHA + Vitamina E Puravida Meg3 60 cápsulas",
+     "marca": "Puravida",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/112xCG1",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3747394490?pdp_filters=item_id:MLB6184378952&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "710120-MLB112861530906_072026",
+     "price": 84.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 84.9
+      }
+     ],
+     "ref_high": 85,
+     "lowest_30d": false
+    },
+    {
+     "n": "Creatina Gummy Suplemind Framboesa 60 gomas",
+     "marca": "SupleMind",
+     "s": "Antes do treino",
+     "f": "Creatina",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/161VRaR",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3464161606?pdp_filters=item_id:MLB5605490446&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "830868-MLB117602040678_102026",
+     "price": 68.39,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 68.39
+      }
+     ],
+     "ref_high": 69,
+     "lowest_30d": false
+    },
+    {
+     "n": "Suplemind Fiber Active 198g",
+     "marca": "SupleMind",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1S6t5wB",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5243431172?pdp_filters=item_id:MLB7665406080&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "609879-MLB117883770357_092026",
+     "price": 71.15,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 71.15
+      }
+     ],
+     "ref_high": 72,
+     "lowest_30d": false
+    },
+    {
+     "n": "Gloryful Collagen Golden Protein sachês",
+     "marca": "Gloryful",
+     "s": "Depois do treino",
+     "f": "Colágeno e beleza",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/33gvsMr",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3906355957?pdp_filters=item_id:MLB4621065749&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "718222-MLB120521850442_112026",
+     "price": 188.91,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 188.91
+      }
+     ],
+     "ref_high": 189,
+     "lowest_30d": false
+    },
+    {
+     "n": "Gloryful Collagen Matcha Protein sachês",
+     "marca": "Gloryful",
+     "s": "Antes do treino",
+     "f": "Colágeno e beleza",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1ZFYLxK",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3895877505?pdp_filters=item_id:MLB4607499993&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "917343-MLB120521839652_112026",
+     "price": 209.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 209.9
+      }
+     ],
+     "ref_high": 210,
+     "lowest_30d": false
+    },
+    {
+     "n": "Hi Gut Gloryful fibra prebiótica gummy",
+     "marca": "Gloryful",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/13AmDnQ",
+     "link": "https://www.mercadolivre.com.br/p/MLB75075352?pdp_filters=item_id:MLB4893883573&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "939826-MLA114751755444_082026",
+     "price": 90.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 90.0
+      }
+     ],
+     "ref_high": 90,
+     "lowest_30d": false
+    },
+    {
+     "n": "Gloryful Ômega-3 TG 30 gomas EPA e DHA",
+     "marca": "Gloryful",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/16AaXfK",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5185137477?pdp_filters=item_id:MLB5245228335&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "920323-MLB120520274212_112026",
+     "price": 129.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 129.9
+      }
+     ],
+     "ref_high": 130,
+     "lowest_30d": false
+    },
+    {
+     "n": "Tasty Whey 3W Gourmet Adaptogen 900g chocolate suíço",
+     "marca": "Adaptogen",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Já está no site.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/29nrW9Y",
+     "link": "https://www.mercadolivre.com.br/p/MLB74102445?pdp_filters=item_id:MLB3994158647&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "685615-MLA113479570731_062026",
+     "price": 224.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 224.0
+      }
+     ],
+     "ref_high": 224,
+     "lowest_30d": false
+    },
+    {
+     "n": "Supercoffee 3.0 380g Baunilha Caffeine Army",
+     "marca": "Caffeine Army",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "O café funcional que substitui o termogênico. Já está no site. Tem cafeína: não é para menores de idade nem para gestantes.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1WVnF5X",
+     "link": "https://www.mercadolivre.com.br/p/MLB73057949?pdp_filters=item_id:MLB5342848358&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "755268-MLA112996604381_062026",
+     "price": 152.83,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 152.83
+      }
+     ],
+     "ref_high": 153,
+     "lowest_30d": false
+    },
+    {
+     "n": "Morning Shot Limão 144g Caffeine Army",
+     "marca": "Caffeine Army",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Shot matinal em pó, bem no ritual das 5h20. Tem cafeína: não é para menores de idade nem para gestantes.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2oA6Zcj",
+     "link": "https://www.mercadolivre.com.br/p/MLB22242326?pdp_filters=item_id:MLB4068485849&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "655882-MLA99962934243_112025",
+     "price": 74.76,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 74.76
+      }
+     ],
+     "ref_high": 75,
+     "lowest_30d": false
+    },
+    {
+     "n": "Koala Sleep Chocolate display 168g Caffeine Army",
+     "marca": "Caffeine Army",
+     "s": "Noite",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2jjfMpq",
+     "link": "https://www.mercadolivre.com.br/p/MLB43453701?pdp_filters=item_id:MLB5399102234&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "823990-MLA99931163215_112025",
+     "price": 84.85,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 84.85
+      }
+     ],
+     "ref_high": 85,
+     "lowest_30d": false
+    },
+    {
+     "n": "Creatina Guday em gomas maçã verde 60 un",
+     "marca": "Guday",
+     "s": "Antes do treino",
+     "f": "Creatina",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Creatina em goma, que tira o medo de 'pó de academia'.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2AcF3ee",
+     "link": "https://www.mercadolivre.com.br/p/MLB68606353?pdp_filters=item_id:MLB5620450041&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "817178-MLA111758484460_062026",
+     "price": 112.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 112.9
+      }
+     ],
+     "ref_high": 113,
+     "lowest_30d": false
+    },
+    {
+     "n": "Melatonina Guday uva roxa 60 gomas",
+     "marca": "Guday",
+     "s": "Noite",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Q8uFZx",
+     "link": "https://www.mercadolivre.com.br/p/MLB50027030?pdp_filters=item_id:MLB5510548567&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "700886-MLA101775424186_122025",
+     "price": 53.38,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 53.38
+      }
+     ],
+     "ref_high": 54,
+     "lowest_30d": false
+    },
+    {
+     "n": "Vinagre de maçã Guday em gomas 60 doses",
+     "marca": "Guday",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2JHVysz",
+     "link": "https://www.mercadolivre.com.br/p/MLB52717540?pdp_filters=item_id:MLB5540930143&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "772798-MLA115066450968_082026",
+     "price": 60.46,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 60.46
+      }
+     ],
+     "ref_high": 61,
+     "lowest_30d": false
+    },
+    {
+     "n": "CoQ10 + Matcha Guday gummies 60 gomas",
+     "marca": "Guday",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/21qJwm4",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4394493854?pdp_filters=item_id:MLB7219826636&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "666497-MLB113641009292_072026",
+     "price": 91.79,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 91.79
+      }
+     ],
+     "ref_high": 92,
+     "lowest_30d": false
+    },
+    {
+     "n": "Hair, Skin & Nails Guday em gummies pitaya, 60 gomas",
+     "marca": "Guday",
+     "s": "Qualquer hora",
+     "f": "Colágeno e beleza",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2oE9RfQ",
+     "link": "https://www.mercadolivre.com.br/p/MLB77048405?pdp_filters=item_id:MLB5205332257&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "847058-MLA114643070444_082026",
+     "price": 93.75,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 93.75
+      }
+     ],
+     "ref_high": 94,
+     "lowest_30d": false
+    },
+    {
+     "n": "Gummy Hair Vitamin morango, pote com 60 gomas",
+     "marca": "Gummy",
+     "s": "Qualquer hora",
+     "f": "Colágeno e beleza",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Vitamina em goma que virou hábito de quem cuida do cabelo.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/33FRzQy",
+     "link": "https://www.mercadolivre.com.br/up/MLBU2981745351?pdp_filters=item_id:MLB3961920067&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "745511-MLB118599846013_102026",
+     "price": 99.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 99.99
+      }
+     ],
+     "ref_high": 100,
+     "lowest_30d": false
+    },
+    {
+     "n": "Whey Protein Isolado Dux Nutrition 900g morango",
+     "marca": "Dux Nutrition",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Marca premium com loja oficial no ML.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1s2b6fH",
+     "link": "https://www.mercadolivre.com.br/p/MLB18512111?pdp_filters=item_id:MLB7107542548&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "856962-MLA115054393462_082026",
+     "price": 343.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 343.0
+      }
+     ],
+     "ref_high": 343,
+     "lowest_30d": false
+    },
+    {
+     "n": "Creatina monohidratada Dux 300g sem sabor",
+     "marca": "Dux Nutrition",
+     "s": "Antes do treino",
+     "f": "Creatina",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/34h1CzS",
+     "link": "https://www.mercadolivre.com.br/p/MLB19698479?pdp_filters=item_id:MLB6879863046&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "646740-MLA121929723333_112026",
+     "price": 43.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 43.9
+      }
+     ],
+     "ref_high": 44,
+     "lowest_30d": false
+    },
+    {
+     "n": "Collagen Advanced Dux 540g",
+     "marca": "Dux Nutrition",
+     "s": "Depois do treino",
+     "f": "Colágeno e beleza",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2QQFKJK",
+     "link": "https://www.mercadolivre.com.br/p/MLB58823318?pdp_filters=item_id:MLB4846139101&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "696198-MLA99993266843_112025",
+     "price": 189.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 189.9
+      }
+     ],
+     "ref_high": 190,
+     "lowest_30d": false
+    },
+    {
+     "n": "Multivitamínico Dux 90 cápsulas",
+     "marca": "Dux Nutrition",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1LjYGcP",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5823101552?pdp_filters=item_id:MLB7946742978&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "628935-MLB120893494147_112026",
+     "price": 63.55,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 63.55
+      }
+     ],
+     "ref_high": 64,
+     "lowest_30d": false
+    },
+    {
+     "n": "Dux Energy Kick sem cafeína 1 kg",
+     "marca": "Dux Nutrition",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2uoY8GV",
+     "link": "https://www.mercadolivre.com.br/p/MLB23182241?pdp_filters=item_id:MLB7108627764&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "843740-MLA116040367607_082026",
+     "price": 92.59,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 92.59
+      }
+     ],
+     "ref_high": 93,
+     "lowest_30d": false
+    },
+    {
+     "n": "Whey Protein Essential Nutrition Red Berry 450g",
+     "marca": "Essential Nutrition",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2WHwSmJ",
+     "link": "https://www.mercadolivre.com.br/p/MLB28806457?pdp_filters=item_id:MLB6153389986&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "668489-MLA99403088562_112025",
+     "price": 337.5,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 337.5
+      }
+     ],
+     "ref_high": 338,
+     "lowest_30d": false
+    },
+    {
+     "n": "Creatina sabor caramelo Super Nutrition 40 un",
+     "marca": "Super Nutrition",
+     "s": "Antes do treino",
+     "f": "Creatina",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1WDaiYz",
+     "link": "https://www.mercadolivre.com.br/p/MLB47202828?pdp_filters=item_id:MLB4007239039&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "771846-MLA113732975618_072026",
+     "price": 119.98,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 119.98
+      }
+     ],
+     "ref_high": 120,
+     "lowest_30d": false
+    },
+    {
+     "n": "Desincoffee Supercafé chocolate branco 220g Super Nutrition",
+     "marca": "Super Nutrition",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Tem cafeína: não é para menores de idade nem para gestantes.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1RZjvCR",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4221096150?pdp_filters=item_id:MLB7094235750&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "652109-MLB114109545693_072026",
+     "price": 98.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 98.9
+      }
+     ],
+     "ref_high": 99,
+     "lowest_30d": false
+    },
+    {
+     "n": "Body Protein Equaliv vanilla 440g",
+     "marca": "Equaliv",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/15HNQvv",
+     "link": "https://www.mercadolivre.com.br/p/MLB24005767?pdp_filters=item_id:MLB4660477191&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "872491-MLA99503723442_112025",
+     "price": 209.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 209.0
+      }
+     ],
+     "ref_high": 209,
+     "lowest_30d": false
+    },
+    {
+     "n": "Colágeno Verisol Type One Equaliv, 30 sachês",
+     "marca": "Equaliv",
+     "s": "Depois do treino",
+     "f": "Colágeno e beleza",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1ShH9F7",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3760671858?pdp_filters=item_id:MLB4445383119&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "923368-MLB105310021670_012026",
+     "price": 112.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 112.0
+      }
+     ],
+     "ref_high": 112,
+     "lowest_30d": false
+    },
+    {
+     "n": "Gut Defense fibras Equaliv, 10 sachês",
+     "marca": "Equaliv",
+     "s": "Qualquer hora",
+     "f": "Vitaminas e minerais",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/26X4hz4",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4286466340?pdp_filters=item_id:MLB4876384211&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "902472-MLB113149077276_072026",
+     "price": 48.83,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 48.83
+      }
+     ],
+     "ref_high": 49,
+     "lowest_30d": false
+    },
+    {
+     "n": "Colágeno Verisol Sanavita frutas amarelas 30 sachês",
+     "marca": "Sanavita",
+     "s": "Depois do treino",
+     "f": "Colágeno e beleza",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Colágeno de referência em farmácia.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1LnL3UN",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4714477945?pdp_filters=item_id:MLB5064564965&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "999444-MLB115100325802_082026",
+     "price": 91.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 91.9
+      }
+     ],
+     "ref_high": 92,
+     "lowest_30d": false
+    },
+    {
+     "n": "Whey Up Protein Sanavita neutro 840g",
+     "marca": "Sanavita",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2vuWNNn",
+     "link": "https://www.mercadolivre.com.br/p/MLB24658346?pdp_filters=item_id:MLB7952784610&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "689379-MLA99559677502_122025",
+     "price": 305.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 305.9
+      }
+     ],
+     "ref_high": 306,
+     "lowest_30d": false
+    },
+    {
+     "n": "Body Up Protein Sanavita frutas 450g",
+     "marca": "Sanavita",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1YjwHE3",
+     "link": "https://www.mercadolivre.com.br/p/MLB64860607?pdp_filters=item_id:MLB7419436348&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "791632-MLA105589962473_012026",
+     "price": 175.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 175.9
+      }
+     ],
+     "ref_high": 176,
+     "lowest_30d": false
+    },
+    {
+     "n": "Whey Protein Gourmet Growth Banana Toffee 800g",
+     "marca": "Growth Supplements",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2C4pBVg",
+     "link": "https://www.mercadolivre.com.br/p/MLB68094752?pdp_filters=item_id:MLB4612715433&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "872215-MLA109632594414_042026",
+     "price": 147.11,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 147.11
+      }
+     ],
+     "ref_high": 148,
+     "lowest_30d": false
+    },
+    {
+     "n": "Whey Protein Isolado Growth 1kg chocolate",
+     "marca": "Growth Supplements",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1i2oeZE",
+     "link": "https://www.mercadolivre.com.br/p/MLB26879184?pdp_filters=item_id:MLB5872215454&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "800306-MLA99153783380_112025",
+     "price": 399.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 399.9
+      }
+     ],
+     "ref_high": 400,
+     "lowest_30d": false
+    },
+    {
+     "n": "Daily Whey Zero Lactose Growth 800g chocolate",
+     "marca": "Growth Supplements",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1F1EKN2",
+     "link": "https://www.mercadolivre.com.br/p/MLB72673464?pdp_filters=item_id:MLB7020302152&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "854942-MLA112698650618_062026",
+     "price": 189.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 189.9
+      }
+     ],
+     "ref_high": 190,
+     "lowest_30d": false
+    },
+    {
+     "n": "Creatina Creapure Growth 250g",
+     "marca": "Growth Supplements",
+     "s": "Antes do treino",
+     "f": "Creatina",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Creatina pura com bom preço e loja oficial.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1RSHVZm",
+     "link": "https://www.mercadolivre.com.br/p/MLB51205377?pdp_filters=item_id:MLB5872163614&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "685533-MLA117659667681_092026",
+     "price": 124.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 124.9
+      }
+     ],
+     "ref_high": 125,
+     "lowest_30d": false
+    },
+    {
+     "n": "Whey Protein Bold cookies & cream 900g",
+     "marca": "Bold",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1ZgahGY",
+     "link": "https://www.mercadolivre.com.br/p/MLB48812123?pdp_filters=item_id:MLB6378239110&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "650074-MLA100047343909_122025",
+     "price": 196.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 196.99
+      }
+     ],
+     "ref_high": 197,
+     "lowest_30d": false
+    },
+    {
+     "n": "Gummies de creatina Briv",
+     "marca": "Briv",
+     "s": "Antes do treino",
+     "f": "Creatina",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2cf6cc9",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5254015889?pdp_filters=item_id:MLB7693800050&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "809241-MLB116637901440_092026",
+     "price": 139.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 139.9
+      }
+     ],
+     "ref_high": 140,
+     "lowest_30d": false
     }
    ]
   },
@@ -7015,7 +10001,1941 @@
     "Bebidas",
     "Eletrólitos"
    ],
-   "items": []
+   "items": [
+    {
+     "n": "Hidrogel Tech Dobro Neutro 10 sachês 40g",
+     "marca": "Dobro",
+     "s": "Durante o treino",
+     "f": "Eletrólitos",
+     "momento": "6h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1WAGGGY",
+     "link": "https://www.mercadolivre.com.br/p/MLB53462270?pdp_filters=item_id:MLB5543034754&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "988472-MLA118785400479_102026",
+     "price": 105.51,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 105.51
+      }
+     ],
+     "ref_high": 106,
+     "lowest_30d": false
+    },
+    {
+     "n": "Hidra Eletrólitos Dobro Limão 10x7g",
+     "marca": "Dobro",
+     "s": "Durante o treino",
+     "f": "Eletrólitos",
+     "momento": "6h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1CrUreJ",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3251107675?pdp_filters=item_id:MLB5452735326&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "872975-MLB118795236759_102026",
+     "price": 37.62,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 37.62
+      }
+     ],
+     "ref_high": 38,
+     "lowest_30d": false
+    },
+    {
+     "n": "Hidra Iso Repositor Eletrolítico 10 tabletes Dobro",
+     "marca": "Dobro",
+     "s": "Durante o treino",
+     "f": "Eletrólitos",
+     "momento": "6h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2EyYCb6",
+     "link": "https://www.mercadolivre.com.br/p/MLB19773396?pdp_filters=item_id:MLB3244937279&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "909665-MLA99925300053_112025",
+     "price": 45.89,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 45.89
+      }
+     ],
+     "ref_high": 46,
+     "lowest_30d": false
+    },
+    {
+     "n": "Jungle Electrolytes em pó Morango e Limão 14 sachês",
+     "marca": "Jungle (Plant Power)",
+     "s": "Durante o treino",
+     "f": "Eletrólitos",
+     "momento": "6h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/322vpUX",
+     "link": "https://www.mercadolivre.com.br/p/MLB51198149?pdp_filters=item_id:MLB5304558039&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "645562-MLA85745391810_062025",
+     "price": 69.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 69.9
+      }
+     ],
+     "ref_high": 70,
+     "lowest_30d": false
+    },
+    {
+     "n": "Isotônico Jungle Morango e Limão garrafa 500 ml",
+     "marca": "Jungle (Plant Power)",
+     "s": "Durante o treino",
+     "f": "Eletrólitos",
+     "momento": "6h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1jMVZWt",
+     "link": "https://www.mercadolivre.com.br/p/MLB18308739?pdp_filters=item_id:MLB4976655009&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "806683-MLA99834163437_112025",
+     "price": 8.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 8.0
+      }
+     ],
+     "ref_high": 8,
+     "lowest_30d": false
+    },
+    {
+     "n": "Jungle Endurance Tangerina 500 ml, pack com 6",
+     "marca": "Jungle (Plant Power)",
+     "s": "Durante o treino",
+     "f": "Bebidas",
+     "momento": "6h00",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1EXCuWz",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4552223299?pdp_filters=item_id:MLB7322098884&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "824095-MLA113294319177_062026",
+     "price": 78.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 78.99
+      }
+     ],
+     "ref_high": 79,
+     "lowest_30d": false
+    },
+    {
+     "n": "Eletrólitos Equaliv Hydraboost laranja e acerola em pó",
+     "marca": "Equaliv",
+     "s": "Durante o treino",
+     "f": "Eletrólitos",
+     "momento": "6h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1u2cXwR",
+     "link": "https://www.mercadolivre.com.br/p/MLB74822368?pdp_filters=item_id:MLB4972294747&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "661883-MLA112818872086_072026",
+     "price": 50.35,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 50.35
+      }
+     ],
+     "ref_high": 51,
+     "lowest_30d": false
+    },
+    {
+     "n": "Barra de proteína com recheio Growth, caixa com 12",
+     "marca": "Growth Supplements",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2JnTwNJ",
+     "link": "https://www.mercadolivre.com.br/p/MLB22639801?pdp_filters=item_id:MLB4106823745&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "998560-MLA99347790750_112025",
+     "price": 102.69,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 102.69
+      }
+     ],
+     "ref_high": 103,
+     "lowest_30d": false
+    },
+    {
+     "n": "Eat Clean Protein Snack azeite e ervas finas 50g",
+     "marca": "Eat Clean",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2aJ8Rpp",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5400162425?pdp_filters=item_id:MLB7771431866&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "688040-MLB118879159202_102026",
+     "price": 9.5,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 9.5
+      }
+     ],
+     "ref_high": 10,
+     "lowest_30d": false
+    },
+    {
+     "n": "Dux Protein Bar 60g, caixa com 12",
+     "marca": "Dux Nutrition",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2xaSkFj",
+     "link": "https://produto.mercadolivre.com.br/MLB-5511714816-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "739190-MLB120725422177_112026",
+     "price": 204.73,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 204.73
+      }
+     ],
+     "ref_high": 205,
+     "lowest_30d": false
+    },
+    {
+     "n": "Whey Protein Shake Dux 250 ml cookies",
+     "marca": "Dux Nutrition",
+     "s": "Depois do treino",
+     "f": "Bebidas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/194azek",
+     "link": "https://www.mercadolivre.com.br/p/MLB78780600?pdp_filters=item_id:MLB7880085150&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "755140-MLA115591818888_092026",
+     "price": 9.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 9.9
+      }
+     ],
+     "ref_high": 10,
+     "lowest_30d": false
+    },
+    {
+     "n": "Bold Bar trufa de chocolate, caixa",
+     "marca": "Bold",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "A barrinha que virou acessório de bolsa.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1EFQYo5",
+     "link": "https://www.mercadolivre.com.br/p/MLB19550212?pdp_filters=item_id:MLB4563787623&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "987995-MLA119112619738_112026",
+     "price": 111.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 111.99
+      }
+     ],
+     "ref_high": 112,
+     "lowest_30d": false
+    },
+    {
+     "n": "Bold Wafer multisabor, caixa com 12",
+     "marca": "Bold",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1qwRUWt",
+     "link": "https://www.mercadolivre.com.br/p/MLB70121692?pdp_filters=item_id:MLB6827582098&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "633245-MLA112068798363_052026",
+     "price": 95.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 95.9
+      }
+     ],
+     "ref_high": 96,
+     "lowest_30d": false
+    },
+    {
+     "n": "Bold Tube trufa de chocolate",
+     "marca": "Bold",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2ENqo2Q",
+     "link": "https://www.mercadolivre.com.br/p/MLB40302216?pdp_filters=item_id:MLB4563788163&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "895463-MLA120084108025_102026",
+     "price": 89.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 89.9
+      }
+     ],
+     "ref_high": 90,
+     "lowest_30d": false
+    },
+    {
+     "n": "Bold Crunch cookies e cream 60g",
+     "marca": "Bold",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2jDf6hs",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5624527778?pdp_filters=item_id:MLB7852884524&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "870131-MLB118210915590_102026",
+     "price": 30.43,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 30.43
+      }
+     ],
+     "ref_high": 31,
+     "lowest_30d": false
+    },
+    {
+     "n": "Zaytas Lascas Parmezaya queijo 80g",
+     "marca": "Zaytas (Zaya)",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1wgc5N2",
+     "link": "https://www.mercadolivre.com.br/p/MLB27231935?pdp_filters=item_id:MLB4196049717&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "683887-MLA99867557493_112025",
+     "price": 14.45,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 14.45
+      }
+     ],
+     "ref_high": 15,
+     "lowest_30d": false
+    },
+    {
+     "n": "Zaytas Lascas Protein gotas de chocolate 80g, kit com 3",
+     "marca": "Zaytas (Zaya)",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2favPst",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5984524922?pdp_filters=item_id:MLB8025679096&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "969063-MLB121967444933_112026",
+     "price": 63.92,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 63.92
+      }
+     ],
+     "ref_high": 64,
+     "lowest_30d": false
+    },
+    {
+     "n": "Nutrata Whey Grego Bar Havanna, caixa com 12",
+     "marca": "Nutrata",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Barrinha nacional com proteína e preço bom.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2zB9Ja8",
+     "link": "https://produto.mercadolivre.com.br/MLB-4327188405-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "667018-MLB99025733108_112025",
+     "price": 74.95,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 74.95
+      }
+     ],
+     "ref_high": 75,
+     "lowest_30d": false
+    },
+    {
+     "n": "Zigfit Protein Nutrata 40g",
+     "marca": "Nutrata",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1VAZDgR",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4519410964?pdp_filters=item_id:MLB4971788017&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "942964-MLB122797166581_112026",
+     "price": 17.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 17.9
+      }
+     ],
+     "ref_high": 18,
+     "lowest_30d": false
+    },
+    {
+     "n": "Liquidz eletrólitos zero açúcar tangerina 14 sachês",
+     "marca": "Liquidz",
+     "s": "Durante o treino",
+     "f": "Eletrólitos",
+     "momento": "6h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Eletrólito para depois do hot yoga.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2wVGXr4",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3865759759?pdp_filters=item_id:MLB6534374940&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "749924-MLB108910176564_032026",
+     "price": 61.12,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 61.12
+      }
+     ],
+     "ref_high": 62,
+     "lowest_30d": false
+    },
+    {
+     "n": "Biscoito proteico recheado avelã Lowy zero açúcar, 10 unidades",
+     "marca": "Lowy",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1khopGT",
+     "link": "https://www.mercadolivre.com.br/p/MLB69007202?pdp_filters=item_id:MLB4654376437&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "689335-MLA111117475909_052026",
+     "price": 156.59,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 156.59
+      }
+     ],
+     "ref_high": 157,
+     "lowest_30d": false
+    },
+    {
+     "n": "Bombom Cups Lowy amendoim, display 504g",
+     "marca": "Lowy",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Zrjsy3",
+     "link": "https://www.mercadolivre.com.br/p/MLB59400190?pdp_filters=item_id:MLB7855105570&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "964321-MLA99359979220_112025",
+     "price": 161.5,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 161.5
+      }
+     ],
+     "ref_high": 162,
+     "lowest_30d": false
+    },
+    {
+     "n": "Chef Whey barra de proteína, display com 12",
+     "marca": "Chef Whey",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2kq4uG9",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5578304568?pdp_filters=item_id:MLB7832822198&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "905746-MLB119654166879_102026",
+     "price": 99.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 99.0
+      }
+     ],
+     "ref_high": 99,
+     "lowest_30d": false
+    },
+    {
+     "n": "Belive Brownie chocolate zero 40g, display com 10",
+     "marca": "Belive",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Doce sem glúten e sem açúcar, com ticket baixo.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1VzrH1V",
+     "link": "https://www.mercadolivre.com.br/p/MLB19977117?pdp_filters=item_id:MLB6233543152&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "737205-MLA99934588745_112025",
+     "price": 63.49,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 63.49
+      }
+     ],
+     "ref_high": 64,
+     "lowest_30d": false
+    },
+    {
+     "n": "Doce de leite zero açúcar Hey Mu 250g",
+     "marca": "Hey Mu",
+     "s": "Qualquer hora",
+     "f": "Pastas",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1u5hvPe",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3976892627?pdp_filters=item_id:MLB6808948336&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "816322-MLB111235761452_052026",
+     "price": 34.6,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 34.6
+      }
+     ],
+     "ref_high": 35,
+     "lowest_30d": false
+    },
+    {
+     "n": "Brigadeiro de colher zero açúcar Hey Mu 250g",
+     "marca": "Hey Mu",
+     "s": "Qualquer hora",
+     "f": "Pastas",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2FvHqwp",
+     "link": "https://www.mercadolivre.com.br/p/MLB2105354789?pdp_filters=item_id:MLB7597625920&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "699138-MLB117284949419_092026",
+     "price": 36.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 36.9
+      }
+     ],
+     "ref_high": 37,
+     "lowest_30d": false
+    },
+    {
+     "n": "Pincbar barra de proteína chocolate, caixa com 12",
+     "marca": "Pincbar",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2Jf7St4",
+     "link": "https://www.mercadolivre.com.br/p/MLB20799976?pdp_filters=item_id:MLB5864312872&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "639537-MLA121478657015_112026",
+     "price": 142.49,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 142.49
+      }
+     ],
+     "ref_high": 143,
+     "lowest_30d": false
+    },
+    {
+     "n": "Pinc Bar Crispy chocolate",
+     "marca": "Pincbar",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1gpmfgy",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5164930629?pdp_filters=item_id:MLB7640104904&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "812754-MLB116175534016_092026",
+     "price": 19.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 19.9
+      }
+     ],
+     "ref_high": 20,
+     "lowest_30d": false
+    },
+    {
+     "n": "Bendu Crispy Wafer proteico cookies'n cream, caixa",
+     "marca": "Bendu",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/178rpff",
+     "link": "https://www.mercadolivre.com.br/p/MLB53129939?pdp_filters=item_id:MLB6783164644&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "703183-MLA99892290263_112025",
+     "price": 102.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 102.0
+      }
+     ],
+     "ref_high": 102,
+     "lowest_30d": false
+    },
+    {
+     "n": "Salty Chips Bendu sour cream 40g",
+     "marca": "Bendu",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2iS4Xkp",
+     "link": "https://www.mercadolivre.com.br/p/MLB2090074697?pdp_filters=item_id:MLB7735218008&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "721291-MLB118933207075_102026",
+     "price": 11.28,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 11.28
+      }
+     ],
+     "ref_high": 12,
+     "lowest_30d": false
+    },
+    {
+     "n": "Bendu Soft Bar chocolate belga, caixa",
+     "marca": "Bendu",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2eSiwFM",
+     "link": "https://www.mercadolivre.com.br/p/MLB43569181?pdp_filters=item_id:MLB5347477805&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "827932-MLA99440637984_112025",
+     "price": 82.97,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 82.97
+      }
+     ],
+     "ref_high": 83,
+     "lowest_30d": false
+    },
+    {
+     "n": "Alfajor proteico Sublime Bendu, caixa com 10",
+     "marca": "Bendu",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/33ddqYQ",
+     "link": "https://www.mercadolivre.com.br/p/MLB69919157?pdp_filters=item_id:MLB4978857255&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "911634-MLA110861615404_052026",
+     "price": 90.86,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 90.86
+      }
+     ],
+     "ref_high": 91,
+     "lowest_30d": false
+    },
+    {
+     "n": "Winstage barra proteica frutas vermelhas 54g, caixa com 12",
+     "marca": "Winstage",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1nApY3W",
+     "link": "https://www.mercadolivre.com.br/p/MLB65825955?pdp_filters=item_id:MLB4482056433&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "812137-MLA107659487333_022026",
+     "price": 144.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 144.9
+      }
+     ],
+     "ref_high": 145,
+     "lowest_30d": false
+    },
+    {
+     "n": "Briv Power Waffle mel 204g",
+     "marca": "Briv",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1pHDDwK",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5676889832?pdp_filters=item_id:MLB5453270169&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "734357-MLB118428753272_102026",
+     "price": 69.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 69.99
+      }
+     ],
+     "ref_high": 70,
+     "lowest_30d": false
+    },
+    {
+     "n": "Briv Protein Bar, display com 12",
+     "marca": "Briv",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2VzXggr",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4413667917?pdp_filters=item_id:MLB4942383749&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "813789-MLB116760295277_082026",
+     "price": 178.8,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 178.8
+      }
+     ],
+     "ref_high": 179,
+     "lowest_30d": false
+    },
+    {
+     "n": "Briv Protein Bites cookies and cream 16x12g",
+     "marca": "Briv",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1bc7tcT",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5254156287?pdp_filters=item_id:MLB7693869310&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "937310-MLB116639020208_092026",
+     "price": 165.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 165.9
+      }
+     ],
+     "ref_high": 166,
+     "lowest_30d": false
+    },
+    {
+     "n": "Briv Protein Square açaí 12x22g",
+     "marca": "Briv",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2FboAiR",
+     "link": "https://www.mercadolivre.com.br/p/MLB2118241154?pdp_filters=item_id:MLB5283775001&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "650135-MLB118152501899_092026",
+     "price": 169.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 169.9
+      }
+     ],
+     "ref_high": 170,
+     "lowest_30d": false
+    },
+    {
+     "n": "Crispy Wise grânulos de whey 400g",
+     "marca": "Wisehealth",
+     "s": "Depois do treino",
+     "f": "Lanches",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1NaxmCU",
+     "link": "https://www.mercadolivre.com.br/up/MLBU2970105559?pdp_filters=item_id:MLB3957199939&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "998062-MLB109801123685_032026",
+     "price": 143.27,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 143.27
+      }
+     ],
+     "ref_high": 144,
+     "lowest_30d": false
+    },
+    {
+     "n": "Wisebar barra de proteína chocolate branco, caixa com 12",
+     "marca": "Wisehealth",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2eaA63d",
+     "link": "https://www.mercadolivre.com.br/p/MLB44334973?pdp_filters=item_id:MLB3923808577&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "903623-MLA99998812135_112025",
+     "price": 124.48,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 124.48
+      }
+     ],
+     "ref_high": 125,
+     "lowest_30d": false
+    },
+    {
+     "n": "Push matcha em pó 30g, 15 doses",
+     "marca": "Push Matcha",
+     "s": "Antes do treino",
+     "f": "Bebidas",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/27jipwf",
+     "link": "https://www.mercadolivre.com.br/p/MLB45702313?pdp_filters=item_id:MLB6985606132&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "937135-MLA99420346110_112025",
+     "price": 119.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 119.9
+      }
+     ],
+     "ref_high": 120,
+     "lowest_30d": false
+    },
+    {
+     "n": "Granola Grano Square Double Cookie feat. Manu Cit 180g",
+     "marca": "Grano Square",
+     "s": "Depois do treino",
+     "f": "Lanches",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Granola com proteína para o iogurte do pós-treino.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2XH8uSN",
+     "link": "https://www.mercadolivre.com.br/p/MLB74741282?pdp_filters=item_id:MLB4832950493&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "876529-MLA112780562020_062026",
+     "price": 49.33,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 49.33
+      }
+     ],
+     "ref_high": 50,
+     "lowest_30d": false
+    },
+    {
+     "n": "Granola zero açúcar premium Grano Square 200g",
+     "marca": "Grano Square",
+     "s": "Depois do treino",
+     "f": "Lanches",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/26wTJYj",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3795566266?pdp_filters=item_id:MLB4474060391&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "629099-MLB122500628669_112026",
+     "price": 50.06,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 50.06
+      }
+     ],
+     "ref_high": 51,
+     "lowest_30d": false
+    },
+    {
+     "n": "Pipoca artesanal Mais Pura doce de leite 100g",
+     "marca": "Mais Pura",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1ne879W",
+     "link": "https://www.mercadolivre.com.br/up/MLBU2907499216?pdp_filters=item_id:MLB5225850626&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "774226-MLB119211293665_102026",
+     "price": 15.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 15.9
+      }
+     ],
+     "ref_high": 16,
+     "lowest_30d": false
+    },
+    {
+     "n": "Pipoca artesanal Mais Pura vinagre e sal 40g",
+     "marca": "Mais Pura",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1gwCQbq",
+     "link": "https://www.mercadolivre.com.br/p/MLB51161748?pdp_filters=item_id:MLB5239479079&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "774542-MLA99834386695_112025",
+     "price": 8.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 8.9
+      }
+     ],
+     "ref_high": 9,
+     "lowest_30d": false
+    },
+    {
+     "n": "Popbites Protein Zero Mais Pura 45g, kit com 3",
+     "marca": "Mais Pura",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/222MCFZ",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4261178357?pdp_filters=item_id:MLB4874426059&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "801436-MLB122461359385_112026",
+     "price": 65.55,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 65.55
+      }
+     ],
+     "ref_high": 66,
+     "lowest_30d": false
+    },
+    {
+     "n": "Pipoca Mais Pura Pro caramelo e flor de sal 50g",
+     "marca": "Mais Pura",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2TxZQtB",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4068203013?pdp_filters=item_id:MLB6937136614&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "776067-MLA113042649395_062026",
+     "price": 10.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 10.99
+      }
+     ],
+     "ref_high": 11,
+     "lowest_30d": false
+    },
+    {
+     "n": "Doctor Wafer Dr. Peanut avelã 25g, caixa com 12",
+     "marca": "Dr. Peanut",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/16tBaaZ",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3637904520?pdp_filters=item_id:MLB5978612454&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "865791-MLB116985368086_102026",
+     "price": 129.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 129.99
+      }
+     ],
+     "ref_high": 130,
+     "lowest_30d": false
+    },
+    {
+     "n": "Pasta de amendoim Dr. Peanut com whey avelã 250g",
+     "marca": "Dr. Peanut",
+     "s": "Qualquer hora",
+     "f": "Pastas",
+     "momento": "dia-todo",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Pasta de amendoim de pote pequeno, com loja oficial.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2p48z3X",
+     "link": "https://www.mercadolivre.com.br/p/MLB52969786?pdp_filters=item_id:MLB5414583942&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "880931-MLB121690062461_112026",
+     "price": 20.89,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 20.89
+      }
+     ],
+     "ref_high": 21,
+     "lowest_30d": false
+    },
+    {
+     "n": "Barrinha Mukebar +Mu chocolate duo 60g",
+     "marca": "+Mu",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2Qo2tQg",
+     "link": "https://www.mercadolivre.com.br/p/MLB2077118335?pdp_filters=item_id:MLB6611409520&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "932567-MLB109508737182_042026",
+     "price": 22.52,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 22.52
+      }
+     ],
+     "ref_high": 23,
+     "lowest_30d": false
+    },
+    {
+     "n": "Barra de proteína Crush Bar +Mu morango 35g, display com 12",
+     "marca": "+Mu",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "dia-todo",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2hQqSzC",
+     "link": "https://www.mercadolivre.com.br/p/MLB51616269?pdp_filters=item_id:MLB5476806682&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "854405-MLA99404472532_112025",
+     "price": 93.2,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 93.2
+      }
+     ],
+     "ref_high": 94,
+     "lowest_30d": false
+    },
+    {
+     "n": "Barra +Mu Choco Wheyfer chocolate 25g",
+     "marca": "+Mu",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1WF3MJE",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4820659016?pdp_filters=item_id:MLB7449100348&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "610787-MLB116385085477_082026",
+     "price": 17.54,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 17.54
+      }
+     ],
+     "ref_high": 18,
+     "lowest_30d": false
+    },
+    {
+     "n": "Choco Wheyfer Max chocolate +Mu 1 kg",
+     "marca": "+Mu",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "dia-todo",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2QHCBAW",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4037599929?pdp_filters=item_id:MLB6895847562&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "979240-MLB112692180583_062026",
+     "price": 259.67,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 259.67
+      }
+     ],
+     "ref_high": 260,
+     "lowest_30d": false
+    },
+    {
+     "n": "Noway suco com 20 g de proteína 300 ml, 6 unidades",
+     "marca": "Noway",
+     "s": "Depois do treino",
+     "f": "Bebidas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2v46tcC",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5983526017?pdp_filters=item_id:MLB5607166113&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "821953-MLB117884907331_092026",
+     "price": 83.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 83.99
+      }
+     ],
+     "ref_high": 84,
+     "lowest_30d": false
+    },
+    {
+     "n": "Jui suco verde funcional em pó tangerina, 30 doses",
+     "marca": "Jui",
+     "s": "Antes do treino",
+     "f": "Bebidas",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2SWuc5y",
+     "link": "https://www.mercadolivre.com.br/p/MLB74438554?pdp_filters=item_id:MLB7990244032&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "723645-MLB122308149343_112026",
+     "price": 179.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 179.0
+      }
+     ],
+     "ref_high": 179,
+     "lowest_30d": false
+    }
+   ]
   },
   {
    "id": "equipamentos-tech",
@@ -8220,6 +13140,508 @@
      "available": true,
      "lowest_30d": false,
      "vendidos": 104
+    },
+    {
+     "n": "Copo Stanley Quencher 2.0 1,18 L Ash",
+     "marca": "Stanley",
+     "s": "Qualquer hora",
+     "f": "Dia a dia",
+     "momento": "dia-todo",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "O copo que já aparece no vídeo dela.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2pFyvVA",
+     "link": "https://www.mercadolivre.com.br/p/MLB47795633?pdp_filters=item_id:MLB5549881083&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "826588-MLA99984629889_112025",
+     "price": 319.51,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 319.51
+      }
+     ],
+     "ref_high": 320,
+     "lowest_30d": false
+    },
+    {
+     "n": "Garrafa térmica Stanley Aerolight Flip Straw 473 ml",
+     "marca": "Stanley",
+     "s": "Qualquer hora",
+     "f": "Dia a dia",
+     "momento": "dia-todo",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1fdWdVH",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5872313102?pdp_filters=item_id:MLB7972280258&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "690318-MLB120631336304_112026",
+     "price": 180.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 180.0
+      }
+     ],
+     "ref_high": 180,
+     "lowest_30d": false
+    },
+    {
+     "n": "Copo Stanley Quencher H2.0 887 ml com tampa e canudo",
+     "marca": "Stanley",
+     "s": "Qualquer hora",
+     "f": "Dia a dia",
+     "momento": "dia-todo",
+     "momento_2": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/153GHTg",
+     "link": "https://www.mercadolivre.com.br/p/MLB56989521?pdp_filters=item_id:MLB5550011585&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "994574-MLA99920836635_112025",
+     "price": 303.05,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 303.05
+      }
+     ],
+     "ref_high": 304,
+     "lowest_30d": false
+    },
+    {
+     "n": "Apple Watch SE 3 GPS 40 mm alumínio meia-noite",
+     "marca": "Apple",
+     "s": "Treino",
+     "f": "Tecnologia",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/29nou95",
+     "link": "https://www.mercadolivre.com.br/p/MLB1077865930?pdp_filters=item_id:MLB7619706804&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "629902-MLA117484564215_092026",
+     "price": 2201.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 2201.0
+      }
+     ],
+     "ref_high": 2201,
+     "lowest_30d": false
+    },
+    {
+     "n": "Relógio Garmin Forerunner 165 com monitor cardíaco",
+     "marca": "Garmin",
+     "s": "Treino",
+     "f": "Tecnologia",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Relógio de corrida com loja oficial no ML.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/223AKpL",
+     "link": "https://www.mercadolivre.com.br/p/MLB35275350?pdp_filters=item_id:MLB5568198779&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "907807-MLA99526816028_122025",
+     "price": 1517.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 1517.0
+      }
+     ],
+     "ref_high": 1517,
+     "lowest_30d": false
+    },
+    {
+     "n": "Samsung Galaxy Watch9 40 mm Bluetooth",
+     "marca": "Samsung",
+     "s": "Treino",
+     "f": "Tecnologia",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1B5ePdc",
+     "link": "https://www.mercadolivre.com.br/p/MLB75829849?pdp_filters=item_id:MLB5000381299&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "824811-MLA115240173893_072026",
+     "price": 1619.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 1619.0
+      }
+     ],
+     "ref_high": 1619,
+     "lowest_30d": false
+    },
+    {
+     "n": "Apple AirPods 4 branco",
+     "marca": "Apple",
+     "s": "Qualquer hora",
+     "f": "Tecnologia",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1KKTRhz",
+     "link": "https://www.mercadolivre.com.br/p/MLB1040520107?pdp_filters=item_id:MLB3847786481&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "962001-MLA99502534316_112025",
+     "price": 1377.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 1377.0
+      }
+     ],
+     "ref_high": 1377,
+     "lowest_30d": false
+    },
+    {
+     "n": "Fone sem fio HUAWEI FreeBuds Pro 5 com cancelamento de ruído",
+     "marca": "Huawei",
+     "s": "Qualquer hora",
+     "f": "Tecnologia",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2tNBwJZ",
+     "link": "https://www.mercadolivre.com.br/p/MLB64531693?pdp_filters=item_id:MLB7482224842&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "990763-MLA108616683409_032026",
+     "price": 900.68,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 900.68
+      }
+     ],
+     "ref_high": 901,
+     "lowest_30d": false
+    },
+    {
+     "n": "Fone Samsung Galaxy Buds3 FE com cancelamento de ruído",
+     "marca": "Samsung",
+     "s": "Qualquer hora",
+     "f": "Tecnologia",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2MvisPS",
+     "link": "https://www.mercadolivre.com.br/p/MLB57497806?pdp_filters=item_id:MLB6556599960&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "654804-MLA99993830221_112025",
+     "price": 599.4,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 599.4
+      }
+     ],
+     "ref_high": 600,
+     "lowest_30d": false
+    },
+    {
+     "n": "Mixer portátil Black+Decker M150 sem fio",
+     "marca": "Black+Decker",
+     "s": "Antes do treino",
+     "f": "Dia a dia",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1tW9nR6",
+     "link": "https://www.mercadolivre.com.br/p/MLB19589318?pdp_filters=item_id:MLB7568397890&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "971389-MLA113251725367_062026",
+     "price": 52.32,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 52.32
+      }
+     ],
+     "ref_high": 53,
+     "lowest_30d": false
+    },
+    {
+     "n": "Blender Power Inox Oster com 2 jarras To Go",
+     "marca": "Oster",
+     "s": "Antes do treino",
+     "f": "Dia a dia",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1KDmPxN",
+     "link": "https://www.mercadolivre.com.br/p/MLB45544685?pdp_filters=item_id:MLB4238056919&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "928377-MLA99989509841_112025",
+     "price": 169.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 169.9
+      }
+     ],
+     "ref_high": 170,
+     "lowest_30d": false
+    },
+    {
+     "n": "Mixer elétrico de bebidas inox com suporte Wolff",
+     "marca": "Wolff",
+     "s": "Antes do treino",
+     "f": "Dia a dia",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/18yS9ym",
+     "link": "https://www.mercadolivre.com.br/up/MLBU4408162144?pdp_filters=item_id:MLB4932071533&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "731870-MLB121122127759_112026",
+     "price": 45.29,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 45.29
+      }
+     ],
+     "ref_high": 46,
+     "lowest_30d": false
+    },
+    {
+     "n": "Tapete de yoga Acte Sports T10 com alça",
+     "marca": "Acte Sports",
+     "s": "Treino",
+     "f": "Treino em casa",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "Marca esportiva nacional para o kit do pilates em casa.",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/2T2c64z",
+     "link": "https://www.mercadolivre.com.br/p/MLB31920752?pdp_filters=item_id:MLB4657681192&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "625485-MLA95734047616_102025",
+     "price": 66.93,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 66.93
+      }
+     ],
+     "ref_high": 67,
+     "lowest_30d": false
+    },
+    {
+     "n": "Mini band Acte Sports T71 rosa",
+     "marca": "Acte Sports",
+     "s": "Treino",
+     "f": "Treino em casa",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": []
+     },
+     "url": "https://meli.la/1Vxvt68",
+     "link": "https://www.mercadolivre.com.br/p/MLB61616057?pdp_filters=item_id:MLB5400441951&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "607209-MLA96568606814_112025",
+     "price": 48.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2026-11-30T19:39:14Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2026-11-30T19:39:14Z",
+       "p": 48.9
+      }
+     ],
+     "ref_high": 49,
+     "lowest_30d": false
     }
    ]
   }
