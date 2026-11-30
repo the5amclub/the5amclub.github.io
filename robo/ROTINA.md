@@ -1,7 +1,10 @@
 # Rotina de preços do The 5am Club
 
-Roda 3 vezes por dia (6h, 12h e 19h, horário de Brasília) como tarefa agendada do Claude,
-usando o Chrome do PC do Caio com a extensão Claude in Chrome, já logado no Mercado Livre e na Shopee.
+Roda 2 vezes por dia, às 8h e às 16h (horário de Brasília), como tarefa agendada do Claude, usando o Chrome do PC do Caio
+com a extensão Claude in Chrome, já logado no Mercado Livre e na Shopee.
+
+Desde 30/11/2026 são só duas rodadas, sem abrir a página de cada produto, para reduzir a coleta automática
+(os termos do programa de afiliados do Mercado Livre, item 3.1 c, proíbem coleta automatizada de informações do site).
 
 ## Passo a passo de cada rodada
 
@@ -66,5 +69,6 @@ Só entra `alt` quando as DUAS lojas são oficiais (no ML o selo "Loja oficial";
 Em cada leitura, gravar também quando aparecer:
 - `vendidos`: o contador do anúncio, em número ("+10 mil vendidos" → 10000, "+1000 vendidos" → 1000).
 - `comissao`: no ML, o "GANHOS X%" / "GANHOS EXTRAS X%" da barra de afiliado no topo da página do produto
-  (só aparece abrindo a página do produto, não no card do perfil); na Shopee, a "Taxa de comissão" do portal de afiliados.
+  (só aparece abrindo a página do produto, não no card do perfil). Não faz parte da rodada diária: atualizar à mão,
+  quando o Caio pedir. O `aplicar` grava `comissao_em` e lista as comissões que mudaram. Na Shopee, a "Taxa de comissão" do portal de afiliados.
 O site usa `vendidos` para escolher os 4 destaques de cada categoria; a matriz interna cruza vendas × preço × comissão.

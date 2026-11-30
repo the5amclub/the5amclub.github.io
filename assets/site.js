@@ -221,32 +221,32 @@ function renderManha(MANHA, CATS){
 }
 
 /* ---------- Categorias: nome, ícone e cor iguais aos da faixa de categorias ---------- */
-// códigos atuais e os novos da planilha (skin, alimentacao, equipamentos-tech), para a migração não quebrar a vitrine
-const CAT_ORDER = ["skincare","skin","corpo-cabelo","moda","suplementos","alimentacao","equipamentos","equipamentos-tech","acessorios"];
+const CAT_ORDER = ["skin","corpo-cabelo","moda","suplementos","alimentacao","equipamentos-tech"];
 const CAT_META = {
-  skincare:{nome:"skincare", cor:"var(--cat-skincare)"},
+  skin:{nome:"skincare", cor:"var(--cat-skin)"},
   "corpo-cabelo":{nome:"corpo e cabelo", cor:"var(--cat-corpo-cabelo)"},
   moda:{nome:"moda fit", cor:"var(--cat-moda)"},
   suplementos:{nome:"suplementos", cor:"var(--cat-suplementos)"},
-  equipamentos:{nome:"equipamentos", cor:"var(--cat-equipamentos)"},
-  acessorios:{nome:"acessórios", cor:"var(--cat-acessorios)", inv:true},
-  skin:{nome:"skincare", cor:"var(--cat-skincare)"},
   alimentacao:{nome:"alimentação", cor:"var(--cat-alimentacao)", inv:true},
-  "equipamentos-tech":{nome:"equipamentos", cor:"var(--cat-equipamentos)"},
+  "equipamentos-tech":{nome:"equipamentos e tech", cor:"var(--cat-equipamentos-tech)"},
 };
+/* endereços antigos das categorias (links compartilhados antes da migração de 30/11/2026) */
+const OLD_CAT = {skincare:"skin", equipamentos:"equipamentos-tech", acessorios:"equipamentos-tech"};
 const catMeta = c => { const m = CAT_META[c.id] || {nome:String(c.title||"").toLowerCase(), cor:"var(--ceu)"}; return {...m, cor: m.inv ? "var(--ceu)" : m.cor}; };
 const catIcon = c => { const m = CAT_META[c.id] || {}; return `<span class="c ${m.inv?"inv":""}" style="background:${m.cor||"var(--ceu)"}"><svg aria-hidden="true"><use href="#${c.icon}"/></svg></span>`; };
 const catUrl = c => `categoria.html?c=${encodeURIComponent(c.id)}`;
 const real = c => c.items.filter(it=>it.url);   // o "em breve" sem link não aparece mais
 const countTxt = n => `${n} ${n===1?"aprovado":"aprovados"} pelo clube`;
 /* nomes das subcategorias na tela (o código no products.json continua o mesmo) */
-const SUB_NOME = {"Feminino":"roupas", "Proteína":"whey e proteína", "Força":"creatina", "Energia":"café e energia", "Saúde":"vitaminas", "Ferramentas":"ritual e ferramentas", "Bancos e racks":"bancos e racks"};
+const SUB_NOME = {"Ritual e ferramentas":"ritual e ferramentas", "Proteína":"whey e proteína"};
 const subNome = f => (SUB_NOME[f] || f).toLowerCase();
 const catHead = (c, tag) => `<div class="cat-head">${catIcon(c)}<div><${tag}>${esc(catMeta(c).nome)}</${tag}><span class="count"><svg width="13" height="13" style="color:var(--sunrise)"><use href="#i-spark"/></svg>${countTxt(real(c).length)}</span></div></div>`;
 
 /* ---------- Home: 4 destaques por categoria; o resto fica na página da categoria ---------- */
 const TOP_N = 4;
 function render(CATS){
+  // categoria sem produto ainda não aparece na faixa de categorias
+  document.querySelectorAll(".rail [data-cat]").forEach(a=>{ const c = CATS.find(x=>x.id===a.dataset.cat); a.hidden = !c || !real(c).length; });
   document.getElementById("shelves").innerHTML = CATS.filter(c=>real(c).length).map(c => {
     const list = real(c);
     return `<section class="shelf" id="${c.id}">
@@ -268,8 +268,9 @@ const SORTS = {
   oficial:    {nome:"loja oficial primeiro", fn:(a,b)=>(!!b.official)-(!!a.official) || score(b)-score(a)},
 };
 function renderCategoria(CATS){
-  const id = new URLSearchParams(location.search).get("c");
+  const pedido = new URLSearchParams(location.search).get("c"), id = OLD_CAT[pedido] || pedido;
   const c = CATS.find(x=>x.id===id);
+  if(c && id!==pedido) history.replaceState(null, "", catUrl(c) + location.hash);
   if(!c){ location.replace("./"); return null; }
   const m = catMeta(c), all = real(c);
   document.title = `${m.nome} · The 5am Club`;
@@ -338,6 +339,28 @@ function setupSearch(CATS, filtrarCategoria){
   if(q0){ input.value = q0; caixa.hidden = false; lupa.setAttribute("aria-expanded", true); run(false); }
 }
 
+/* ---------- Dados estruturados para o Google (Product + Offer) ----------
+   Gerados a partir do products.json, só com o que é verdade: nome, marca, foto, loja e o preço lido pelo robô.
+   Sem nota nem avaliação (o clube não dá nota de uso). Produto sem preço atualizado sai sem oferta. */
+function seoData(CATS){
+  const abs = u => u && !/^https?:/.test(u) ? new URL(u, location.origin + "/").href : u;
+  const list = [];
+  for(const c of CATS) for(const it of c.items){
+    if(!it.url || !photo(it)) continue;
+    const {fresh, best} = priceInfo(it);
+    const prod = {"@type":"Product", name: it.n, image: abs(pics(it)[1]), category: c.title,
+      url: location.origin + "/#ficha-" + it._id, description: resumo(it) || it.n};
+    if(it.marca) prod.brand = {"@type":"Brand", name: it.marca};
+    if(fresh) prod.offers = {"@type":"Offer", price: best.toFixed(2), priceCurrency:"BRL", url: go(it),
+      availability:"https://schema.org/InStock", seller:{"@type":"Organization", name: storeName(it)}};
+    list.push(prod);
+  }
+  const el = document.createElement("script"); el.type = "application/ld+json"; el.id = "ld-produtos";
+  el.textContent = JSON.stringify({"@context":"https://schema.org","@type":"ItemList","name":"Curadoria The 5am Club",
+    itemListElement: list.map((p,i)=>({"@type":"ListItem", position:i+1, item:p}))});
+  document.head.appendChild(el);
+}
+
 fetch("data/products.json", {cache:"no-store"}).then(r=>r.json()).then(d=>{
   if(d.fresh_hours) FRESH_HOURS = d.fresh_hours;
   const CATS = d.categories.slice().sort((a,b)=>{ const i = x => { const k = CAT_ORDER.indexOf(x.id); return k<0 ? 99 : k; }; return i(a)-i(b); });
@@ -358,12 +381,18 @@ fetch("data/products.json", {cache:"no-store"}).then(r=>r.json()).then(d=>{
   } else {
     renderManha(d.manha, CATS);
     render(CATS);
+    seoData(CATS);
     document.getElementById("shelves").removeAttribute("aria-busy");
   }
   setupSearch(CATS, filtrar);
   const h = decodeURIComponent(location.hash);
   if(h.startsWith("#ficha-")) openFicha(h.slice(7), false);
-  else if(h.length>1){ const el = document.getElementById(h.slice(1)); if(el) el.scrollIntoView(); }
+  else if(h.length>1){
+    // link antigo para a prateleira (#skin, #skincare...): abre a página da categoria
+    const alvo = OLD_CAT[h.slice(1)] || h.slice(1), c = CATS.find(x=>x.id===alvo);
+    if(c && !filtrar) location.replace(catUrl(c));
+    else { const el = document.getElementById(alvo); if(el) el.scrollIntoView(); }
+  }
 }).catch(err=>{ console.warn(err); const el = document.getElementById("shelves") || document.getElementById("lista"); el.innerHTML = '<div class="wrap"><p>Não foi possível carregar o catálogo agora. Recarregue a página.</p></div>'; });
 
 /* Configurações do site (data/site.json): contato, WhatsApp e Google Analytics com consentimento. */

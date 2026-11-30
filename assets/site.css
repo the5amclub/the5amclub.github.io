@@ -17,12 +17,11 @@
   --hand:"Caveat", "Segoe Print", cursive;
   --r-xl:30px; --r-lg:22px; --r-md:16px; --r-sm:10px;
   /* cor de cada categoria = cor do momento da rotina em que ela mais aparece */
-  --cat-skincare:var(--rosa);          /* 5h00 · skin */
+  --cat-skin:var(--rosa);              /* 5h00 · skin */
   --cat-suplementos:var(--sunrise);    /* 5h20 · pré-treino */
   --cat-moda:var(--lima);              /* 6h00 · movimento */
-  --cat-equipamentos:var(--lima);      /* 6h00 · movimento */
+  --cat-equipamentos-tech:var(--lima); /* 6h00 · movimento: o grosso é treino em casa */
   --cat-corpo-cabelo:var(--ceu);       /* 7h30 · pós e glow */
-  --cat-acessorios:var(--matcha);      /* o resto do dia: garrafa, relógio, coqueteleira */
   --cat-alimentacao:var(--matcha);     /* o resto do dia: snacks, barrinhas, pastas */
   color-scheme: light;
 }
@@ -83,8 +82,8 @@ h1,h2,h3{font-family:var(--display);font-weight:900;text-wrap:balance;margin:0;l
 .cat:hover .c{transform:translateY(-3px);box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--matcha)}
 .cat small{display:block;color:var(--muted);font-size:11.5px;font-weight:400;margin-top:-4px}
 @media (min-width:861px){.rail{justify-content:space-between;margin:26px 0 0;padding:10px 0 8px}.cat{width:150px}.cat .c{width:96px;height:96px}.cat .c svg{width:48px;height:48px}}
-.bg-skincare{background:var(--cat-skincare)} .bg-suplementos{background:var(--cat-suplementos)} .bg-moda{background:var(--cat-moda)}
-.bg-equipamentos{background:var(--cat-equipamentos)} .bg-corpo-cabelo{background:var(--cat-corpo-cabelo)} .bg-acessorios{background:var(--cat-acessorios)}
+.bg-skin{background:var(--cat-skin)} .bg-suplementos{background:var(--cat-suplementos)} .bg-moda{background:var(--cat-moda)}
+.bg-equipamentos-tech{background:var(--cat-equipamentos-tech)} .bg-corpo-cabelo{background:var(--cat-corpo-cabelo)} .bg-alimentacao{background:var(--cat-alimentacao)}
 
 /* Busca */
 .search{position:relative;margin:0}

@@ -76,7 +76,7 @@ Regras que a Mayara aprovou:
 | Moda fitness | `moda` | Leggings e shorts, Tops, Meias, Tênis |
 | Equipamentos e tecnologia | `equipamentos-tech` | Treino em casa, Tecnologia, Recuperação, Dia a dia |
 
-**Atenção, Caio:** o site no ar ainda usa as categorias antigas (`skincare`, `moda`, `suplementos`, `equipamentos`, `acessorios`). A planilha já usa as novas. A troca precisa ser feita de uma vez no `products.json` e no `manha`, para não quebrar a vitrine.
+Migração feita em 30/11/2026: o site usa os códigos novos. Os endereços antigos (`#skincare`, `#equipamentos`, `#acessorios`) continuam abrindo a categoria certa. Alimentação só aparece no site quando tiver o primeiro produto.
 
 ## 7. Filtro de produto: entra ou não entra
 
@@ -159,7 +159,7 @@ Fonte da verdade da curadoria: a planilha "The 5am Club · curadoria de marcas e
 
 ## 13. Pontos em aberto
 
-- **Migração das categorias** do site para os códigos novos (seção 6).
+- Fotos no padrão do clube: aguardando decisão (ver `fotos/padrao-de-imagens.md`, seção 8).
 
 ## 14. Glossário
 

@@ -17,7 +17,7 @@ Formato de leituras.json (uma entrada por produto lido):
     {"url": "https://s.shopee.com.br/7pv1WfxoBY", "available": false}
   ]
 Campos opcionais: original_price, pix_price, price_note, event, page_url,
-vendidos (número: "+10 mil vendidos" → 10000), comissao (% de ganho do afiliado, ex.: 12),
+vendidos (número: "+10 mil vendidos" → 10000), comissao (% da barra "GANHOS" do ML, quando lida à mão),
 img_ml (id da foto do Mercado Livre, ex.: "658143-MLA117210276732_102026") e img_shopee (id do arquivo da foto na Shopee).
 "price" é o preço à vista que a página mostra em destaque. Produto sem estoque: "available": false.
 """
@@ -28,7 +28,7 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRODUCTS = os.path.join(ROOT, "data", "products.json")
-FRESH_HOURS = 13          # 3 leituras por dia (6h, 12h, 19h): maior intervalo é 19h → 6h = 11 h
+FRESH_HOURS = 22          # 2 leituras por dia (8h e 16h): maior intervalo é 16h → 8h = 16 h, com folga de 6 h
 MAX_DROP = 0.75           # queda maior que 75% de uma vez parece leitura errada: não grava, só avisa
 HISTORY = 120
 MAX_INFLADO = 2.0        # "de" maior que o dobro do preço atual não é mostrado
@@ -70,6 +70,7 @@ def cmd_lista():
     out = [{"n": it["n"] + ("" if o is it else " (outra loja)"), "categoria": c["id"],
             "loja": o.get("store", "Mercado Livre"), "url": o["url"],
             "link_direto": o.get("link"), "page_url": o.get("page_url") or o.get("ml_url"),
+            "comissao_atual": o.get("comissao"),
             "ultimo_preco": o.get("price")} for c, it, o in offers(data)]
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
@@ -89,7 +90,7 @@ def cmd_aplicar(path):
     by_url = {o["url"]: o for _, _, o in offers(data)}
     nomes = {o["url"]: it["n"] + ("" if o is it else " (outra loja)") for _, it, o in offers(data)}
     t = now_iso()
-    ok, esgotados, suspeitos, faltando = 0, 0, [], []
+    ok, esgotados, suspeitos, faltando, comissoes = 0, 0, [], [], []
     print("COMPARATIVO (antes → agora)")
     for r in leituras:
         it = by_url.get(r.get("url"))
@@ -99,9 +100,13 @@ def cmd_aplicar(path):
         nome = nomes[r["url"]]
         if r.get("page_url"):
             it["page_url"] = r["page_url"]
-        for k in ("vendidos", "comissao"):  # dados para a matriz e para os destaques
-            if r.get(k) is not None:
-                it[k] = r[k]
+        if r.get("vendidos") is not None:  # dados para a matriz e para os destaques
+            it["vendidos"] = r["vendidos"]
+        if r.get("comissao") is not None:  # barra GANHOS do ML, lida só quando alguém abrir a página do produto (não faz parte da rodada)
+            antes = it.get("comissao")
+            it["comissao"], it["comissao_em"] = r["comissao"], t
+            if antes is not None and antes != r["comissao"]:
+                comissoes.append(f"{nome}: {antes}% → {r['comissao']}%")
         for k in ("img_ml", "img_shopee"):  # foto principal do anúncio, lida pelo robô
             if r.get(k):
                 it[k] = r[k]
@@ -147,6 +152,10 @@ def cmd_aplicar(path):
     save(data)
     print(f"\nResumo: {ok} atualizados, {esgotados} esgotados, {len(faltando)} sem preço, "
           f"{len(suspeitos)} suspeitos, {len(nao_lidos)} não lidos, de {len(by_url)} produtos")
+    lidas = sum(1 for r in leituras if r.get("comissao") is not None)
+    print(f"Comissão lida em {lidas} anúncios; {len(comissoes)} mudaram")
+    for c in comissoes:
+        print(f"[comissão] {c}")
     for s in suspeitos:
         print(f"[suspeito, não gravado] {s}")
     for n in faltando + nao_lidos:

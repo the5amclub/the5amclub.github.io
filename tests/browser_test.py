@@ -92,7 +92,7 @@ def run(browser, base, nome, viewport, mobile):
     page.keyboard.press("Escape")
 
     # página da categoria: subcategoria, ordenação e carregamento aos poucos
-    page.goto(base + "categoria.html?c=skincare", wait_until="networkidle")
+    page.goto(base + "categoria.html?c=skin", wait_until="networkidle")
     page.wait_for_selector("#lista .card", timeout=10000)
     total = page.evaluate("() => +(document.getElementById('listaInfo').textContent.match(/\\d+/)||[0])[0]")
     iniciais = page.locator("#lista .card").count()
