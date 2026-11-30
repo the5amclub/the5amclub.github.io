@@ -159,7 +159,7 @@ class Links(HTMLParser):
 
 
 def check_pages():
-    for page in ("index.html", "404.html", "privacidade.html", "termos.html"):
+    for page in ("index.html", "categoria.html", "404.html", "privacidade.html", "termos.html"):
         path = os.path.join(ROOT, page)
         if not os.path.isfile(path):
             err(f"falta a página {page}")

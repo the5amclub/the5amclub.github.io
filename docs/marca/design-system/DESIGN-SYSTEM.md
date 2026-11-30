@@ -69,7 +69,7 @@ O site atual já usa os mesmos valores com nomes parecidos (`--matcha`, `--lima`
 | Chip de filtro | `.chip`, `.chip.on` | minúsculas, contorno matcha; ativo fica matcha cheio. |
 | Etiqueta de momento | `.momento[data-m="5h00"]` | cor do momento, texto matcha; "dia-todo" invertido. |
 | Selo de loja | `.loja.ml`, `.loja.shopee`, `.oficial` | cores das lojas; "oficial" só quando for loja oficial de verdade. |
-| Card de produto | `.card` | foto 1:1 em fundo branco, marca em caixa alta pequena, nome, "por que" em Caveat, preço em Fraunces. |
+| Card de produto | `.card` | foto 1:1 em fundo branco (selos de desconto, evento e loja oficial na foto), marca em caixa alta pequena, nome, "ver ficha do clube", loja (ML ou Shopee) logo abaixo, preço em Fraunces. Sem frase em Caveat no card (decisão da Mayara, 30/11). |
 | Desconto | `.desconto` | só quando o preço antigo for real (histórico do robô), nunca preço inflado. |
 | Selo do clube | `selo.svg` | só em produto com status Recomendo. |
 | Moldura em arco | `.arco` | moda; `--foco-y` vem do campo `foco_y`. |
