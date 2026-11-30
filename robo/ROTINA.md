@@ -1,9 +1,9 @@
 # Rotina de preços do The 5am Club
 
-Roda 1 vez por dia, às 8h (horário de Brasília), como tarefa agendada do Claude, usando o Chrome do PC do Caio
+Roda 2 vezes por dia, às 8h e às 16h (horário de Brasília), como tarefa agendada do Claude, usando o Chrome do PC do Caio
 com a extensão Claude in Chrome, já logado no Mercado Livre e na Shopee.
 
-Desde 30/11/2026 é uma rodada só, sem abrir a página de cada produto, para reduzir a coleta automática
+Desde 30/11/2026 são só duas rodadas, sem abrir a página de cada produto, para reduzir a coleta automática
 (os termos do programa de afiliados do Mercado Livre, item 3.1 c, proíbem coleta automatizada de informações do site).
 
 ## Passo a passo de cada rodada

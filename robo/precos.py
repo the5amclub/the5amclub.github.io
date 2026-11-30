@@ -28,7 +28,7 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRODUCTS = os.path.join(ROOT, "data", "products.json")
-FRESH_HOURS = 30          # 1 leitura por dia (8h): o preço vale até a próxima rodada, com folga de 6 h
+FRESH_HOURS = 22          # 2 leituras por dia (8h e 16h): maior intervalo é 16h → 8h = 16 h, com folga de 6 h
 MAX_DROP = 0.75           # queda maior que 75% de uma vez parece leitura errada: não grava, só avisa
 HISTORY = 120
 MAX_INFLADO = 2.0        # "de" maior que o dobro do preço atual não é mostrado
