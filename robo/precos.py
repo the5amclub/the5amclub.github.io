@@ -17,7 +17,7 @@ Formato de leituras.json (uma entrada por produto lido):
     {"url": "https://s.shopee.com.br/7pv1WfxoBY", "available": false}
   ]
 Campos opcionais: original_price, pix_price, price_note, event, page_url,
-vendidos (número: "+10 mil vendidos" → 10000), comissao (% da barra "GANHOS" do ML, lida com robo/ganhos.js em toda rodada),
+vendidos (número: "+10 mil vendidos" → 10000), comissao (% da barra "GANHOS" do ML, quando lida à mão),
 img_ml (id da foto do Mercado Livre, ex.: "658143-MLA117210276732_102026") e img_shopee (id do arquivo da foto na Shopee).
 "price" é o preço à vista que a página mostra em destaque. Produto sem estoque: "available": false.
 """
@@ -28,7 +28,7 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRODUCTS = os.path.join(ROOT, "data", "products.json")
-FRESH_HOURS = 13          # 3 leituras por dia (6h, 12h, 19h): maior intervalo é 19h → 6h = 11 h
+FRESH_HOURS = 30          # 1 leitura por dia (8h): o preço vale até a próxima rodada, com folga de 6 h
 MAX_DROP = 0.75           # queda maior que 75% de uma vez parece leitura errada: não grava, só avisa
 HISTORY = 120
 MAX_INFLADO = 2.0        # "de" maior que o dobro do preço atual não é mostrado
@@ -70,8 +70,6 @@ def cmd_lista():
     out = [{"n": it["n"] + ("" if o is it else " (outra loja)"), "categoria": c["id"],
             "loja": o.get("store", "Mercado Livre"), "url": o["url"],
             "link_direto": o.get("link"), "page_url": o.get("page_url") or o.get("ml_url"),
-            # página do produto onde aparece a barra "GANHOS X%" (só ML): abrir em toda rodada e rodar robo/ganhos.js
-            "ler_ganhos": o.get("link") if o.get("store", "Mercado Livre") == "Mercado Livre" else None,
             "comissao_atual": o.get("comissao"),
             "ultimo_preco": o.get("price")} for c, it, o in offers(data)]
     print(json.dumps(out, ensure_ascii=False, indent=1))
@@ -104,7 +102,7 @@ def cmd_aplicar(path):
             it["page_url"] = r["page_url"]
         if r.get("vendidos") is not None:  # dados para a matriz e para os destaques
             it["vendidos"] = r["vendidos"]
-        if r.get("comissao") is not None:  # barra GANHOS do ML (robo/ganhos.js), lida em toda rodada
+        if r.get("comissao") is not None:  # barra GANHOS do ML, lida só quando alguém abrir a página do produto (não faz parte da rodada)
             antes = it.get("comissao")
             it["comissao"], it["comissao_em"] = r["comissao"], t
             if antes is not None and antes != r["comissao"]:

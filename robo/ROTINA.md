@@ -1,6 +1,7 @@
 # Rotina de preços do The 5am Club
 
-Roda 3 vezes por dia (6h, 12h e 18h, horário de Brasília) como tarefa agendada do Claude,
+Roda 1 vez por dia, às 8h (horário de Brasília). Desde 30/11/2026 é só uma rodada por dia, sem abrir a página de cada produto,
+para não passar do limite dos termos do Mercado Livre (item 3.1 c, que proíbe coleta automatizada de informações do site) como tarefa agendada do Claude,
 usando o Chrome do PC do Caio com a extensão Claude in Chrome, já logado no Mercado Livre e na Shopee.
 
 ## Passo a passo de cada rodada
@@ -18,10 +19,6 @@ usando o Chrome do PC do Caio com a extensão Claude in Chrome, já logado no Me
    - `available`: false se a página disser esgotado, indisponível ou anúncio pausado/finalizado.
    - `page_url`: o endereço final da página do produto (depois do redirecionamento do link de afiliado).
    - Ler a variação certa: se o anúncio tem cores/sabores/tamanhos, conferir o preço da variação que está no nome do produto no site.
-3b. Comissão (desde 30/11/2026, em toda rodada): para cada item da lista com `ler_ganhos`, abrir esse endereço
-   (página do produto no ML) na mesma aba, em lotes de ~10 com `browser_batch` (navigate + javascript), e rodar o
-   conteúdo de `robo/ganhos.js`. Ele devolve `comissao`, `vendidos` e `img_ml`. Juntar na leitura do mesmo `url`.
-   A barra "GANHOS" só aparece na navegação real (não no fetch) e às vezes não aparece: sem barra, não mandar `comissao`.
 4. Gravar tudo em `robo/leituras.json` e rodar `python robo/precos.py aplicar robo/leituras.json`.
 5. Conferir o resumo. Se houver "suspeito", abrir de novo aquele anúncio antes de mexer.
 6. Fazer commit de `data/products.json` com a mensagem "Atualiza preços (navegador)" e push na main.
@@ -70,6 +67,6 @@ Só entra `alt` quando as DUAS lojas são oficiais (no ML o selo "Loja oficial";
 Em cada leitura, gravar também quando aparecer:
 - `vendidos`: o contador do anúncio, em número ("+10 mil vendidos" → 10000, "+1000 vendidos" → 1000).
 - `comissao`: no ML, o "GANHOS X%" / "GANHOS EXTRAS X%" da barra de afiliado no topo da página do produto
-  (só aparece abrindo a página do produto, não no card do perfil): lida em toda rodada pelo passo 3b com `robo/ganhos.js`.
-  O `aplicar` grava `comissao_em` e lista as comissões que mudaram. Na Shopee, a "Taxa de comissão" do portal de afiliados.
+  (só aparece abrindo a página do produto, não no card do perfil). Não faz parte da rodada diária: atualizar à mão,
+  quando o Caio pedir. O `aplicar` grava `comissao_em` e lista as comissões que mudaram. Na Shopee, a "Taxa de comissão" do portal de afiliados.
 O site usa `vendidos` para escolher os 4 destaques de cada categoria; a matriz interna cruza vendas × preço × comissão.
