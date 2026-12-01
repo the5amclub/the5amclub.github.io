@@ -341,7 +341,7 @@ function setupSearch(CATS, filtrarCategoria){
 
 /* ---------- Dados estruturados para o Google (Product + Offer) ----------
    Gerados a partir do products.json, só com o que é verdade: nome, marca, foto, loja e o preço lido pelo robô.
-   Sem nota nem avaliação (o clube não dá nota de uso). Produto sem preço atualizado sai sem oferta. */
+   Sem nota nem avaliação (o clube não dá nota de uso). Produto sem preço atualizado fica de fora. */
 function seoData(CATS){
   const abs = u => u && !/^https?:/.test(u) ? new URL(u, location.origin + "/").href : u;
   const list = [];
@@ -349,10 +349,12 @@ function seoData(CATS){
     // só produto de marca: o Google pede um identificador (marca ou GTIN), e item genérico não tem
     if(!it.url || !photo(it) || !it.marca) continue;
     const {fresh, best} = priceInfo(it);
+    // sem preço atualizado não entra: o Google exige "offers" (o clube não usa nota nem avaliação)
+    if(!fresh) continue;
     const prod = {"@type":"Product", name: it.n, image: abs(pics(it)[1]), category: c.title,
       url: location.origin + "/#ficha-" + it._id, description: resumo(it) || it.n};
     prod.brand = {"@type":"Brand", name: it.marca};
-    if(fresh) prod.offers = {"@type":"Offer", price: best.toFixed(2), priceCurrency:"BRL", url: go(it),
+    prod.offers = {"@type":"Offer", price: best.toFixed(2), priceCurrency:"BRL", url: go(it),
       availability:"https://schema.org/InStock", seller:{"@type":"Organization", name: storeName(it)}};
     list.push(prod);
   }
