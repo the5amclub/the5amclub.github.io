@@ -143,7 +143,8 @@
      "comissao": 20,
      "vendidos": 1000,
      "momento": "dia-todo",
-     "momento_2": null
+     "momento_2": null,
+     "marca": "Creamy"
     },
     {
      "n": "Medicube Deep Vitamin C 55 g",
@@ -236,7 +237,8 @@
       "ref_high": 199
      },
      "momento": "5h00",
-     "momento_2": "dia-todo"
+     "momento_2": "dia-todo",
+     "marca": "Medicube"
     },
     {
      "n": "Sallve firmador pró-colágeno 30 g",
@@ -298,7 +300,8 @@
      "comissao": 20,
      "vendidos": 5,
      "momento": "5h00",
-     "momento_2": "7h30"
+     "momento_2": "7h30",
+     "marca": "Sallve"
     },
     {
      "n": "Sallve bastão antioleosidade 15 g",
@@ -359,7 +362,8 @@
      "comissao": 16,
      "vendidos": 10000,
      "momento": "5h00",
-     "momento_2": "7h30"
+     "momento_2": "7h30",
+     "marca": "Sallve"
     },
     {
      "n": "Kit Principia skincare pele sensível + protetor FPS 60",
@@ -456,7 +460,8 @@
       "ref_high": 99
      },
      "momento": "5h00",
-     "momento_2": "dia-todo"
+     "momento_2": "dia-todo",
+     "marca": "Principia"
     },
     {
      "n": "ISDIN Fusion Water 5 Stars FPS 60 sem cor 50 ml",
@@ -6859,7 +6864,8 @@
       "comissao": 12,
       "lowest_30d": false,
       "ref_high": 96
-     }
+     },
+     "marca": "Lupo"
     },
     {
      "n": "Tênis adidas Adizero Drive RC feminino",
@@ -6950,7 +6956,8 @@
       "comissao": 5,
       "lowest_30d": false,
       "ref_high": 900
-     }
+     },
+     "marca": "adidas"
     },
     {
      "n": "Tênis adidas X_PLR Path feminino",
@@ -7010,7 +7017,8 @@
      "official": true,
      "link": "https://produto.mercadolivre.com.br/MLB-4613868000-_JM?matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 21,
-     "vendidos": 100
+     "vendidos": 100,
+     "marca": "adidas"
     },
     {
      "n": "Top Lupo LSport Seamless Max",
@@ -7067,7 +7075,8 @@
      "lowest_30d": false,
      "link": "https://www.mercadolivre.com.br/up/MLBU4827211709?pdp_filters=item_id:MLB7901850918&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 28,
-     "vendidos": 100
+     "vendidos": 100,
+     "marca": "Lupo"
     },
     {
      "n": "Legging de compressão",
@@ -8475,7 +8484,8 @@
       "comissao": 13,
       "lowest_30d": false,
       "ref_high": 308
-     }
+     },
+     "marca": "Adaptogen"
     },
     {
      "n": "Whey Adaptogen Tasty 3W 912 g · Brigadeiro",
@@ -8535,7 +8545,8 @@
      "official": true,
      "link": "https://www.mercadolivre.com.br/p/MLB53586075?pdp_filters=item_id:MLB4487302227&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 12,
-     "vendidos": 1000
+     "vendidos": 1000,
+     "marca": "Adaptogen"
     },
     {
      "n": "Whey JoyPro Shark Pro 900 g · Brigadeiro",
@@ -8594,7 +8605,8 @@
      "img_ml": "957634-MLA105967054178_022026",
      "link": "https://www.mercadolivre.com.br/p/MLB65263900?pdp_filters=item_id:MLB8041718308&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 12,
-     "vendidos": 1000
+     "vendidos": 1000,
+     "marca": "Shark Pro"
     },
     {
      "n": "Caffeine Army Supercoffee Língua de Gato 220 g",
@@ -8689,7 +8701,8 @@
       "comissao": null,
       "lowest_30d": false,
       "ref_high": 155
-     }
+     },
+     "marca": "Caffeine Army"
     },
     {
      "n": "Kit Creatina Gummy My Fit (2 potes)",
@@ -8749,7 +8762,8 @@
      "official": true,
      "link": "https://www.mercadolivre.com.br/p/MLB78842938?pdp_filters=item_id:MLB7612043898&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 20,
-     "vendidos": 100
+     "vendidos": 100,
+     "marca": "My Fit"
     },
     {
      "n": "Whey isolado 900 g",
@@ -8812,7 +8826,8 @@
      "available": true,
      "lowest_30d": false,
      "comissao": null,
-     "vendidos": 60000
+     "vendidos": 60000,
+     "marca": "Max Titanium"
     },
     {
      "n": "Pré-treino",
@@ -12992,7 +13007,8 @@
       "comissao": null,
       "lowest_30d": false,
       "ref_high": 1899
-     }
+     },
+     "marca": "Kikos"
     },
     {
      "n": "Bola de pilates 65 cm com bomba",
@@ -13171,7 +13187,8 @@
      "img_ml": "847087-MLB116711904753_082026",
      "link": "https://www.mercadolivre.com.br/up/MLBU4676737944?pdp_filters=item_id:MLB7377396722&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 22,
-     "vendidos": 25
+     "vendidos": 25,
+     "marca": "Le Must"
     },
     {
      "n": "Par de halteres Le Must 4 kg · Peach",
@@ -13231,7 +13248,8 @@
      "img_ml": "861582-MLB115302276476_082026",
      "link": "https://www.mercadolivre.com.br/up/MLBU4648731395?pdp_filters=item_id:MLB7377388876&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 22,
-     "vendidos": 25
+     "vendidos": 25,
+     "marca": "Le Must"
     },
     {
      "n": "Pesos de pulso e tornozelo Le Must Duo 2,7 kg · Sereia",
@@ -13291,7 +13309,8 @@
      "img_ml": "806999-MLB116714534403_082026",
      "link": "https://www.mercadolivre.com.br/up/MLBU4648429037?pdp_filters=item_id:MLB7376980244&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 22,
-     "vendidos": 5
+     "vendidos": 5,
+     "marca": "Le Must"
     },
     {
      "n": "Kit Le Must pesos de pulso 1,8 kg + halteres 4 kg · Greige",
@@ -13350,7 +13369,8 @@
      "img_ml": "948719-MLB114586763914_082026",
      "link": "https://www.mercadolivre.com.br/up/MLBU4695250104?pdp_filters=item_id:MLB7385458014&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 16,
-     "vendidos": 0
+     "vendidos": 0,
+     "marca": "Le Must"
     },
     {
      "n": "Kit Le Must Glow: pesos de pulso 2,7 kg + halteres 5 kg · Peach",
@@ -13409,7 +13429,8 @@
      "img_ml": "921530-MLB114590431520_082026",
      "link": "https://www.mercadolivre.com.br/up/MLBU4667883231?pdp_filters=item_id:MLB5039976805&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 16,
-     "vendidos": 1
+     "vendidos": 1,
+     "marca": "Le Must"
     },
     {
      "n": "Tapete de yoga e pilates Le Must PU 5 mm · Dark Grey",
@@ -13468,7 +13489,8 @@
      "img_ml": "887264-MLB116714334375_082026",
      "link": "https://www.mercadolivre.com.br/up/MLBU4681634978?pdp_filters=item_id:MLB5034279093&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 22,
-     "vendidos": 1
+     "vendidos": 1,
+     "marca": "Le Must"
     },
     {
      "n": "Par de halteres rosa 1 kg · peso de mão",
@@ -13664,7 +13686,8 @@
      "img_ml": "656339-MLA120834377561_112026",
      "link": "https://www.mercadolivre.com.br/p/MLB81526862?pdp_filters=item_id:MLB7941027706&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 16,
-     "vendidos": 100
+     "vendidos": 100,
+     "marca": "Zelvi"
     },
     {
      "n": "Coqueteleira de aço inox 900 ml",
@@ -13775,7 +13798,8 @@
      "pix_price": null,
      "lowest_30d": false,
      "comissao": 16,
-     "vendidos": null
+     "vendidos": null,
+     "marca": "Stanley"
     },
     {
      "n": "Kit 3 mini hip bands EX",
@@ -13955,7 +13979,8 @@
      "official": true,
      "link": "https://www.mercadolivre.com.br/p/MLB61397801?matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 9,
-     "vendidos": 10000
+     "vendidos": 10000,
+     "marca": "Xiaomi"
     },
     {
      "n": "Samsung Galaxy Watch8 40 mm LTE",
@@ -14015,7 +14040,8 @@
      "official": true,
      "link": "https://www.mercadolivre.com.br/p/MLB57845943?pdp_filters=item_id:MLB5893788726&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 5,
-     "vendidos": 1000
+     "vendidos": 1000,
+     "marca": "Samsung"
     },
     {
      "n": "Apple Watch Series 11 GPS 42 mm",
@@ -14075,7 +14101,8 @@
      "official": true,
      "link": "https://www.mercadolivre.com.br/p/MLB54112151?pdp_filters=item_id:MLB7345630164&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 24,
-     "vendidos": 1000
+     "vendidos": 1000,
+     "marca": "Apple"
     },
     {
      "n": "Pistola de massagem",
@@ -14141,7 +14168,8 @@
      "lowest_30d": false,
      "link": "https://www.mercadolivre.com.br/up/MLBU4069869536?pdp_filters=item_id:MLB6922133482&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 12,
-     "vendidos": 25
+     "vendidos": 25,
+     "marca": "Xiaomi"
     },
     {
      "n": "Balança de bioimpedância G-Tech 180 kg",
@@ -14197,7 +14225,8 @@
      "event": null,
      "available": true,
      "lowest_30d": true,
-     "vendidos": 104
+     "vendidos": 104,
+     "marca": "G-Tech"
     },
     {
      "n": "Copo Stanley Quencher 2.0 1,18 L Ash",

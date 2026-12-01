@@ -346,11 +346,12 @@ function seoData(CATS){
   const abs = u => u && !/^https?:/.test(u) ? new URL(u, location.origin + "/").href : u;
   const list = [];
   for(const c of CATS) for(const it of c.items){
-    if(!it.url || !photo(it)) continue;
+    // só produto de marca: o Google pede um identificador (marca ou GTIN), e item genérico não tem
+    if(!it.url || !photo(it) || !it.marca) continue;
     const {fresh, best} = priceInfo(it);
     const prod = {"@type":"Product", name: it.n, image: abs(pics(it)[1]), category: c.title,
       url: location.origin + "/#ficha-" + it._id, description: resumo(it) || it.n};
-    if(it.marca) prod.brand = {"@type":"Brand", name: it.marca};
+    prod.brand = {"@type":"Brand", name: it.marca};
     if(fresh) prod.offers = {"@type":"Offer", price: best.toFixed(2), priceCurrency:"BRL", url: go(it),
       availability:"https://schema.org/InStock", seller:{"@type":"Organization", name: storeName(it)}};
     list.push(prod);
