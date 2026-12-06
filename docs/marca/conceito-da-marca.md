@@ -12,7 +12,7 @@ Uma loja de curadoria de wellness feminino com links de afiliado do Mercado Livr
 
 **Slogan:** curadoria para o seu melhor horário.
 **Instagram:** @the5amclub.br
-**Site:** https://the5amclub.github.io/
+**Site:** https://the5amclub.com.br/
 
 A vitrine é organizada pelos momentos do dia, não só por categoria. Ela procura "o que eu uso às 5h antes do pilates" e encontra skincare, café e legging no mesmo lugar.
 
