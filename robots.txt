@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://the5amclub.github.io/sitemap.xml
+Sitemap: https://the5amclub.com.br/sitemap.xml

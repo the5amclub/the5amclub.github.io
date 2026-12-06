@@ -152,8 +152,8 @@ class Links(HTMLParser):
             v = a.get(k)
             if v and not v.startswith(("http", "mailto:", "data:", "#", "${", "tel:")):
                 self.refs.append(v)
-            if v and v.startswith("https://the5amclub.github.io/"):
-                self.refs.append(v.replace("https://the5amclub.github.io/", "") or "index.html")
+            if v and v.startswith("https://the5amclub.com.br/"):
+                self.refs.append(v.replace("https://the5amclub.com.br/", "") or "index.html")
         if tag == "img" and "alt" not in a:
             err(f"imagem sem alt: {a.get('src')}")
 
