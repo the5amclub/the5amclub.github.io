@@ -6,6 +6,11 @@ com a extensão Claude in Chrome, já logado no Mercado Livre e na Shopee.
 Desde 30/11/2026 são só duas rodadas, sem abrir a página de cada produto, para reduzir a coleta automática
 (os termos do programa de afiliados do Mercado Livre, item 3.1 c, proíbem coleta automatizada de informações do site).
 
+**Regra fixa: sempre o mínimo de tokens** (ver `CLAUDE.md`). A rodada econômica abaixo é o único caminho da rotina;
+o passo a passo detalhado mais abaixo só serve para reabrir um item "suspeito" ou um produto novo.
+Para repetir só alguns links (os não lidos, ou links trocados), filtrar a lista do `ler_ml.js` por esses códigos
+e passar ao `montar.py` todos os outros códigos em `#NC=`, para não renovar a data de produto que não foi lido.
+
 ## Rodada econômica (usar esta; gasta bem menos tokens)
 
 O Mercado Livre inteiro é lido por um script só e o resultado vem em texto curto, só com o que mudou.
