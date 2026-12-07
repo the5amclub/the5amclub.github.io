@@ -1488,11 +1488,11 @@
       "checou": [],
       "resumo": "Protetor com filtro mineral e sem fragrância, para pele sensível. Textura fluida que espalha fácil."
      },
-     "url": "https://meli.la/1NT6exT",
-     "link": "https://www.mercadolivre.com.br/up/MLBU6052512356?pdp_filters=item_id:MLB8053745312&matt_word=prendinicaio&matt_tool=34589480",
+     "url": "https://meli.la/2pz9gDo",
+     "link": "https://www.mercadolivre.com.br/up/MLBU6150602817?pdp_filters=item_id:MLB5662651637&matt_word=prendinicaio&matt_tool=34589480",
      "store": "Mercado Livre",
      "official": true,
-     "img_ml": "860871-MLB120609478036_112026",
+     "img_ml": "636228-MLB121464042810_122026",
      "price": 99.98,
      "original_price": null,
      "pix_price": null,
@@ -1501,25 +1501,8 @@
      "available": true,
      "checked_at": "2026-12-01T10:05:50Z",
      "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-29T18:21:52Z",
-       "p": 99.98
-      },
-      {
-       "t": "2026-11-29T21:45:55Z",
-       "p": 99.98
-      },
-      {
-       "t": "2026-11-30T19:46:12Z",
-       "p": 99.98
-      },
-      {
-       "t": "2026-12-01T10:05:50Z",
-       "p": 99.98
-      }
-     ],
-     "ref_high": 100,
+     "seen": [],
+     "ref_high": 0,
      "lowest_30d": false
     },
     {
@@ -16627,11 +16610,11 @@
       "checou": [],
       "resumo": "Pipoca com proteína da Mais Pura, sabor caramelo e flor de sal."
      },
-     "url": "https://meli.la/2TxZQtB",
-     "link": "https://www.mercadolivre.com.br/up/MLBU4068203013?pdp_filters=item_id:MLB6937136614&matt_word=prendinicaio&matt_tool=34589480",
+     "url": "https://meli.la/1wnCCzX",
+     "link": "https://www.mercadolivre.com.br/p/MLB19964368?pdp_filters=item_id:MLB6188640476&matt_word=prendinicaio&matt_tool=34589480",
      "store": "Mercado Livre",
      "official": false,
-     "img_ml": "776067-MLA113042649395_062026",
+     "img_ml": "965042-MLA99904047215_112025",
      "price": 14.99,
      "original_price": null,
      "pix_price": null,
@@ -16640,19 +16623,9 @@
      "available": true,
      "checked_at": "2026-12-01T10:05:50Z",
      "price_source": "navegador",
-     "seen": [
-      {
-       "t": "2026-11-30T19:39:14Z",
-       "p": 10.99
-      },
-      {
-       "t": "2026-12-01T10:05:50Z",
-       "p": 14.99
-      }
-     ],
-     "ref_high": 15,
-     "lowest_30d": false,
-     "vendidos": 100
+     "seen": [],
+     "ref_high": 0,
+     "lowest_30d": false
     },
     {
      "n": "Doctor Wafer Dr. Peanut avelã 25g, caixa com 12",
