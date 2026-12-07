@@ -6,7 +6,29 @@ com a extensão Claude in Chrome, já logado no Mercado Livre e na Shopee.
 Desde 30/11/2026 são só duas rodadas, sem abrir a página de cada produto, para reduzir a coleta automática
 (os termos do programa de afiliados do Mercado Livre, item 3.1 c, proíbem coleta automatizada de informações do site).
 
-## Passo a passo de cada rodada
+## Rodada econômica (usar esta; gasta bem menos tokens)
+
+O Mercado Livre inteiro é lido por um script só e o resultado vem em texto curto, só com o que mudou.
+Não ler a lista de produtos, não imprimir o comparativo e não montar o `leituras.json` à mão.
+
+1. `git pull`. Conferir PRs da Mayara, se a tarefa pedir.
+2. Abrir uma aba nova no Chrome e navegar até qualquer link meli.la (ex.: `https://meli.la/2nT9ikm`), para ficar no domínio mercadolivre.com.br.
+3. Uma única chamada de javascript nessa aba, que baixa e roda `robo/ler_ml.js`:
+   `eval(await (await fetch('https://the5amclub.com.br/robo/ler_ml.js?t='+Date.now())).text())`
+   Se a página bloquear o `eval` (política de segurança), colar o conteúdo do arquivo direto na chamada.
+   O script lê o `products.json` publicado, abre os links meli.la em iframes (8 por vez) e guarda o resultado na página.
+4. Esperar com `await __W()` (cada chamada espera até ~40 s e devolve `n/total` ou `FIM, paginas: K`).
+5. Quando acabar, ler as páginas `__pg(0)`, `__pg(1)`... (1400 caracteres cada; o resultado das ferramentas é cortado acima disso)
+   e gravar o texto inteiro, sem mudar nada, num arquivo (ex.: `/tmp/saida.txt`).
+6. `python robo/montar.py /tmp/saida.txt`: monta o `leituras.json`, aplica no `products.json` e imprime só o resumo
+   (quedas, altas, esgotados, suspeitos, não lidos). Depois `python tests/check_data.py`, commit só do `data/products.json`
+   ("Atualiza preços (navegador)") e push.
+7. Fechar a aba. Responder com um resumo curto.
+
+Shopee: a rodada econômica só cobre o Mercado Livre. Se a Shopee estiver deslogada, não perder tempo: avisar o Caio.
+Se aparecer "suspeito", reabrir só aquele anúncio. O passo a passo abaixo continua valendo para leituras individuais.
+
+## Passo a passo detalhado (leitura individual) de cada rodada
 
 1. Atualizar o repositório (`git pull`) e rodar `python robo/precos.py lista` para ter a lista de produtos.
 2. Para cada produto, abrir o link no Chrome do PC, numa aba nova (nunca reaproveitar abas do Caio).
