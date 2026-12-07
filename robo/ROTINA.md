@@ -14,11 +14,11 @@ Não ler a lista de produtos, não imprimir o comparativo e não montar o `leitu
 1. `git pull`. Conferir PRs da Mayara, se a tarefa pedir.
 2. Abrir uma aba nova no Chrome e navegar até qualquer link meli.la (ex.: `https://meli.la/2nT9ikm`), para ficar no domínio mercadolivre.com.br.
 3. Uma única chamada de javascript nessa aba, que baixa e roda `robo/ler_ml.js`:
-   `eval(await (await fetch('https://the5amclub.com.br/robo/ler_ml.js?t='+Date.now())).text())`
+   `await eval(await (await fetch('https://the5amclub.com.br/robo/ler_ml.js?t='+Date.now())).text())`
    Se a página bloquear o `eval` (política de segurança), colar o conteúdo do arquivo direto na chamada.
    O script lê o `products.json` publicado, abre os links meli.la em iframes (8 por vez) e guarda o resultado na página.
 4. Esperar com `await __W()` (cada chamada espera até ~40 s e devolve `n/total` ou `FIM, paginas: K`).
-5. Quando acabar, ler as páginas `__pg(0)`, `__pg(1)`... (1400 caracteres cada; o resultado das ferramentas é cortado acima disso)
+5. Quando acabar, ler as páginas `__pg(0)`, `__pg(1)`... (900 caracteres cada; o resultado das ferramentas é cortado acima disso)
    e gravar o texto inteiro, sem mudar nada, num arquivo (ex.: `/tmp/saida.txt`).
 6. `python robo/montar.py /tmp/saida.txt`: monta o `leituras.json`, aplica no `products.json` e imprime só o resumo
    (quedas, altas, esgotados, suspeitos, não lidos). Depois `python tests/check_data.py`, commit só do `data/products.json`

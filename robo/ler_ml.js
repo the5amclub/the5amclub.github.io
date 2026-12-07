@@ -18,7 +18,7 @@ const parse=d=>{
  const bt=[...d.querySelectorAll('a,button')].find(e=>/Ir para produto/.test(e.textContent));
  let card=bt;while(card&&!card.querySelector('.andes-money-amount'))card=card.parentElement;
  if(!card)return{nc:1};
- const t=card.innerText.replace(/ , /g,',').replace(/\s+/g,' ');
+ const t=card.innerText.replace(/\s+/g,' ').replace(/ , /g,',');
  const A=[...card.querySelectorAll('.andes-money-amount')].map(e=>{const l=e.getAttribute('aria-label')||'';return{p:l,c:/previous/.test(e.className+' '+(e.parentElement?e.parentElement.className:''))||/^Antes/.test(l)}});
  const pv=A.find(x=>x.c),cu=A.find(x=>!x.c);
  let price=money(cu&&cu.p),orig=pv?money(pv.p):null,pix=null,n=null,v=null,sj=false,fl='';
@@ -49,7 +49,7 @@ const w=async()=>{while(i<L.length){const o=L[i++];let r;try{r=await read(o)}cat
  else if(!same(o,r)||(r.vend!=null&&r.vend!==o.vendidos))out.push(line(o,r));
  window.__done++;await sleep(300)}};
 Promise.all(Array.from({length:8},w)).then(()=>{window.__txt='#N='+L.length+'\n#NC='+nc.join(',')+'\n'+out.join('\n');window.__fin=true});
-window.__pg=k=>window.__txt.slice(k*1400,(k+1)*1400);
-window.__W=async()=>{for(let k=0;k<8&&!window.__fin;k++)await sleep(5000);return window.__fin?'FIM, paginas: '+Math.ceil(window.__txt.length/1400):window.__done+'/'+window.__total};
+window.__pg=k=>window.__txt.slice(k*900,(k+1)*900);
+window.__W=async()=>{for(let k=0;k<8&&!window.__fin;k++)await sleep(5000);return window.__fin?'FIM, paginas: '+Math.ceil(window.__txt.length/900):window.__done+'/'+window.__total};
 return'iniciado '+L.length;
 })()
