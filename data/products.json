@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T15:11:12Z",
+ "updated_at": "2026-12-07T16:33:24Z",
  "manha": [
   {
    "titulo": "skincare antes de tudo",
@@ -1493,16 +1493,21 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "636228-MLB121464042810_122026",
-     "price": 99.98,
+     "price": 99.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "ou 3x de R$ 33,33 sem juros",
+     "price_note": "ou 3x de R$ 33,30 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-01T10:05:50Z",
+     "checked_at": "2026-12-07T16:33:24Z",
      "price_source": "navegador",
-     "seen": [],
-     "ref_high": 0,
+     "seen": [
+      {
+       "t": "2026-12-07T16:33:24Z",
+       "p": 99.9
+      }
+     ],
+     "ref_high": 100,
      "lowest_30d": false
     },
     {
@@ -16615,17 +16620,23 @@
      "store": "Mercado Livre",
      "official": false,
      "img_ml": "965042-MLA99904047215_112025",
-     "price": 14.99,
+     "price": 10.24,
      "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-01T10:05:50Z",
+     "checked_at": "2026-12-07T16:33:24Z",
      "price_source": "navegador",
-     "seen": [],
-     "ref_high": 0,
-     "lowest_30d": false
+     "seen": [
+      {
+       "t": "2026-12-07T16:33:24Z",
+       "p": 10.24
+      }
+     ],
+     "ref_high": 11,
+     "lowest_30d": false,
+     "vendidos": 5000
     },
     {
      "n": "Doctor Wafer Dr. Peanut avelã 25g, caixa com 12",
