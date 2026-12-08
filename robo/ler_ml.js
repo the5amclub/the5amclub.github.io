@@ -6,7 +6,7 @@ let D;for(const h of['the5amclub.com.br','the5amclub.github.io']){try{D=await(aw
 if(!D)return'ERRO: não li o products.json';
 const L=[];for(const c of D.categories)for(const it of c.items){if(!it.url)continue;for(const o of[it,it.alt])if(o&&/meli\.la/.test(o.url||''))L.push(o)}
 const num=s=>+s.replace(/\./g,'').replace(',','.');
-const money=s=>{const m=(s||'').match(/(\d[\d.]*) reais?(?: com (\d+) centavos?)?/);return m?+(m[1].replace(/\./g,'')+'.'+(m[2]||'0').padStart(2,'0')):null};
+const money=s=>{const m=(s||'').match(/(\d[\d.]*) rea(?:is?|les?)(?: co[mn] (\d+) centavos?)?/);return m?+(m[1].replace(/\./g,'')+'.'+(m[2]||'0').padStart(2,'0')):null};
 const r2=x=>x==null?null:Math.round(x*100)/100;
 const eq=(a,b)=>r2(a==null?null:+a)===r2(b);
 const EV={'BLACK FRIDAY':'B','OFERTA DO DIA':'D','OFERTA RELÂMPAGO':'R','CYBER MONDAY':'C'};
