@@ -31,6 +31,7 @@ Não ler a lista de produtos, não imprimir o comparativo e não montar o `leitu
 7. Fechar a aba. Responder com um resumo curto.
 
 Shopee: a rodada econômica só cobre o Mercado Livre. Se a Shopee estiver deslogada, não perder tempo: avisar o Caio.
+Link quebrado sem alternativa válida: marcar o produto com `"em_breve": true` no `products.json` (o card mostra "em breve" e não leva para a loja). Ao trocar o link por um anúncio ativo, apagar o `em_breve`.
 Se aparecer "suspeito", reabrir só aquele anúncio. O passo a passo abaixo continua valendo para leituras individuais.
 
 ## Passo a passo detalhado (leitura individual) de cada rodada

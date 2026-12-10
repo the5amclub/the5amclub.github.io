@@ -39,10 +39,10 @@ function pickOffer(it){
 }
 /* destaques: os mais vendidos de cada categoria; empate decidido pelo ganho por venda */
 const ganhoVenda = it => { const p = isFresh(it) ? bestOf(it) : (it.price||0); return p * (it.comissao||0) / 100; };
-const score = it => it.url ? (it.vendidos||0) * 1e4 + Math.min(ganhoVenda(it), 9999) : -1;
+const score = it => it.url && !it.em_breve ? (it.vendidos||0) * 1e4 + Math.min(ganhoVenda(it), 9999) : -1;
 
 function priceInfo(it){
-  const fresh = !!(it.available!==false && it.price && it.checked_at && (Date.now()-new Date(it.checked_at).getTime()) < FRESH_HOURS*3600e3);
+  const fresh = !!(!it.em_breve && it.available!==false && it.price && it.checked_at && (Date.now()-new Date(it.checked_at).getTime()) < FRESH_HOURS*3600e3);
   const best = fresh ? (it.pix_price || it.price) : null;
   const ref = fresh && it.original_price && it.original_price > best ? it.original_price : null;
   const pct = ref ? Math.round((1-best/ref)*100) : 0;
@@ -56,6 +56,8 @@ const storeBadge = it => `<span class="store ${it.store==="Shopee"?"sh":"ml"}">$
 const shortSpec = s => String(s||"").replace(/\.?\s*Nota\s+\d.*$/i,"").trim() || s;
 /* link que o cliente abre: direto no anúncio quando houver (it.link), senão o link de afiliado (it.url) */
 const go = it => it.link || it.url;
+/* "em breve": o anúncio saiu do ar e ainda não há outro confiável; o card não leva para a loja */
+const outAttrs = (it, rel) => it.em_breve ? `href="#ficha-${it._id}" data-ficha="${it._id}"` : `href="${esc(go(it))}" ${rel}`;
 const localPhoto = it => it.img_clube || it.img;
 const photo = it => localPhoto(it) || (it.img_ml ? `https://http2.mlstatic.com/D_NQ_NP_2X_${it.img_ml}-F.webp` : it.img_shopee ? `https://down-br.img.susercontent.com/file/${it.img_shopee}` : null);
 // versão pequena (360 px) gerada por robo/fotos.py em assets/img/sm/
@@ -95,7 +97,10 @@ function card(it, cat){
   const rel = `target="_blank" rel="nofollow sponsored noopener"`;
   let deal;
   const outRecent = it.available===false && it.checked_at && (Date.now()-new Date(it.checked_at).getTime()) < FRESH_HOURS*3600e3;
-  if(outRecent){
+  if(it.em_breve){
+    chips.length = 0; chips.push(`<span class="tag">em breve</span>`);
+    deal = `<div class="deal"><span class="lbl">em breve</span><span class="seen">A gente está procurando um anúncio confiável deste produto.</span></div>`;
+  } else if(outRecent){
     deal = `<div class="deal"><span class="lbl">indisponível no momento</span>
       <span class="seen">Anúncio pausado ou sem estoque na checagem ${ago(it.checked_at)}. Pode voltar a qualquer hora.</span></div>
       <a class="buy" href="${esc(go(it))}" ${rel}>ver <span class="s-short">na loja</span><span class="s-long">${storeIn(it)}</span> ↗</a>`;
@@ -117,14 +122,14 @@ function card(it, cat){
   }
   return `<article class="card" data-f="${esc(it.f)}">
     <div class="media">
-      <a class="art-link" href="${esc(go(it))}" ${rel} aria-label="Ver ${esc(it.n)} ${storeIn(it)}"><div class="art">${photo(it)?`<img ${imgSet(it, "(min-width:640px) 260px, 50vw")} alt="${esc(it.n)}" loading="lazy" decoding="async" width="720" height="720">`:`<svg aria-hidden="true"><use href="#${cat.icon}"/></svg>`}</div></a>
+      <a class="art-link" ${outAttrs(it, rel)} aria-label="Ver ${esc(it.n)} ${storeIn(it)}"><div class="art">${photo(it)?`<img ${imgSet(it, "(min-width:640px) 260px, 50vw")} alt="${esc(it.n)}" loading="lazy" decoding="async" width="720" height="720">`:`<svg aria-hidden="true"><use href="#${cat.icon}"/></svg>`}</div></a>
       ${chips.length?`<div class="tags">${chips.join("")}</div>`:""}
-      ${it.official?`<span class="official">${ROSETA}loja oficial</span>`:""}
+      ${it.official&&!it.em_breve?`<span class="official">${ROSETA}loja oficial</span>`:""}
       <button class="seal" type="button" data-ficha="${id}" aria-label="Aprovado pelo The 5am Club: ver a ficha de ${esc(it.n)}">${sealSvg()}</button>
     </div>
     <div class="body">
       ${it.marca?`<span class="brand">${esc(it.marca)}</span>`:""}
-      <h3><a class="title-link" href="${esc(go(it))}" ${rel}>${esc(it.n)}</a></h3>
+      <h3><a class="title-link" ${outAttrs(it, rel)}>${esc(it.n)}</a></h3>
       ${it.opcoes?`<p class="opts"><i aria-hidden="true"></i>mais opções: ${esc(it.opcoes)}</p>`:""}
       <button class="open-ficha" type="button" data-ficha="${id}">ver ficha do clube</button>
       <div class="where">${storeBadge(it)}</div>
@@ -175,8 +180,8 @@ function openFicha(id, push=true){
         <div class="badges">${storeBadge(it)}${it.official?`<span class="of">✓ loja oficial</span>`:""}</div>
         ${fresh?`<div class="p"><b>${brl(best)}</b>${ref?`<s>${brl(ref)}</s>`:""}</div>`:""}
       </div>
-      ${fresh?`<div class="note2">Preço atualizado ${ago(it.checked_at)}. Pode mudar na loja.</div>`:`<div class="note2">O preço muda com as promoções: confira o valor de hoje na loja.</div>`}
-      <a class="btn" href="${esc(go(it))}" target="_blank" rel="nofollow sponsored noopener">comprar ${storeIn(it)} ↗</a>
+      ${it.em_breve?"":fresh?`<div class="note2">Preço atualizado ${ago(it.checked_at)}. Pode mudar na loja.</div>`:`<div class="note2">O preço muda com as promoções: confira o valor de hoje na loja.</div>`}
+      ${it.em_breve?`<div class="note2">em breve: a gente está procurando um anúncio confiável deste produto.</div>`:`<a class="btn" href="${esc(go(it))}" target="_blank" rel="nofollow sponsored noopener">comprar ${storeIn(it)} ↗</a>`}
     </div>
   </div>`;
   if(!ficha.open) ficha.showModal();

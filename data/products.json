@@ -7073,7 +7073,8 @@
       }
      ],
      "ref_high": 45,
-     "lowest_30d": true
+     "lowest_30d": true,
+     "em_breve": true
     },
     {
      "n": "Garnier Uniform & Matte Hidratante Facial Antimanchas Vitamina C Toque Seco 85 g",
@@ -16241,7 +16242,8 @@
       }
      ],
      "ref_high": 140,
-     "lowest_30d": false
+     "lowest_30d": false,
+     "em_breve": true
     },
     {
      "n": "Puravida Collagen Pro Beauty Blend 540g",
@@ -26349,7 +26351,8 @@
       }
      ],
      "ref_high": 1377,
-     "lowest_30d": false
+     "lowest_30d": false,
+     "em_breve": true
     },
     {
      "n": "Fone sem fio HUAWEI FreeBuds Pro 5 com cancelamento de ruído",
