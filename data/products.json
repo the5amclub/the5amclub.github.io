@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T11:39:30Z",
+ "updated_at": "2026-12-17T19:10:17Z",
  "manha": [
   {
    "titulo": "skincare antes de tudo",
@@ -98,7 +98,7 @@
      "original_price": 93.99,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -216,6 +216,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 72.24
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 72.24
       }
      ],
      "ref_high": 94,
@@ -249,7 +253,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -366,6 +370,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 143.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 143.9
       }
      ],
@@ -499,7 +507,7 @@
      "original_price": null,
      "price_note": "ou 3x de R$ 46,63 sem juros",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -566,7 +574,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -688,6 +696,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 74.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 74.9
       }
      ],
      "ref_high": 119,
@@ -721,7 +733,7 @@
      "original_price": 137.0,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -842,6 +854,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 98.14
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 98.14
       }
      ],
@@ -977,7 +993,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1079,6 +1095,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 92.79
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 92.79
       }
      ],
      "ref_high": 115,
@@ -1112,7 +1132,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1218,6 +1238,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 78.19
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 78.19
       }
      ],
      "alt": {
@@ -1320,7 +1344,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1426,6 +1450,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 94.18
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 94.18
       }
      ],
      "ref_high": 95,
@@ -1452,13 +1480,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "895027-MLA99444545330_112025",
-     "price": 92.57,
+     "price": 90.94,
      "original_price": null,
      "pix_price": null,
-     "price_note": "ou 3x de R$ 30,86 sem juros",
+     "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1564,6 +1592,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 92.57
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 90.94
       }
      ],
      "ref_high": 115,
@@ -1596,7 +1628,7 @@
      "price_note": "ou 6x de R$ 51,85 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1702,6 +1734,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 311.08
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 311.08
       }
      ],
      "ref_high": 389,
@@ -1735,7 +1771,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1840,6 +1876,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 113.05
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 113.05
       }
      ],
@@ -1873,7 +1913,7 @@
      "price_note": "ou 4x de R$ 29,23 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -1979,6 +2019,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 116.91
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 116.91
       }
      ],
      "ref_high": 130,
@@ -2005,13 +2049,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "882552-MLB121838584695_112026",
-     "price": 104.0,
+     "price": 95.78,
      "original_price": null,
      "pix_price": null,
-     "price_note": "ou 4x de R$ 26,00 sem juros",
+     "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -2113,6 +2157,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 104.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 95.78
       }
      ],
      "ref_high": 104,
@@ -2145,7 +2193,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -2250,6 +2298,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 125.91
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 125.91
       }
      ],
@@ -2392,7 +2444,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -2497,6 +2549,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 88.08
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 88.08
       }
      ],
@@ -2648,7 +2704,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -2729,6 +2785,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 105.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 105.0
       }
      ],
@@ -2851,13 +2911,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "853458-MLA108186292413_032026",
-     "price": 197.45,
+     "price": 109.28,
      "original_price": null,
      "pix_price": null,
-     "price_note": "ou 6x de R$ 32,91 sem juros",
+     "price_note": "ou 4x de R$ 27,32 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -2959,6 +3019,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 197.45
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 109.28
       }
      ],
      "alt": {
@@ -3154,7 +3218,8 @@
      "ref_high": 100,
      "lowest_30d": false,
      "original_price": null,
-     "pix_price": null
+     "pix_price": null,
+     "em_breve": true
     },
     {
      "n": "Ollie Bastão 3 em 1 FPS 95 (blush, batom e sombra)",
@@ -3182,7 +3247,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -3283,6 +3348,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 85.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 85.0
       }
      ],
@@ -3512,7 +3581,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -3617,6 +3686,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 162.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 162.99
       }
      ],
@@ -3744,7 +3817,7 @@
      "price_note": "ou 3x de R$ 99,67 sem juros",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -3822,7 +3895,7 @@
      "price_note": "",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -3858,7 +3931,7 @@
      "price_note": "ou 5x de R$ 34,00 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -3963,6 +4036,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 170.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 170.0
       }
      ],
@@ -4089,7 +4166,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -4195,6 +4272,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 43.3
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 43.3
       }
      ],
      "ref_high": 44,
@@ -4226,7 +4307,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -4308,6 +4389,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 189.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 189.9
       }
      ],
      "ref_high": 223,
@@ -4341,7 +4426,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -4447,6 +4532,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 137.29
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 137.29
       }
      ],
      "ref_high": 200,
@@ -4479,7 +4568,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -4584,6 +4673,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 199.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 199.9
       }
      ],
@@ -4731,7 +4824,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -4837,6 +4930,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 58.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 58.99
       }
      ],
      "alt": {
@@ -4939,7 +5036,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -5044,6 +5141,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 104.49
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 104.49
       }
      ],
@@ -5170,7 +5271,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -5275,6 +5376,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 86.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 86.99
       }
      ],
@@ -5402,7 +5507,7 @@
      "price_note": "",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -5529,7 +5634,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -5634,6 +5739,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 78.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 78.9
       }
      ],
@@ -5761,7 +5870,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -5866,6 +5975,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 56.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 56.99
       }
      ],
@@ -5993,7 +6106,7 @@
      "price_note": "ou 5x de R$ 32,58 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6099,6 +6212,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 162.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 162.9
       }
      ],
      "ref_high": 163,
@@ -6131,7 +6248,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6236,6 +6353,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 119.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 119.99
       }
      ],
@@ -6268,7 +6389,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6373,6 +6494,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 199.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 199.99
       }
      ],
@@ -6493,13 +6618,13 @@
      "link": "https://www.mercadolivre.com.br/p/MLB44867393?pdp_filters=item_id:MLB5534460339&matt_word=prendinicaio&matt_tool=34589480",
      "store": "Mercado Livre",
      "official": true,
-     "price": 71.45,
+     "price": 59.3,
      "original_price": 79.9,
      "pix_price": null,
-     "price_note": "ou 3x de R$ 23,82 sem juros",
+     "price_note": "ou 2x de R$ 29,65 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6581,6 +6706,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 71.45
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 59.3
       }
      ],
      "alt": {
@@ -6662,7 +6791,7 @@
       "lowest_30d": false
      },
      "ref_high": 80,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "img_ml": "673834-MLA113216448664_072026",
      "vendidos": 10000
     },
@@ -6686,13 +6815,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "658001-MLB122099226389_112026",
-     "price": 59.2,
+     "price": 48.9,
      "original_price": 79.9,
      "pix_price": null,
-     "price_note": "ou 2x de R$ 29,60 sem juros",
+     "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -6794,6 +6923,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 59.2
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 48.9
       }
      ],
      "alt": {
@@ -6907,13 +7040,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "843569-MLA99439271932_112025",
-     "price": 48.45,
+     "price": 44.9,
      "original_price": 64.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7019,11 +7152,15 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 48.45
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 44.9
       }
      ],
      "ref_high": 65,
      "vendidos": 10000,
-     "lowest_30d": false
+     "lowest_30d": true
     },
     {
      "n": "Sallve Sérum Vitamina C Antioxidante",
@@ -7050,7 +7187,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7131,6 +7268,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 50.68
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 50.68
       }
      ],
@@ -7241,13 +7382,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "634366-MLU77928437693_072024",
-     "price": 62.94,
+     "price": 51.4,
      "original_price": 79.9,
      "pix_price": null,
-     "price_note": "ou 3x de R$ 20,98 sem juros",
+     "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7353,11 +7494,15 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 62.94
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 51.4
       }
      ],
      "ref_high": 80,
      "vendidos": 1000,
-     "lowest_30d": false
+     "lowest_30d": true
     },
     {
      "n": "Sallve Creme Retexturizador Noturno Nano Retinol 30 g",
@@ -7385,7 +7530,7 @@
      "price_note": "ou 3x de R$ 25,34 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7491,6 +7636,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 76.01
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 76.01
       }
      ],
      "ref_high": 110,
@@ -7517,13 +7666,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "686262-MLU76968807479_062024",
-     "price": 53.9,
+     "price": 41.4,
      "original_price": 59.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7629,11 +7778,15 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 53.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 41.4
       }
      ],
      "ref_high": 60,
      "vendidos": 10000,
-     "lowest_30d": false
+     "lowest_30d": true
     },
     {
      "n": "Principia Protetor Solar PS-01 FPS 60",
@@ -7659,7 +7812,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7752,6 +7905,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 49.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 49.0
       }
      ],
@@ -7873,7 +8030,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -7978,6 +8135,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 49.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 49.0
       }
      ],
@@ -8097,7 +8258,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -8199,6 +8360,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 29.09
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 29.09
       }
      ],
      "ref_high": 39,
@@ -8231,7 +8396,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -8337,6 +8502,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 29.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 29.0
       }
      ],
      "ref_high": 45,
@@ -8363,13 +8532,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "699211-MLA111040556121_042026",
-     "price": 66.2,
+     "price": 34.0,
      "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -8475,6 +8644,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 66.2
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 34.0
       }
      ],
      "ref_high": 67,
@@ -8507,7 +8680,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -8613,6 +8786,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 64.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 64.0
       }
      ],
      "ref_high": 67,
@@ -8639,13 +8816,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "711057-MLB116773442205_082026",
-     "price": 72.0,
+     "price": 61.9,
      "original_price": null,
      "pix_price": null,
-     "price_note": "ou 3x de R$ 24,00 sem juros",
+     "price_note": "ou 3x de R$ 20,63 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -8743,6 +8920,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 72.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 61.9
       }
      ],
      "alt": {
@@ -8861,7 +9042,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -8967,6 +9148,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 34.39
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 34.39
       }
      ],
      "ref_high": 64,
@@ -8999,7 +9184,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -9104,6 +9289,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 74.37
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 74.37
       }
      ],
@@ -9223,7 +9412,7 @@
      "price_note": "ou 4x de R$ 27,25 sem juros",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -9396,13 +9585,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "764033-MLA83445235244_042025",
-     "price": 58.99,
+     "price": 51.2,
      "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -9504,6 +9693,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 58.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 51.2
       }
      ],
      "alt": {
@@ -9602,7 +9795,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -9707,6 +9900,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 163.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 163.0
       }
      ],
@@ -9740,7 +9937,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -9846,6 +10043,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 167.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 167.99
       }
      ],
      "ref_high": 168,
@@ -9878,7 +10079,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -9983,6 +10184,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 250.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 250.9
       }
      ],
@@ -10102,7 +10307,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -10208,6 +10413,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 39.42
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 39.42
       }
      ],
      "ref_high": 60,
@@ -10240,7 +10449,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -10346,6 +10555,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 93.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 93.9
       }
      ],
      "ref_high": 102,
@@ -10378,7 +10591,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -10460,6 +10673,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 30.81
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 30.81
       }
      ],
      "ref_high": 37,
@@ -10493,7 +10710,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -10599,6 +10816,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 46.7
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 46.7
       }
      ],
      "ref_high": 77,
@@ -10631,7 +10852,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -10736,6 +10957,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 78.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 78.9
       }
      ],
@@ -10940,7 +11165,7 @@
      "price_note": "ou 6x de R$ 45,00 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -11046,6 +11271,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 255.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 255.0
       }
      ],
      "ref_high": 270,
@@ -11077,7 +11306,7 @@
      "price_note": "ou 5x de R$ 32,78 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -11183,6 +11412,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 163.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 163.9
       }
      ],
      "ref_high": 251,
@@ -11215,7 +11448,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -11320,6 +11553,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 65.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 65.0
       }
      ],
@@ -11435,7 +11672,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -11540,6 +11777,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 45.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 45.9
       }
      ],
@@ -11573,7 +11814,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -11678,6 +11919,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 34.97
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 34.97
       }
      ],
@@ -11797,7 +12042,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -11902,6 +12147,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 54.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 54.9
       }
      ],
@@ -12014,13 +12263,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "852924-MLB121821425887_112026",
-     "price": 96.66,
-     "original_price": 99.0,
-     "pix_price": null,
+     "price": 96.02,
+     "original_price": null,
+     "pix_price": 86.42,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -12126,6 +12375,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 96.66
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 86.42
       }
      ],
      "ref_high": 200,
@@ -12158,7 +12411,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -12263,6 +12516,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 44.91
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 44.91
       }
      ],
@@ -12449,13 +12706,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "853956-MLB74245622207_012024",
-     "price": 78.92,
+     "price": 76.9,
      "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -12561,6 +12818,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 78.92
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 76.9
       }
      ],
      "ref_high": 98,
@@ -12587,13 +12848,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "844784-MLB115888606301_082026",
-     "price": 69.99,
+     "price": 91.66,
      "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -12699,6 +12960,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 69.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 91.66
       }
      ],
      "ref_high": 99,
@@ -12725,13 +12990,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "718652-MLA117542685721_092026",
-     "price": 40.15,
+     "price": 40.09,
      "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -12837,6 +13102,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 40.15
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 40.09
       }
      ],
      "ref_high": 46,
@@ -12869,7 +13138,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -12975,6 +13244,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 75.55
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 75.55
       }
      ],
      "ref_high": 102,
@@ -13007,7 +13280,7 @@
      "price_note": "ou 3x de R$ 32,30 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -13113,6 +13386,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 96.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 96.9
       }
      ],
      "ref_high": 104,
@@ -13158,7 +13435,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -13264,6 +13541,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 74.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 74.9
       }
      ],
      "ref_high": 79,
@@ -13295,7 +13576,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -13401,6 +13682,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 240.85
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 240.85
       }
      ],
      "ref_high": 299,
@@ -13433,7 +13718,7 @@
      "price_note": "ou 3x de R$ 24,41 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -13539,6 +13824,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 73.22
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 73.22
       }
      ],
      "ref_high": 74,
@@ -13571,7 +13860,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -13676,6 +13965,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 35.16
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 35.16
       }
      ],
@@ -13795,7 +14088,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -13900,6 +14193,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 147.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 147.0
       }
      ],
@@ -14034,7 +14331,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -14139,6 +14436,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 33.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 33.9
       }
      ],
@@ -14257,7 +14558,7 @@
      "price_note": "ou 4x de R$ 29,75 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -14339,6 +14640,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 119.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 119.0
       }
      ],
      "ref_high": 119,
@@ -14370,7 +14675,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -14464,6 +14769,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 49.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 49.9
       }
      ],
      "ref_high": 55,
@@ -14497,7 +14806,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -14579,6 +14888,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 89.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 89.9
       }
      ],
      "ref_high": 145,
@@ -14612,7 +14925,7 @@
      "price_note": "ou 4x de R$ 36,98 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -14718,6 +15031,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 147.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 147.9
       }
      ],
      "ref_high": 166,
@@ -14750,7 +15067,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -14855,6 +15172,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 149.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 149.9
       }
      ],
@@ -14887,7 +15208,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -14992,6 +15313,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 119.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 119.0
       }
      ],
@@ -15025,7 +15350,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -15130,6 +15455,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 98.91
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 98.91
       }
      ],
@@ -15248,7 +15577,7 @@
      "price_note": "ou 3x de R$ 26,97 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -15329,6 +15658,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 80.91
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 80.91
       }
      ],
@@ -15449,7 +15782,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -15555,6 +15888,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 62.91
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 62.91
       }
      ],
      "ref_high": 70,
@@ -15587,7 +15924,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -15625,6 +15962,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 37.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 37.0
       }
      ],
      "ref_high": 37,
@@ -15656,7 +15997,7 @@
      "price_note": "",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -15758,7 +16099,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -15864,6 +16205,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 109.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 109.9
       }
      ],
      "ref_high": 110,
@@ -15895,7 +16240,7 @@
      "price_note": "ou 3x de R$ 31,00 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -16001,6 +16346,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 92.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 92.99
       }
      ],
      "ref_high": 144,
@@ -16033,7 +16382,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -16139,6 +16488,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 45.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 45.99
       }
      ],
      "ref_high": 54,
@@ -16165,11 +16518,11 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "928704-MLB91470581238_092025",
-     "price": 98.39,
+     "price": 74.9,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -16259,6 +16612,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 98.39
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 74.9
       }
      ],
      "alt": {
@@ -16348,7 +16705,7 @@
       "vendidos": 0
      },
      "ref_high": 99,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "original_price": null,
      "pix_price": null,
      "vendidos": 100
@@ -16373,13 +16730,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "996646-MLB101280192276_122025",
-     "price": 22.9,
-     "original_price": null,
-     "pix_price": 19.46,
+     "price": 38.9,
+     "original_price": 48.85,
+     "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -16477,11 +16834,15 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 19.46
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 38.9
       }
      ],
-     "ref_high": 40,
+     "ref_high": 49,
      "vendidos": 50000,
-     "lowest_30d": true
+     "lowest_30d": false
     },
     {
      "n": "Dove Óleo de Banho Hidratação Intensa",
@@ -16509,7 +16870,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -16615,6 +16976,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 30.79
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 30.79
       }
      ],
      "ref_high": 42,
@@ -16647,7 +17012,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -16752,6 +17117,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 54.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 54.9
       }
      ],
@@ -16784,7 +17153,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -16889,6 +17258,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 51.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 51.99
       }
      ],
@@ -16922,7 +17295,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -17027,6 +17400,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 41.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 41.9
       }
      ],
@@ -17060,7 +17437,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -17165,6 +17542,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 19.97
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 19.97
       }
      ],
@@ -17198,7 +17579,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -17304,6 +17685,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 22.12
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 22.12
       }
      ],
      "ref_high": 23,
@@ -17336,7 +17721,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -17438,6 +17823,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 59.69
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 59.69
       }
      ],
      "ref_high": 65,
@@ -17470,7 +17859,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -17572,6 +17961,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 85.5
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 85.5
       }
      ],
      "ref_high": 86,
@@ -17597,13 +17990,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "684877-MLA117833306834_102026",
-     "price": 36.54,
+     "price": 31.97,
      "original_price": 42.78,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -17709,11 +18102,15 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 36.54
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 31.97
       }
      ],
      "ref_high": 43,
      "vendidos": 100,
-     "lowest_30d": false
+     "lowest_30d": true
     },
     {
      "n": "Bloom Body BR Body Splash 200 ml",
@@ -17742,7 +18139,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -17848,6 +18245,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 59.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 59.9
       }
      ],
      "ref_high": 60,
@@ -17880,7 +18281,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -17986,6 +18387,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 68.79
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 68.79
       }
      ],
      "ref_high": 130,
@@ -18018,7 +18423,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -18124,6 +18529,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 35.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 35.9
       }
      ],
      "ref_high": 36,
@@ -18155,7 +18564,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -18261,6 +18670,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 39.17
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 39.17
       }
      ],
      "ref_high": 40,
@@ -18293,7 +18706,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -18398,6 +18811,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 109.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 109.9
       }
      ],
@@ -18431,7 +18848,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -18537,6 +18954,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 97.69
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 97.69
       }
      ],
      "ref_high": 150,
@@ -18569,7 +18990,7 @@
      "price_note": "ou 3x de R$ 26,63 sem juros",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -18646,7 +19067,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -18767,6 +19188,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 29.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 29.9
       }
      ],
@@ -18798,7 +19223,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -18919,6 +19344,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 64.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 64.9
       }
      ],
@@ -19022,11 +19451,11 @@
      "url": "https://meli.la/1ySVVue",
      "store": "Mercado Livre",
      "img": "assets/img/adizero-drive-rc.webp",
-     "price": 1044.6,
+     "price": 977.4,
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -19148,6 +19577,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 686.32
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 642.16
       }
      ],
      "ref_high": 1055,
@@ -19158,7 +19591,7 @@
       "checou": [],
       "resumo": "Tênis de corrida da linha Adizero, com espuma Lightstrike. Leve e responsivo, pensado para quem já corre com frequência."
      },
-     "pix_price": 686.32,
+     "pix_price": 642.16,
      "available": true,
      "lowest_30d": false,
      "img_ml": "738239-MLB108435633107_032026",
@@ -19210,7 +19643,7 @@
      "original_price": 499.99,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -19331,6 +19764,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 376.13
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 376.13
       }
      ],
@@ -19500,13 +19937,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "648778-MLB116899527644_092026",
-     "price": 658.0,
+     "price": 651.0,
      "original_price": 899.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -19612,6 +20049,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 658.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 651.0
       }
      ],
      "ref_high": 900,
@@ -19644,7 +20085,7 @@
      "price_note": "ou 10x de R$ 81,99 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -19725,6 +20166,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 819.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 819.9
       }
      ],
@@ -19759,7 +20204,7 @@
      "price_note": "ou 10x de R$ 92,99 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -19840,6 +20285,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 929.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 929.9
       }
      ],
@@ -19875,7 +20324,7 @@
      "price_note": "ou 3x de R$ 25,00 sem juros",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -19942,7 +20391,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -20048,6 +20497,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 49.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 49.99
       }
      ],
      "ref_high": 50,
@@ -20081,7 +20534,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -20187,6 +20640,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 24.74
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 24.74
       }
      ],
      "ref_high": 35,
@@ -20221,7 +20678,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -20319,6 +20776,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 155.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 155.9
       }
      ],
      "ref_high": 200,
@@ -20351,7 +20812,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -20449,6 +20910,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 129.28
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 129.28
       }
      ],
      "ref_high": 199,
@@ -20481,7 +20946,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -20579,6 +21044,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 180.2
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 180.2
       }
      ],
      "ref_high": 212,
@@ -20612,7 +21081,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -20710,6 +21179,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 39.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 39.99
       }
      ],
      "ref_high": 46,
@@ -20742,7 +21215,7 @@
      "price_note": "ou 6x de R$ 41,65 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -20839,6 +21312,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 249.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 249.9
       }
      ],
@@ -20872,7 +21349,7 @@
      "price_note": "ou 6x de R$ 38,17 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -20969,6 +21446,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 229.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 229.0
       }
      ],
@@ -21002,7 +21483,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -21100,6 +21581,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 249.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 249.9
       }
      ],
      "ref_high": 250,
@@ -21131,7 +21616,7 @@
      "price_note": "ou 7x de R$ 57,13 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -21229,6 +21714,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 399.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 399.9
       }
      ],
      "ref_high": 400,
@@ -21262,7 +21751,7 @@
      "price_note": "ou 4x de R$ 32,50 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -21360,6 +21849,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 129.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 129.99
       }
      ],
      "ref_high": 190,
@@ -21392,7 +21885,7 @@
      "price_note": "ou 4x de R$ 29,50 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -21489,6 +21982,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 117.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 117.99
       }
      ],
@@ -21523,7 +22020,7 @@
      "price_note": "ou 5x de R$ 31,20 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -21621,6 +22118,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 155.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 155.99
       }
      ],
      "ref_high": 170,
@@ -21653,7 +22154,7 @@
      "price_note": "ou 4x de R$ 37,48 sem juros",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -21767,7 +22268,7 @@
      "price_note": "ou 5x de R$ 35,98 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -21864,6 +22365,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 179.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 179.9
       }
      ],
@@ -21894,11 +22399,11 @@
      "img_ml": "849708-MLB118456073581_092026",
      "price": 89.9,
      "original_price": null,
-     "pix_price": null,
+     "pix_price": 84.51,
      "price_note": "ou 3x de R$ 29,97 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -21996,6 +22501,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 89.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 84.51
       }
      ],
      "ref_high": 90,
@@ -22022,13 +22531,13 @@
      "link": "https://www.mercadolivre.com.br/up/MLBU3940170206?pdp_filters=item_id:MLB6698165844&matt_word=prendinicaio&matt_tool=34589480",
      "store": "Mercado Livre",
      "official": true,
-     "price": 269.9,
-     "original_price": null,
+     "price": 215.92,
+     "original_price": 269.9,
      "pix_price": null,
-     "price_note": "ou 6x de R$ 44,98 sem juros",
+     "price_note": "ou 6x de R$ 35,99 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -22110,6 +22619,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 269.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 215.92
       }
      ],
      "ref_high": 270,
@@ -22143,7 +22656,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -22241,6 +22754,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 179.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 179.9
       }
      ],
      "ref_high": 180,
@@ -22272,7 +22789,7 @@
      "price_note": "ou 4x de R$ 32,48 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -22370,6 +22887,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 129.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 129.9
       }
      ],
      "ref_high": 130,
@@ -22403,7 +22924,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -22501,6 +23022,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 36.24
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 36.24
       }
      ],
      "ref_high": 41,
@@ -22534,7 +23059,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -22632,6 +23157,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 49.02
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 49.02
       }
      ],
      "ref_high": 50,
@@ -22664,7 +23193,7 @@
      "price_note": "ou 4x de R$ 35,00 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -22746,6 +23275,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 139.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 139.99
       }
      ],
      "ref_high": 180,
@@ -22773,13 +23306,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "939508-MLB121823181537_112026",
-     "price": 166.0,
+     "price": 146.0,
      "original_price": 199.99,
-     "pix_price": 149.39,
-     "price_note": "ou 5x de R$ 33,20 sem juros",
+     "pix_price": 131.39,
+     "price_note": "ou 4x de R$ 36,50 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -22877,10 +23410,14 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 149.39
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 131.39
       }
      ],
      "ref_high": 200,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "opcoes": "cores e tamanhos",
      "vendidos": 100
     },
@@ -22909,7 +23446,7 @@
      "price_note": "ou 3x de R$ 30,00 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -22995,6 +23532,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 89.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 89.99
       }
      ],
      "ref_high": 130,
@@ -23025,7 +23566,7 @@
      "price_note": "ou 3x de R$ 73,68 sem juros",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -23074,7 +23615,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -23172,6 +23713,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 299.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 299.99
       }
      ],
      "ref_high": 300,
@@ -23204,7 +23749,7 @@
      "price_note": "ou 10x de R$ 80,00 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -23302,6 +23847,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 679.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 679.99
       }
      ],
      "ref_high": 800,
@@ -23334,7 +23883,7 @@
      "price_note": "ou 6x de R$ 41,66 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -23431,6 +23980,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 249.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 249.99
       }
      ],
@@ -23465,7 +24018,7 @@
      "price_note": "ou 10x de R$ 120,85 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -23563,6 +24116,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 1208.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 1208.0
       }
      ],
      "ref_high": 1299,
@@ -23596,7 +24153,7 @@
      "original_price": 320.0,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -23713,6 +24270,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 218.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 218.0
       }
      ],
@@ -23836,7 +24397,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -23958,6 +24519,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 218.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 218.99
       }
      ],
      "ref_high": 330,
@@ -23989,7 +24554,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -24111,6 +24676,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 93.58
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 93.58
       }
      ],
      "ref_high": 160,
@@ -24141,7 +24710,7 @@
      "original_price": 154.9,
      "price_note": "ou 4x de R$ 31,22 sem juros",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -24262,6 +24831,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 124.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 124.9
       }
      ],
@@ -24385,7 +24958,7 @@
      "original_price": 208.95,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -24506,6 +25079,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 144.17
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 144.17
       }
      ],
@@ -24688,7 +25265,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -24786,6 +25363,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 309.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 309.0
       }
      ],
      "ref_high": 309,
@@ -24817,7 +25398,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -24915,6 +25496,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 21.52
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 21.52
       }
      ],
      "ref_high": 22,
@@ -24946,7 +25531,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -25044,6 +25629,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 79.98
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 79.98
       }
      ],
      "ref_high": 80,
@@ -25075,7 +25664,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -25173,6 +25762,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 108.53
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 108.53
       }
      ],
      "ref_high": 190,
@@ -25199,13 +25792,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "804743-MLA118781663867_102026",
-     "price": 114.39,
-     "original_price": 189.9,
+     "price": 144.9,
+     "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -25303,10 +25896,14 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 114.39
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 144.9
       }
      ],
      "ref_high": 264,
-     "lowest_30d": true,
+     "lowest_30d": false,
      "vendidos": 5000
     },
     {
@@ -25335,7 +25932,7 @@
      "price_note": "ou 3x de R$ 30,97 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -25433,6 +26030,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 81.75
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 81.75
       }
      ],
      "ref_high": 93,
@@ -25465,7 +26066,7 @@
      "price_note": "ou 3x de R$ 30,97 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -25563,6 +26164,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 81.75
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 81.75
       }
      ],
      "ref_high": 93,
@@ -25594,7 +26199,7 @@
      "price_note": "",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -25692,7 +26297,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -25790,6 +26395,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 197.16
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 197.16
       }
      ],
      "ref_high": 225,
@@ -25822,7 +26431,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -25920,6 +26529,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 139.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 139.0
       }
      ],
      "ref_high": 189,
@@ -25952,7 +26565,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -26050,6 +26663,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 72.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 72.0
       }
      ],
      "ref_high": 120,
@@ -26118,13 +26735,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "985867-MLB105347688515_012026",
-     "price": 209.9,
+     "price": 203.83,
      "original_price": 244.97,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -26222,6 +26839,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 209.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 203.83
       }
      ],
      "ref_high": 245,
@@ -26249,11 +26870,11 @@
      "img_ml": "786553-MLA99993571377_112025",
      "price": 125.97,
      "original_price": null,
-     "pix_price": 96.9,
+     "pix_price": 95.0,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -26351,6 +26972,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 96.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 95.0
       }
      ],
      "ref_high": 153,
@@ -26377,13 +27002,13 @@
      "store": "Mercado Livre",
      "official": false,
      "img_ml": "725144-MLA99483177390_112025",
-     "price": 190.0,
+     "price": 183.0,
      "original_price": 260.97,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -26477,6 +27102,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 190.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 183.0
       }
      ],
      "ref_high": 290,
@@ -26508,7 +27137,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -26602,6 +27231,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 71.98
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 71.98
       }
      ],
      "ref_high": 77,
@@ -26627,13 +27260,13 @@
      "store": "Mercado Livre",
      "official": false,
      "img_ml": "805482-MLA113883723409_062026",
-     "price": 125.0,
-     "original_price": 180.97,
+     "price": 126.09,
+     "original_price": 195.99,
      "pix_price": null,
-     "price_note": "ou 4x de R$ 31,25 sem juros",
+     "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -26731,6 +27364,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 125.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 126.09
       }
      ],
      "ref_high": 245,
@@ -26762,7 +27399,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -26860,6 +27497,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 51.47
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 51.47
       }
      ],
      "ref_high": 74,
@@ -26891,7 +27532,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -26989,6 +27630,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 78.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 78.9
       }
      ],
      "ref_high": 99,
@@ -27020,7 +27665,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -27118,6 +27763,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 84.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 84.9
       }
      ],
      "ref_high": 85,
@@ -27150,7 +27799,7 @@
      "price_note": "ou 5x de R$ 33,80 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -27248,6 +27897,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 169.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 169.0
       }
      ],
      "ref_high": 169,
@@ -27279,7 +27932,7 @@
      "price_note": "ou 3x de R$ 33,30 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -27377,6 +28030,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 99.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 99.9
       }
      ],
      "ref_high": 150,
@@ -27409,7 +28066,7 @@
      "price_note": "ou 6x de R$ 33,15 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -27506,6 +28163,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 198.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 198.9
       }
      ],
@@ -27538,7 +28199,7 @@
      "price_note": "ou 6x de R$ 33,15 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -27636,6 +28297,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 198.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 198.9
       }
      ],
      "ref_high": 210,
@@ -27667,7 +28332,7 @@
      "price_note": "ou 4x de R$ 28,72 sem juros",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -27763,8 +28428,8 @@
      "pix_price": null,
      "price_note": "ou 4x de R$ 32,48 sem juros",
      "event": null,
-     "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "available": true,
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -27846,6 +28511,10 @@
       {
        "t": "2026-12-15T19:18:41Z",
        "p": 129.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 129.9
       }
      ],
      "ref_high": 130,
@@ -27878,7 +28547,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -27976,6 +28645,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 212.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 212.0
       }
      ],
      "ref_high": 320,
@@ -28002,13 +28675,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "755268-MLA112996604381_062026",
-     "price": 195.65,
+     "price": 186.0,
      "original_price": 216.9,
      "pix_price": null,
-     "price_note": "ou 6x de R$ 32,61 sem juros",
+     "price_note": "ou 6x de R$ 31,00 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -28106,6 +28779,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 195.65
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 186.0
       }
      ],
      "ref_high": 279,
@@ -28137,7 +28814,7 @@
      "price_note": "ou 3x de R$ 28,64 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -28235,6 +28912,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 85.93
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 85.93
       }
      ],
      "ref_high": 134,
@@ -28266,7 +28947,7 @@
      "price_note": "ou 3x de R$ 31,23 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -28364,6 +29045,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 93.7
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 93.7
       }
      ],
      "ref_high": 105,
@@ -28396,7 +29081,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -28494,6 +29179,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 179.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 179.9
       }
      ],
      "ref_high": 180,
@@ -28525,7 +29214,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -28623,6 +29312,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 60.35
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 60.35
       }
      ],
      "ref_high": 79,
@@ -28654,7 +29347,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -28752,6 +29445,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 99.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 99.0
       }
      ],
      "ref_high": 99,
@@ -28783,7 +29480,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -28881,6 +29578,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 92.72
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 92.72
       }
      ],
      "ref_high": 110,
@@ -28905,13 +29606,13 @@
      "store": "Mercado Livre",
      "official": false,
      "img_ml": "847058-MLA114643070444_082026",
-     "price": 87.28,
-     "original_price": null,
+     "price": 69.82,
+     "original_price": 87.28,
      "pix_price": null,
-     "price_note": "ou 3x de R$ 29,09 sem juros",
+     "price_note": "ou 3x de R$ 23,27 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -29009,10 +29710,14 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 87.28
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 69.82
       }
      ],
      "ref_high": 94,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "vendidos": 100
     },
     {
@@ -29142,7 +29847,8 @@
      ],
      "ref_high": 100,
      "lowest_30d": true,
-     "vendidos": 100
+     "vendidos": 100,
+     "em_breve": true
     },
     {
      "n": "Whey Protein Isolado Dux Nutrition 900g morango",
@@ -29164,13 +29870,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "856962-MLA115054393462_082026",
-     "price": 383.04,
-     "original_price": 530.0,
+     "price": 369.9,
+     "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -29268,6 +29974,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 383.04
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 369.9
       }
      ],
      "ref_high": 530,
@@ -29294,13 +30004,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "646740-MLA121929723333_112026",
-     "price": 30.99,
+     "price": 27.2,
      "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -29398,6 +30108,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 30.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 27.2
       }
      ],
      "ref_high": 44,
@@ -29424,13 +30138,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "696198-MLA99993266843_112025",
-     "price": 237.78,
-     "original_price": 261.16,
-     "pix_price": 221.13,
-     "price_note": "ou 6x de R$ 39,63 sem juros",
+     "price": 235.99,
+     "original_price": 260.09,
+     "pix_price": null,
+     "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -29528,6 +30242,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 221.13
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 235.99
       }
      ],
      "ref_high": 262,
@@ -29559,7 +30277,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -29653,6 +30371,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 68.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 68.9
       }
      ],
      "ref_high": 93,
@@ -29679,13 +30401,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "843740-MLA116040367607_082026",
-     "price": 128.96,
+     "price": 128.9,
      "original_price": 132.91,
      "pix_price": null,
-     "price_note": "ou 4x de R$ 32,24 sem juros",
+     "price_note": "ou 4x de R$ 32,22 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -29783,6 +30505,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 128.96
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 128.9
       }
      ],
      "ref_high": 133,
@@ -29809,13 +30535,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "668489-MLA99403088562_112025",
-     "price": 250.0,
-     "original_price": 389.0,
+     "price": 297.0,
+     "original_price": 330.0,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -29913,6 +30639,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 250.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 297.0
       }
      ],
      "ref_high": 389,
@@ -29945,7 +30675,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -30042,6 +30772,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 119.98
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 119.98
       }
      ],
@@ -30075,7 +30809,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -30173,6 +30907,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 98.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 98.9
       }
      ],
      "ref_high": 114,
@@ -30205,7 +30943,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -30302,6 +31040,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 217.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 217.0
       }
      ],
@@ -30425,7 +31167,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -30523,6 +31265,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 52.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 52.99
       }
      ],
      "ref_high": 53,
@@ -30555,7 +31301,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -30653,6 +31399,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 91.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 91.9
       }
      ],
      "ref_high": 92,
@@ -30685,7 +31435,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -30783,6 +31533,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 248.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 248.0
       }
      ],
      "ref_high": 306,
@@ -30815,7 +31569,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -30913,6 +31667,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 158.92
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 158.92
       }
      ],
      "ref_high": 280,
@@ -30945,7 +31703,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -31043,6 +31801,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 159.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 159.9
       }
      ],
      "ref_high": 230,
@@ -31069,13 +31831,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "800306-MLA99153783380_112025",
-     "price": 441.36,
+     "price": 399.9,
      "original_price": 449.9,
-     "pix_price": 379.9,
+     "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -31173,6 +31935,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 379.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 399.9
       }
      ],
      "ref_high": 450,
@@ -31205,7 +31971,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -31303,6 +32069,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 189.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 189.9
       }
      ],
      "ref_high": 200,
@@ -31329,13 +32099,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "685533-MLA117659667681_092026",
-     "price": 107.0,
-     "original_price": null,
+     "price": 124.9,
+     "original_price": 139.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -31433,6 +32203,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 107.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 124.9
       }
      ],
      "ref_high": 140,
@@ -31465,7 +32239,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -31563,6 +32337,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 199.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 199.9
       }
      ],
      "ref_high": 299,
@@ -31595,7 +32373,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -31693,6 +32471,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 139.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 139.9
       }
      ],
      "ref_high": 140,
@@ -31734,13 +32516,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "988472-MLA118785400479_102026",
-     "price": 99.0,
-     "original_price": 169.0,
+     "price": 98.94,
+     "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -31838,6 +32620,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 99.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 98.94
       }
      ],
      "ref_high": 179,
@@ -31870,7 +32656,7 @@
      "price_note": "ou 2x de R$ 29,95 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -31940,6 +32726,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 52.71
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 52.71
       }
      ],
      "ref_high": 60,
@@ -31972,7 +32762,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -32070,6 +32860,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 48.31
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 48.31
       }
      ],
      "ref_high": 55,
@@ -32102,7 +32896,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -32200,6 +32994,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 74.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 74.99
       }
      ],
      "ref_high": 117,
@@ -32232,7 +33030,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -32329,6 +33127,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 8.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 8.0
       }
      ],
@@ -32362,7 +33164,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -32460,6 +33262,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 78.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 78.99
       }
      ],
      "ref_high": 79,
@@ -32485,13 +33291,13 @@
      "store": "Mercado Livre",
      "official": false,
      "img_ml": "661883-MLA112818872086_072026",
-     "price": 56.46,
-     "original_price": 99.0,
+     "price": 55.0,
+     "original_price": 59.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -32589,6 +33395,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 56.46
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 55.0
       }
      ],
      "ref_high": 99,
@@ -32621,7 +33431,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -32719,6 +33529,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 102.69
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 102.69
       }
      ],
      "ref_high": 103,
@@ -32808,7 +33622,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -32906,6 +33720,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 224.98
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 224.98
       }
      ],
      "ref_high": 225,
@@ -32938,7 +33756,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -33036,6 +33854,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 19.97
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 19.97
       }
      ],
      "ref_high": 29,
@@ -33068,7 +33890,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -33166,6 +33988,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 168.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 168.9
       }
      ],
      "ref_high": 179,
@@ -33198,7 +34024,7 @@
      "price_note": "ou 3x de R$ 30,43 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -33296,6 +34122,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 91.29
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 91.29
       }
      ],
      "ref_high": 119,
@@ -33328,7 +34158,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -33426,6 +34256,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 88.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 88.9
       }
      ],
      "ref_high": 123,
@@ -33452,13 +34286,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "870131-MLB118210915590_102026",
-     "price": 24.82,
+     "price": 22.75,
      "original_price": 34.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -33556,10 +34390,14 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 24.82
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 22.75
       }
      ],
      "ref_high": 35,
-     "lowest_30d": false
+     "lowest_30d": true
     },
     {
      "n": "Zaytas Lascas Parmezaya queijo 80g",
@@ -33586,7 +34424,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -33684,6 +34522,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 15.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 15.9
       }
      ],
      "ref_high": 27,
@@ -33716,7 +34558,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -33814,6 +34656,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 65.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 65.9
       }
      ],
      "ref_high": 66,
@@ -33845,7 +34691,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -33943,6 +34789,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 77.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 77.9
       }
      ],
      "ref_high": 100,
@@ -33975,7 +34825,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -34073,6 +34923,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 17.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 17.9
       }
      ],
      "ref_high": 21,
@@ -34104,7 +34958,7 @@
      "price_note": "ou 4x de R$ 26,22 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -34202,6 +35056,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 104.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 104.9
       }
      ],
      "ref_high": 120,
@@ -34234,7 +35092,7 @@
      "price_note": "ou 4x de R$ 36,37 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -34332,6 +35190,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 145.49
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 145.49
       }
      ],
      "ref_high": 200,
@@ -34363,7 +35225,7 @@
      "price_note": "ou 5x de R$ 35,70 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -34461,6 +35323,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 178.5
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 178.5
       }
      ],
      "ref_high": 179,
@@ -34493,7 +35359,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -34591,6 +35457,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 99.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 99.0
       }
      ],
      "ref_high": 99,
@@ -34615,13 +35485,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "737205-MLA99934588745_112025",
-     "price": 68.2,
+     "price": 69.99,
      "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -34719,6 +35589,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 68.2
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 69.99
       }
      ],
      "ref_high": 80,
@@ -34750,7 +35624,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -34848,6 +35722,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 38.46
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 38.46
       }
      ],
      "ref_high": 59,
@@ -34873,13 +35751,13 @@
      "store": "Mercado Livre",
      "official": false,
      "img_ml": "699138-MLB117284949419_092026",
-     "price": 38.9,
-     "original_price": 69.9,
+     "price": 33.89,
+     "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -34977,10 +35855,14 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 38.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 33.89
       }
      ],
      "ref_high": 70,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "vendidos": 100
     },
     {
@@ -35009,7 +35891,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -35107,6 +35989,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 142.49
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 142.49
       }
      ],
      "ref_high": 153,
@@ -35139,7 +36025,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -35236,6 +36122,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 19.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 19.9
       }
      ],
@@ -35268,7 +36158,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -35366,6 +36256,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 97.12
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 97.12
       }
      ],
      "ref_high": 135,
@@ -35397,7 +36291,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -35495,6 +36389,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 15.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 15.99
       }
      ],
      "ref_high": 17,
@@ -35520,13 +36418,13 @@
      "store": "Mercado Livre",
      "official": false,
      "img_ml": "827932-MLA99440637984_112025",
-     "price": 106.9,
+     "price": 99.0,
      "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -35624,6 +36522,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 106.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 99.0
       }
      ],
      "ref_high": 107,
@@ -35656,7 +36558,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -35754,6 +36656,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 94.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 94.9
       }
      ],
      "ref_high": 119,
@@ -35786,7 +36692,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -35883,6 +36789,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 144.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 144.9
       }
      ],
@@ -35916,7 +36826,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -36013,6 +36923,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 69.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 69.99
       }
      ],
@@ -36045,7 +36959,7 @@
      "price_note": "ou 5x de R$ 35,76 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -36142,6 +37056,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 178.8
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 178.8
       }
      ],
@@ -36175,7 +37093,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -36272,6 +37190,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 169.22
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 169.22
       }
      ],
@@ -36304,7 +37226,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -36402,6 +37324,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 173.3
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 173.3
       }
      ],
      "ref_high": 174,
@@ -36433,7 +37359,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -36527,6 +37453,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 133.22
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 133.22
       }
      ],
      "ref_high": 205,
@@ -36559,7 +37489,7 @@
      "price_note": "ou 4x de R$ 31,12 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -36656,6 +37586,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 124.48
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 124.48
       }
      ],
@@ -36688,7 +37622,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -36785,6 +37719,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 119.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 119.9
       }
      ],
@@ -36818,7 +37756,7 @@
      "price_note": "ou 3x de R$ 21,27 sem juros",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -36907,7 +37845,7 @@
      "price_note": "",
      "event": null,
      "available": false,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -36975,13 +37913,13 @@
      "store": "Mercado Livre",
      "official": false,
      "img_ml": "774226-MLB119211293665_102026",
-     "price": 15.9,
-     "original_price": null,
+     "price": 12.9,
+     "original_price": 15.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -37079,10 +38017,14 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 15.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 12.9
       }
      ],
      "ref_high": 16,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "vendidos": 500
     },
     {
@@ -37110,7 +38052,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -37208,6 +38150,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 10.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 10.9
       }
      ],
      "ref_high": 19,
@@ -37239,7 +38185,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -37337,6 +38283,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 69.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 69.0
       }
      ],
      "ref_high": 69,
@@ -37368,7 +38318,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -37450,6 +38400,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 10.24
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 10.24
       }
      ],
      "ref_high": 11,
@@ -37482,7 +38436,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -37580,6 +38534,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 183.36
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 183.36
       }
      ],
      "ref_high": 184,
@@ -37611,7 +38569,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -37709,6 +38667,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 21.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 21.99
       }
      ],
      "ref_high": 39,
@@ -37741,7 +38703,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -37839,6 +38801,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 22.52
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 22.52
       }
      ],
      "ref_high": 23,
@@ -37870,7 +38836,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -37968,6 +38934,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 96.89
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 96.89
       }
      ],
      "ref_high": 156,
@@ -38000,7 +38970,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -38097,6 +39067,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 20.06
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 20.06
       }
      ],
@@ -38129,7 +39103,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -38227,6 +39201,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 264.86
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 264.86
       }
      ],
      "ref_high": 265,
@@ -38258,7 +39236,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -38356,6 +39334,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 101.17
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 101.17
       }
      ],
      "ref_high": 150,
@@ -38388,7 +39370,7 @@
      "price_note": "ou 5x de R$ 35,80 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -38486,6 +39468,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 179.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 179.0
       }
      ],
      "ref_high": 179,
@@ -38518,7 +39504,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -38640,6 +39626,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 1899.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 1899.0
       }
      ],
      "ref_high": 3699,
@@ -38714,7 +39704,7 @@
      "original_price": 69.9,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -38836,6 +39826,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 44.73
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 44.73
       }
      ],
      "ref_high": 70,
@@ -38866,7 +39860,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -38981,7 +39975,7 @@
      "original_price": 389.0,
      "price_note": "ou 6x de R$ 53,16 sem juros",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -39103,6 +40097,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 318.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 318.99
       }
      ],
      "ref_high": 389,
@@ -39134,7 +40132,7 @@
      "original_price": 339.0,
      "price_note": "ou 6x de R$ 48,25 sem juros",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -39255,6 +40253,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 289.49
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 289.49
       }
      ],
@@ -39287,7 +40289,7 @@
      "original_price": 389.0,
      "price_note": "ou 6x de R$ 50,72 sem juros",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -39409,6 +40411,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 304.32
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 304.32
       }
      ],
      "ref_high": 389,
@@ -39440,7 +40446,7 @@
      "original_price": 644.08,
      "price_note": "ou 10x de R$ 50,74 sem juros",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -39562,6 +40568,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 507.36
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 507.36
       }
      ],
      "ref_high": 678,
@@ -39592,7 +40602,7 @@
      "original_price": 680.92,
      "price_note": "ou 10x de R$ 58,47 sem juros",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -39714,6 +40724,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 584.7
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 584.7
       }
      ],
      "ref_high": 710,
@@ -39744,7 +40758,7 @@
      "original_price": 389.0,
      "price_note": "ou 6x de R$ 46,16 sem juros",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -39865,6 +40879,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 276.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 276.99
       }
      ],
@@ -40120,7 +41138,7 @@
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -40242,6 +41260,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 28.99
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 28.99
       }
      ],
      "ref_high": 99,
@@ -40273,7 +41295,7 @@
      "original_price": 78.9,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -40395,6 +41417,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 52.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 52.0
       }
      ],
      "ref_high": 79,
@@ -40427,7 +41453,7 @@
      "event": null,
      "opcoes": "outras cores",
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -40541,6 +41567,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 185.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 185.9
       }
      ],
      "ref_high": 340,
@@ -40569,7 +41599,7 @@
      "original_price": 23.22,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -40691,6 +41721,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 20.66
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 20.66
       }
      ],
      "ref_high": 24,
@@ -40721,7 +41755,7 @@
      "original_price": 28.5,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -40843,6 +41877,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 19.95
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 19.95
       }
      ],
      "ref_high": 29,
@@ -40869,11 +41907,11 @@
      "url": "https://meli.la/22ZtQoL",
      "store": "Mercado Livre",
      "img": "assets/img/xiaomi-band10.webp",
-     "price": 349.86,
+     "price": 374.16,
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -40995,6 +42033,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 291.64
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 311.88
       }
      ],
      "ref_high": 450,
@@ -41005,7 +42047,7 @@
       "checou": [],
       "resumo": "Pulseira inteligente com tela grande, que acompanha treino, sono e batimentos. Bateria que dura dias."
      },
-     "pix_price": 291.64,
+     "pix_price": 311.88,
      "available": true,
      "lowest_30d": false,
      "img_ml": "834575-MLA121837736505_112026",
@@ -41026,7 +42068,7 @@
      "original_price": null,
      "price_note": "ou 10x de R$ 124,90 sem juros",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -41148,6 +42190,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 1249.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 1249.0
       }
      ],
      "ref_high": 2499,
@@ -41175,11 +42221,11 @@
      "url": "https://meli.la/1WnA1ZA",
      "store": "Mercado Livre",
      "img": "assets/img/apple-watch-s11.webp",
-     "price": 3089.0,
+     "price": 3189.0,
      "original_price": null,
      "price_note": "",
      "event": null,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -41301,6 +42347,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 3089.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 3189.0
       }
      ],
      "ref_high": 4999,
@@ -41611,7 +42661,7 @@
      "price_note": "ou 6x de R$ 31,33 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -41709,6 +42759,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 188.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 188.0
       }
      ],
      "ref_high": 400,
@@ -41741,7 +42795,7 @@
      "price_note": "ou 6x de R$ 48,17 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -41839,6 +42893,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 289.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 289.0
       }
      ],
      "ref_high": 289,
@@ -41870,7 +42928,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -41968,6 +43026,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 255.93
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 255.93
       }
      ],
      "ref_high": 304,
@@ -42000,7 +43062,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -42098,6 +43160,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 2484.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 2484.0
       }
      ],
      "ref_high": 3622,
@@ -42124,13 +43190,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "907807-MLA99526816028_122025",
-     "price": 1533.0,
+     "price": 2100.48,
      "original_price": null,
-     "pix_price": null,
+     "pix_price": 1425.0,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -42228,6 +43294,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 1533.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 1425.0
       }
      ],
      "ref_high": 2174,
@@ -42254,13 +43324,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "824811-MLA115240173893_072026",
-     "price": 1259.0,
-     "original_price": 2399.0,
+     "price": 1299.0,
+     "original_price": null,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -42358,6 +43428,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 1259.0
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 1299.0
       }
      ],
      "ref_high": 2399,
@@ -42428,7 +43502,7 @@
      "price_note": "ou 10x de R$ 94,90 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -42526,6 +43600,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 901.55
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 901.55
       }
      ],
      "ref_high": 1699,
@@ -42558,7 +43636,7 @@
      "price_note": "ou 10x de R$ 63,23 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -42656,6 +43734,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 600.67
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 600.67
       }
      ],
      "ref_high": 1099,
@@ -42682,13 +43764,13 @@
      "store": "Mercado Livre",
      "official": true,
      "img_ml": "971389-MLA113251725367_062026",
-     "price": 58.9,
-     "original_price": null,
+     "price": 45.99,
+     "original_price": 58.9,
      "pix_price": null,
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -42786,10 +43868,14 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 58.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 45.99
       }
      ],
      "ref_high": 59,
-     "lowest_30d": false,
+     "lowest_30d": true,
      "vendidos": 100000
     },
     {
@@ -42818,7 +43904,7 @@
      "price_note": "ou 5x de R$ 33,98 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -42852,6 +43938,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 161.4
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 161.4
       }
      ],
      "ref_high": 180,
@@ -42884,7 +43974,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -42982,6 +44072,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 46.69
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 46.69
       }
      ],
      "ref_high": 67,
@@ -43012,7 +44106,7 @@
      "price_note": "ou 4x de R$ 31,22 sem juros",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -43094,6 +44188,10 @@
       {
        "t": "2026-12-17T11:08:20Z",
        "p": 124.9
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
+       "p": 124.9
       }
      ],
      "ref_high": 125,
@@ -43126,7 +44224,7 @@
      "price_note": "",
      "event": null,
      "available": true,
-     "checked_at": "2026-12-17T11:08:20Z",
+     "checked_at": "2026-12-17T19:10:17Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -43223,6 +44321,10 @@
       },
       {
        "t": "2026-12-17T11:08:20Z",
+       "p": 42.29
+      },
+      {
+       "t": "2026-12-17T19:10:17Z",
        "p": 42.29
       }
      ],
