@@ -277,3 +277,12 @@ dialog.ficha::backdrop{background:rgba(20,36,26,.55);backdrop-filter:blur(3px)}
 .sortrow select{font:inherit;font-size:14px;font-weight:700;color:var(--matcha);background:#fff;border:1.5px solid var(--matcha);border-radius:999px;padding:7px 30px 7px 14px;-webkit-appearance:none;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--matcha) 50%),linear-gradient(135deg,var(--matcha) 50%,transparent 50%);background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%;background-size:5px 5px;background-repeat:no-repeat;cursor:pointer}
 @media (min-width:861px){.toolbar{flex-direction:row;align-items:center;justify-content:space-between}.toolbar .chips{margin:0;padding:0}}
 #maisProdutos[hidden],#listaVazia[hidden]{display:none}
+
+/* movimento (botão que afunda, chip e aba com transição suave, botão magnético). Só animação: cores e formas são as do design system. */
+.btn,.buy,.chip,.see-all,.find,.clr,.cat .c{transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .2s,color .2s,filter .2s,box-shadow .2s,translate .25s cubic-bezier(.2,.8,.2,1)}
+.tc{transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .25s cubic-bezier(.2,.8,.2,1)}
+.btn:active,.buy:active,.chip:active,.see-all:active,.find:active,.clr:active{transform:scale(.96)}
+.tc:active{transform:translateY(-2px) scale(.97)}
+.cat:active .c{transform:translateY(-3px) scale(.95)}
+.seal:active{transform:rotate(-12deg) scale(.94)}
+.mag{transition:translate .12s linear,transform .16s,background-color .2s,color .2s}

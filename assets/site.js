@@ -8,6 +8,44 @@ const COLORS = ["rosa","sunrise","lima","ceu","matcha"];
 const ITEMS = {};   // id -> {it, cat}
 let sealN = 0;
 
+// movimento: só animação, sem mudar o visual. Respeita "reduzir movimento".
+const CALMO = matchMedia("(prefers-reduced-motion: reduce)");
+const EASE = "cubic-bezier(.2,.8,.2,1)";
+function contar(el, n, fmt){ // número que sobe até o valor final
+  if(!el) return;
+  const de = +(el.dataset.n||0); el.dataset.n = n;
+  if(CALMO.matches || de===n){ el.textContent = fmt(n); return; }
+  const t0 = performance.now(), dur = 380;
+  cancelAnimationFrame(el._raf);
+  const passo = t => { const k = Math.min(1,(t-t0)/dur), e = 1-Math.pow(1-k,3);
+    el.textContent = fmt(Math.round(de+(n-de)*e)); if(k<1) el._raf = requestAnimationFrame(passo); };
+  el._raf = requestAnimationFrame(passo);
+}
+function deslizar(el, dir){ // conteúdo entra pelo lado da aba escolhida
+  if(!el || CALMO.matches || !dir) return;
+  el.animate([{transform:`translateX(${dir*28}px)`,opacity:0},{transform:"none",opacity:1}],{duration:280,easing:EASE});
+}
+function posicoes(grid){ const m = new Map(); grid.querySelectorAll(".card[data-id]").forEach(c=>m.set(c.dataset.id, c.getBoundingClientRect())); return m; }
+function reordenar(grid, antes){ // FLIP: cada card vai da posição antiga para a nova
+  if(CALMO.matches || !antes.size) return;
+  grid.querySelectorAll(".card[data-id]").forEach((c,i)=>{
+    const a = antes.get(c.dataset.id), b = c.getBoundingClientRect();
+    if(a){ const dx=a.left-b.left, dy=a.top-b.top; if(dx||dy) c.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:"none"}],{duration:360,easing:EASE}); }
+    else if(b.top < innerHeight) c.animate([{opacity:0,transform:"scale(.96)"},{opacity:1,transform:"none"}],{duration:260,delay:Math.min(i,8)*25,easing:EASE,fill:"backwards"});
+  });
+}
+function magnetico(){ // botão puxa um pouco o cursor, só com mouse
+  if(CALMO.matches || !matchMedia("(hover:hover) and (pointer:fine)").matches) return;
+  document.addEventListener("pointermove", e=>{
+    const b = e.target.closest && e.target.closest(".see-all,.btn");
+    document.querySelectorAll(".mag").forEach(x=>{ if(x!==b){ x.classList.remove("mag"); x.style.translate=""; } });
+    if(!b) return;
+    const r = b.getBoundingClientRect(), x = (e.clientX-r.left-r.width/2)/r.width, y = (e.clientY-r.top-r.height/2)/r.height;
+    b.classList.add("mag"); b.style.translate = `${(x*8).toFixed(1)}px ${(y*6).toFixed(1)}px`;
+  }, {passive:true});
+}
+magnetico();
+
 function ago(iso){
   const m = Math.max(1, Math.round((Date.now()-new Date(iso).getTime())/60000));
   if(m<60) return `há ${m} min`;
@@ -120,7 +158,7 @@ function card(it, cat){
   } else {
     deal = `<a class="buy" href="${esc(go(it))}" ${rel}>ver preço <span class="s-long">${storeIn(it)}</span> ↗</a>`;
   }
-  return `<article class="card" data-f="${esc(it.f)}">
+  return `<article class="card" data-id="${esc(id)}" data-f="${esc(it.f)}">
     <div class="media">
       <a class="art-link" ${outAttrs(it, rel)} aria-label="Ver ${esc(it.n)} ${storeIn(it)}"><div class="art">${photo(it)?`<img ${imgSet(it, "(min-width:640px) 260px, 50vw")} alt="${esc(it.n)}" loading="lazy" decoding="async" width="720" height="720">`:`<svg aria-hidden="true"><use href="#${cat.icon}"/></svg>`}</div></a>
       ${chips.length?`<div class="tags">${chips.join("")}</div>`:""}
@@ -215,11 +253,14 @@ function renderManha(MANHA, CATS){
       <span class="n">${String(i+1).padStart(2,"0")}</span>
       <span class="t">${esc(m.titulo)}</span>${m.sub?`<span class="l">${esc(m.sub)}</span>`:""}</button>`;
   }).join("");
+  let atual = -1;
   function pick(i){
+    const dir = atual<0 ? 0 : Math.sign(i-atual); atual = i;
     times.querySelectorAll(".tc").forEach(b=>b.setAttribute("aria-pressed", b.dataset.m==i));
     const m = MANHA[i], list = lists[i];
     box.innerHTML = `<div class="moment-head"><p>${esc(m.titulo)}</p><span class="hand">${list.length} ${list.length===1?"aprovado":"aprovados"}</span></div>
       <div class="grid">${list.slice().sort((a,b)=>score(b.it)-score(a.it)).slice(0,4).map(x=>card(x.it, x.cat)).join("")}</div>`;
+    deslizar(box.querySelector(".grid"), dir);
   }
   times.addEventListener("click", e=>{ const b = e.target.closest(".tc"); if(b) pick(+b.dataset.m); });
   pick(0);
@@ -290,8 +331,10 @@ function renderCategoria(CATS){
   function apply(){
     const words = norm(st.q).split(/\s+/).filter(Boolean);
     st.list = all.filter(it => (st.f==="*" || it.f===st.f) && words.every(w=>searchText(it, c).includes(w))).sort(SORTS[st.sort].fn);
-    st.shown = 0; grid.innerHTML = ""; page();
-    info.textContent = st.list.length ? `${st.list.length} ${st.list.length===1?"produto":"produtos"}` : "";
+    const antes = posicoes(grid);
+    st.shown = 0; grid.innerHTML = ""; page(); reordenar(grid, antes);
+    const n = st.list.length;
+    if(n) contar(info, n, k=>`${k} ${k===1?"produto":"produtos"}`); else { info.textContent = ""; info.dataset.n = 0; }
     document.getElementById("listaVazia").hidden = !!st.list.length;
   }
   function page(){
