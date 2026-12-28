@@ -61,7 +61,8 @@ function rangeOk(it){
    O produto pode ter a outra loja em "alt" (mesmos campos de preço). Na tela entra só a oferta
    mais barata com preço atualizado, com o link e o selo daquela loja. Empate: a de maior comissão. */
 const OFFER_KEYS = ["url","link","store","official","price","original_price","pix_price","price_note","event","available","checked_at","price_source","seen","ref_high","lowest_30d","vendidos","comissao"];
-const isFresh = o => !!(o && o.url && o.available!==false && o.price && o.checked_at && (Date.now()-new Date(o.checked_at).getTime()) < FRESH_HOURS*3600e3);
+const lidoAgora = o => !!o.checked_at && (Date.now()-new Date(o.checked_at).getTime()) < FRESH_HOURS*3600e3;
+const isFresh = o => !!(o && o.url && o.available!==false && o.price && lidoAgora(o));
 const bestOf = o => o.pix_price || o.price;
 function pickOffer(it){
   const alt = it.alt && it.alt.url ? it.alt : null;
@@ -80,7 +81,7 @@ const ganhoVenda = it => { const p = isFresh(it) ? bestOf(it) : (it.price||0); r
 const score = it => it.url && !it.em_breve ? (it.vendidos||0) * 1e4 + Math.min(ganhoVenda(it), 9999) : -1;
 
 function priceInfo(it){
-  const fresh = !!(!it.em_breve && it.available!==false && it.price && it.checked_at && (Date.now()-new Date(it.checked_at).getTime()) < FRESH_HOURS*3600e3);
+  const fresh = !it.em_breve && isFresh(it);
   const best = fresh ? (it.pix_price || it.price) : null;
   const ref = fresh && it.original_price && it.original_price > best ? it.original_price : null;
   const pct = ref ? Math.round((1-best/ref)*100) : 0;
@@ -134,7 +135,7 @@ function card(it, cat){
   if(fresh && it.lowest_30d) chips.push(`<span class="tag low">menor preço em 30 dias</span>`);
   const rel = `target="_blank" rel="nofollow sponsored noopener"`;
   let deal;
-  const outRecent = it.available===false && it.checked_at && (Date.now()-new Date(it.checked_at).getTime()) < FRESH_HOURS*3600e3;
+  const outRecent = it.available===false && lidoAgora(it);
   if(it.em_breve){
     chips.length = 0; chips.push(`<span class="tag">em breve</span>`);
     deal = `<div class="deal"><span class="lbl">em breve</span><span class="seen">A gente está procurando um anúncio confiável deste produto.</span></div>`;
@@ -152,7 +153,7 @@ function card(it, cat){
   } else if(rangeOk(it)){
     const lo = Math.floor(Math.min(...it.seen.map(x=>x.p))), hi = it.ref_high;
     const last = new Date(Math.max(...it.seen.map(x=>new Date(x.t).getTime())));
-    deal = `<div class="deal"><span class="lbl">faixa de preço</span><span class="range">${brl0(lo)} <i>a</i> ${brl0(hi)}</span>
+    deal = `<div class="deal"><span class="lbl">faixa de preço</span><span class="range">${brl0(lo)===brl0(hi)?brl0(hi):`${brl0(lo)} <i>a</i> ${brl0(hi)}`}</span>
       <span class="seen">Referência de ${last.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})}. Confira o valor de hoje na loja.</span></div>
       <a class="buy" href="${esc(go(it))}" ${rel}>preço de hoje <span class="s-long">${storeIn(it)}</span> ↗</a>`;
   } else {
