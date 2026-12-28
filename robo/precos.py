@@ -30,7 +30,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRODUCTS = os.path.join(ROOT, "data", "products.json")
 FRESH_HOURS = 22          # 2 leituras por dia (8h e 16h): maior intervalo é 16h → 8h = 16 h, com folga de 6 h
 MAX_DROP = 0.75           # queda maior que 75% de uma vez parece leitura errada: não grava, só avisa
-HISTORY = 120
 MAX_INFLADO = 2.0        # "de" maior que o dobro do preço atual não é mostrado
 
 
@@ -80,7 +79,22 @@ def lowest_30d(seen, price):
     recent = [s["p"] for s in seen if datetime.strptime(s["t"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) >= cut]
     # só vale o selo com histórico de pelo menos 7 dias e preço igual ou abaixo do menor visto
     span_ok = seen and (datetime.now(timezone.utc) - datetime.strptime(seen[0]["t"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)).days >= 7
-    return bool(span_ok and recent and price <= min(recent))
+    # e só se o preço caiu de fato: preço parado não é "menor preço"
+    return bool(span_ok and recent and price <= min(recent) and price < max(recent))
+
+
+def compactar(seen):
+    """Guarda só os últimos 30 dias e, de cada sequência de preço igual, a primeira e a última leitura.
+    O site usa o menor e o maior preço e a data mais recente, e nada disso se perde."""
+    cut = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    antigas = [s for s in seen if s["t"] < cut]
+    out = antigas[-1:]  # uma leitura anterior ao corte, para saber que o histórico passa de 7 dias
+    for s in seen[len(antigas):]:
+        if len(out) >= 2 and out[-1]["p"] == out[-2]["p"] == s["p"]:
+            out[-1] = s
+        else:
+            out.append(s)
+    return out
 
 
 def cmd_aplicar(path):
@@ -138,9 +152,9 @@ def cmd_aplicar(path):
         best = it["pix_price"] or it["price"]
         seen = it.setdefault("seen", [])
         it["lowest_30d"] = lowest_30d(seen, best)
-        seen.append({"t": t, "p": best})
-        it["seen"] = seen[-HISTORY:]
-        it["ref_high"] = max(int(it.get("ref_high") or 0), int(-(-(it["original_price"] or it["price"]) // 1)))
+        it["seen"] = compactar(seen + [{"t": t, "p": best}])
+        cut = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        it["ref_high"] = int(-(-max(x["p"] for x in it["seen"] if x["t"] >= cut) // 1))  # teto da faixa: só preço lido
         ok += 1
         seta = "" if not before else (" ▼" if price < before else " ▲" if price > before else " =")
         print(f"{nome} | {before} → {price}{seta}")

@@ -48,7 +48,7 @@ const w=async()=>{while(i<L.length){const o=L[i++];let r;try{r=await read(o)}cat
  else if(r.pz){if(o.available!==false)out.push(code+'|P')}
  else if(!same(o,r)||(r.vend!=null&&r.vend!==o.vendidos))out.push(line(o,r));
  window.__done++;await sleep(300)}};
-Promise.all(Array.from({length:8},w)).then(()=>{window.__txt='#N='+L.length+'\n#NC='+nc.join(',')+'\n'+out.join('\n');window.__fin=true});
+Promise.all(Array.from({length:8},w)).then(()=>{const t=['#N='+L.length,'#NC='+nc.join(','),...out].join('\n');window.__txt=t+'\n#FIM='+t.split('\n').filter(x=>x.trim()).length+','+[...t.replace(/\n/g,'')].reduce((s,c)=>(s+c.charCodeAt(0))%65536,0);window.__fin=true});
 window.__pg=k=>window.__txt.slice(k*900,(k+1)*900);
 window.__W=async()=>{for(let k=0;k<8&&!window.__fin;k++)await sleep(5000);return window.__fin?'FIM, paginas: '+Math.ceil(window.__txt.length/900):window.__done+'/'+window.__total};
 return'iniciado '+L.length;

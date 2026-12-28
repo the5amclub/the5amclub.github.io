@@ -30,8 +30,19 @@ def brl(v):
     return f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
+def conferir(linhas):
+    """Recusa texto vazio ou cortado: sem isso, o que faltasse seria regravado como "lido e sem mudança"."""
+    m = re.match(r"#FIM=(\d+),(\d+)$", linhas[-1]) if linhas else None
+    corpo = linhas[:-1]
+    if not (m and corpo and corpo[0].startswith("#N=") and len(corpo) == int(m[1])
+            and sum(map(ord, "".join(corpo))) % 65536 == int(m[2])):
+        sys.exit("ERRO: texto do ler_ml.js vazio, cortado ou alterado. Nada foi gravado; leia as páginas de novo.")
+    return corpo
+
+
 def main(path):
-    linhas = [l for l in open(path, encoding="utf-8").read().split("\n") if l.strip()]
+    with open(path, encoding="utf-8") as fh:
+        linhas = conferir([l for l in fh.read().splitlines() if l.strip()])
     nc, mud = set(), {}
     for l in linhas:
         if l.startswith("#NC="):

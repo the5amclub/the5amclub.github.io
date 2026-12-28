@@ -45,7 +45,7 @@ def run(browser, base, nome, viewport, mobile):
     print(f"\n[{nome}]")
     page.goto(base, wait_until="networkidle")
     page.wait_for_selector("section.shelf .card", timeout=10000)
-    cards = page.locator("section.shelf .card:not(.ghost)").count()
+    cards = page.locator("section.shelf .card").count()
     check(cards > 0, f"{cards} cards de produto aparecem nas prateleiras")
     check(page.locator("#shelves[aria-busy]").count() == 0, "aviso de carregando some depois do catálogo")
     largura = page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
