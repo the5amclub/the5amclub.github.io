@@ -17914,6 +17914,43 @@
      "ref_high": 140,
      "lowest_30d": false,
      "vendidos": 500
+    },
+    {
+     "n": "Pochete de corrida Gulavi",
+     "marca": "Gulavi",
+     "s": "Treino",
+     "f": "Acessórios de treino",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Leva celular e chave na corrida sem segurar na mão. Tem faixa refletiva, saída para fone e alça que ajusta. Em preto ou rosa."
+     },
+     "url": "https://produto.mercadolivre.com.br/MLB-4279112155-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://produto.mercadolivre.com.br/MLB-4279112155-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "708640-MLB96191106512_102025",
+     "price": 29.69,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:35:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:35:55Z",
+       "p": 29.69
+      }
+     ],
+     "ref_high": 30,
+     "lowest_30d": false,
+     "vendidos": 5000
     }
    ]
   },
@@ -29363,6 +29400,44 @@
      "ref_high": 135,
      "lowest_30d": false,
      "vendidos": 100
+    },
+    {
+     "n": "Nutrata Charge, caixa com 12",
+     "marca": "Nutrata",
+     "s": "Depois do treino",
+     "f": "Barrinhas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Barrinha de proteína da Nutrata com o sabor do Charge: caramelo e amendoim."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB66118880?pdp_filters=item_id:MLB4998348467&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB66118880?pdp_filters=item_id:MLB4998348467&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "681541-MLA117818262035_092026",
+     "price": 89.92,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:35:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:35:55Z",
+       "p": 89.92
+      }
+     ],
+     "ref_high": 90,
+     "lowest_30d": false,
+     "vendidos": 5000
     }
    ]
   },
