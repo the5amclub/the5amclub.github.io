@@ -23,7 +23,9 @@ jobs:
         run: python tests/check_data.py
 
       - name: Robô de preços
-        run: python tests/test_robo.py
+        run: |
+          python tests/test_robo.py
+          node tests/test_ler_ml.js
 
       - name: Instalar navegador de teste
         run: |

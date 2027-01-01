@@ -4,9 +4,14 @@ e imprime só um resumo (para gastar poucos tokens).
   python robo/montar.py saida.txt
 
 O texto tem uma linha por anúncio que MUDOU:  código|preço|riscado|pix|NxV|evento|vendidos|flag
-  (código = final do link meli.la; "código|P" = anúncio pausado; flag O = opção de compra mais barata)
+  (código = final do link meli.la; "código|P" = anúncio pausado; "código|T" = o card aponta para outro anúncio
+que o do site, nada é gravado; flag O = opção de compra mais barata)
 Os anúncios lidos que não mudaram não aparecem: aqui eles são regravados com os valores que já estão no site,
 só para renovar a data da leitura. Os códigos em #NC= não foram lidos e ficam como estão.
+Com #SO= (releitura de alguns links), só os códigos listados ali contam como lidos.
+
+Recusa tudo se a lista de links lida no site for diferente da local, ou se aparecerem pausas demais de uma vez
+(conferido à mão: python robo/montar.py saida.txt --aceitar-pausas).
 """
 import contextlib
 import io
@@ -40,24 +45,48 @@ def conferir(linhas):
     return corpo
 
 
-def main(path):
+def assinatura(codes):
+    """Mesma conta do ler_ml.js: diz de qual lista de links a leitura saiu."""
+    h = 7
+    for ch in ",".join(sorted(codes)):
+        h = (h * 31 + ord(ch)) % 1000000007
+    return f"#N={len(codes)},{h}"
+
+
+def codigo(url):
+    return url.rstrip("/").split("/")[-1]
+
+
+def main(path, aceitar_pausas=False):
     with open(path, encoding="utf-8") as fh:
         linhas = conferir([l for l in fh.read().splitlines() if l.strip()])
-    nc, mud = set(), {}
+    nc, mud, so = set(), {}, None
     for l in linhas:
         if l.startswith("#NC="):
             nc = {x for x in l[4:].split(",") if x}
+        elif l.startswith("#SO="):
+            so = set(l[4:].split(","))
         elif not l.startswith("#"):
             a = l.split("|")
             mud[a[0]] = a
     data = precos.load()
-    out, nomes_nc, shopee = [], [], 0
+    ofertas = [o for _, _, o in precos.offers(data) if "meli.la" in o["url"]]
+    if linhas[0] != assinatura([codigo(o["url"]) for o in ofertas]):
+        sys.exit("ERRO: os links lidos no site são diferentes do products.json local. Nada foi gravado: "
+                 "rode git pull, espere o site publicar e leia de novo.")
+    novas = sum(1 for o in ofertas if o.get("available") is not False and mud.get(codigo(o["url"]), [])[1:] == ["P"])
+    if novas > max(10, len(ofertas) // 20) and not aceitar_pausas:
+        sys.exit(f"ERRO: {novas} produtos pausados de uma vez parece erro de leitura. Nada foi gravado: "
+                 "abra alguns anúncios; se estiverem mesmo pausados, rode com --aceitar-pausas.")
+    out, nomes_nc, trocados, shopee = [], [], [], 0
     for c, it, o in precos.offers(data):
         u = o["url"]
         if "meli.la" not in u:
             shopee += 1
             continue
-        code = u.rstrip("/").split("/")[-1]
+        code = codigo(u)
+        if so is not None and code not in so:
+            continue
         if code in nc:
             nomes_nc.append(it["n"][:40])
             continue
@@ -69,6 +98,9 @@ def main(path):
                 out.append({"url": u, "price": o.get("price"), "original_price": o.get("original_price"),
                             "pix_price": o.get("pix_price"), "price_note": o.get("price_note") or "",
                             "event": o.get("event"), "available": True})
+            continue
+        if a[1:] == ["T"]:
+            trocados.append(it["n"][:40])
             continue
         if len(a) == 2 and a[1] == "P":
             out.append({"url": u, "available": False})
@@ -112,9 +144,11 @@ def main(path):
     for l in res:
         if "esgotado" in l and "|" in l or l.startswith("[suspeito"):
             print(l)
+    if trocados:
+        print(f"ANÚNCIO TROCADO, conferir o link ({len(trocados)}): " + "; ".join(trocados))
     if nomes_nc:
         print(f"Mercado Livre não lidos ({len(nomes_nc)}): " + "; ".join(nomes_nc))
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], aceitar_pausas="--aceitar-pausas" in sys.argv[2:])
