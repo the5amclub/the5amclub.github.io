@@ -8,8 +8,8 @@ Desde 30/11/2026 são só duas rodadas, sem abrir a página de cada produto, par
 
 **Regra fixa: sempre o mínimo de tokens** (ver `CLAUDE.md`). A rodada econômica abaixo é o único caminho da rotina;
 o passo a passo detalhado mais abaixo só serve para reabrir um item "suspeito" ou um produto novo.
-Para repetir só alguns links (os não lidos, ou links trocados), filtrar a lista do `ler_ml.js` por esses códigos
-e passar ao `montar.py` todos os outros códigos em `#NC=`, para não renovar a data de produto que não foi lido.
+Para repetir só alguns links (os não lidos, ou links trocados), antes do passo 3 rodar `window.__SO=['código1','código2']`:
+o `montar.py` só renova a data desses.
 
 ## Rodada econômica (usar esta; gasta bem menos tokens)
 
@@ -19,22 +19,27 @@ Não ler a lista de produtos, não imprimir o comparativo e não montar o `leitu
 1. `git pull`. Conferir PRs da Mayara, se a tarefa pedir. **PR que mexe em `robo/`, `tests/` ou `.github/` não é
    aprovado pela tarefa: avisar o Caio e esperar**, porque o `ler_ml.js` roda no Chrome dele, com a conta logada.
 2. Abrir uma aba nova no Chrome e navegar até qualquer link meli.la (ex.: `https://meli.la/2nT9ikm`), para ficar no domínio mercadolivre.com.br.
-3. Uma única chamada de javascript nessa aba, que baixa e roda `robo/ler_ml.js`:
-   `await eval(await (await fetch('https://the5amclub.com.br/robo/ler_ml.js?t='+Date.now())).text())`
-   Se a página bloquear o `eval` (política de segurança), colar o conteúdo do arquivo direto na chamada.
+3. O script do site só pode rodar se for idêntico ao do repositório. Se o `git pull` trouxe mudança em `robo/`
+   que não foi o Caio quem aprovou, parar e avisar. Pegar a impressão digital do arquivo local com
+   `git show HEAD:robo/ler_ml.js | sha256sum` e rodar na aba uma única chamada, com ela no lugar de `SHA`:
+   `const s=await (await fetch('https://the5amclub.com.br/robo/ler_ml.js?t='+Date.now())).text(); const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join(''); if(h!=='SHA') throw new Error('ler_ml.js do site diferente do local'); await eval(s)`
+   Se der diferente, esperar o site publicar; se continuar, parar e avisar o Caio.
+   Se a página bloquear o `eval` (política de segurança), colar o conteúdo do arquivo local direto na chamada.
    O script lê o `products.json` publicado, abre os links meli.la em iframes (8 por vez) e guarda o resultado na página.
 4. Esperar com `await __W()` (cada chamada espera até ~40 s e devolve `n/total` ou `FIM, paginas: K`).
 5. Quando acabar, ler as páginas `__pg(0)`, `__pg(1)`... (900 caracteres cada; o resultado das ferramentas é cortado acima disso)
    e gravar o texto inteiro, sem mudar nada, num arquivo (ex.: `/tmp/saida.txt`). A última linha é `#FIM=...`:
    se o `montar.py` recusar o texto como cortado ou alterado, ler as páginas de novo. Nunca escrever essa linha à mão.
 6. `python robo/montar.py /tmp/saida.txt`: monta o `leituras.json`, aplica no `products.json` e imprime só o resumo
-   (quedas, altas, esgotados, suspeitos, não lidos). Depois `python tests/check_data.py`, commit só do `data/products.json`
+   (quedas, altas, esgotados, suspeitos, anúncios trocados, não lidos).
+   Se recusar por lista diferente ou pausas demais, seguir a mensagem; não forçar sem abrir os anúncios. Depois `python tests/check_data.py`, commit só do `data/products.json`
    ("Atualiza preços (navegador)") e push.
 7. Fechar a aba. Responder com um resumo curto.
 
 Shopee: a rodada econômica só cobre o Mercado Livre. Se a Shopee estiver deslogada, não perder tempo: avisar o Caio.
 Link quebrado sem alternativa válida: marcar o produto com `"em_breve": true` no `products.json` (o card mostra "em breve" e não leva para a loja). Ao trocar o link por um anúncio ativo, apagar o `em_breve`.
-Se aparecer "suspeito", reabrir só aquele anúncio. O passo a passo abaixo continua valendo para leituras individuais.
+Se aparecer "suspeito" ou "anúncio trocado", reabrir só aquele anúncio. Queda ou alta confirmada entra pelo passo a passo,
+com `"confirmado": true` na leitura. O passo a passo abaixo continua valendo para leituras individuais.
 
 ## Passo a passo detalhado (leitura individual) de cada rodada
 

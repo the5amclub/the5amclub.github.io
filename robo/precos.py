@@ -16,6 +16,7 @@ Formato de leituras.json (uma entrada por produto lido):
      "event": "Black Friday", "available": true},
     {"url": "https://s.shopee.com.br/7pv1WfxoBY", "available": false}
   ]
+"confirmado": true grava uma queda ou alta grande já conferida no anúncio.
 Campos opcionais: original_price, pix_price, price_note, event, page_url,
 vendidos (número: "+10 mil vendidos" → 10000), comissao (% da barra "GANHOS" do ML, quando lida à mão),
 img_ml (id da foto do Mercado Livre, ex.: "658143-MLA117210276732_102026") e img_shopee (id do arquivo da foto na Shopee).
@@ -29,7 +30,8 @@ from datetime import datetime, timedelta, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRODUCTS = os.path.join(ROOT, "data", "products.json")
 FRESH_HOURS = 22          # 2 leituras por dia (8h e 16h): maior intervalo é 16h → 8h = 16 h, com folga de 6 h
-MAX_DROP = 0.75           # queda maior que 75% de uma vez parece leitura errada: não grava, só avisa
+MAX_DROP = 0.6            # queda maior que 60% de uma vez parece leitura errada: não grava, só avisa
+MAX_ALTA = 1.0            # idem para alta maior que 100% (mais que o dobro)
 MAX_INFLADO = 2.0        # "de" maior que o dobro do preço atual não é mostrado
 
 
@@ -134,7 +136,7 @@ def cmd_aplicar(path):
             faltando.append(nome)
             continue
         before = it.get("price")
-        if before and price < before * (1 - MAX_DROP):
+        if before and not r.get("confirmado") and not before * (1 - MAX_DROP) <= price <= before * (1 + MAX_ALTA):
             suspeitos.append(f"{nome}: {before} → {price}")
             continue
         orig = r.get("original_price")
