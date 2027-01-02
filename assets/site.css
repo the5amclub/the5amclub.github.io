@@ -214,6 +214,7 @@ footer nav a{text-decoration:underline;text-underline-offset:3px;opacity:.95}
 .wa{position:fixed;right:16px;bottom:16px;z-index:50;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.2)}
 .wa svg{width:30px;height:30px;fill:#fff}
 @media(min-width:900px){.wa{display:none}}
+.grupo{position:fixed;right:16px;bottom:16px;z-index:50;background:var(--lima);color:var(--matcha);font-weight:700;font-size:15px;border-radius:999px;padding:14px 20px;text-decoration:none;box-shadow:0 6px 18px rgba(31,61,43,.25)}
 
 
 /* Ficha do clube */

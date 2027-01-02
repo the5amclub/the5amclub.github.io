@@ -384,14 +384,14 @@
      "n": "Sallve firmador pró-colágeno 30 g",
      "s": "Peptídeos e ácido hialurônico, dia e noite",
      "f": "Tratamento",
-     "url": "https://meli.la/2sQ79zu",
+     "url": "https://www.mercadolivre.com.br/p/MLB67293216?pdp_filters=item_id:MLB4755014293&matt_word=prendinicaio&matt_tool=34589480",
      "store": "Mercado Livre",
      "img": "assets/img/sallve-firmador.webp",
-     "price": 139.9,
+     "price": 83.0,
      "original_price": null,
-     "price_note": "ou 3x de R$ 46,63 sem juros",
+     "price_note": "",
      "event": null,
-     "checked_at": "2027-01-02T11:19:00Z",
+     "checked_at": "2027-01-01T21:30:51Z",
      "price_source": "navegador",
      "seen": [
       {
@@ -425,9 +425,13 @@
       {
        "t": "2026-12-01T10:05:50Z",
        "p": 139.9
+      },
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 83.0
       }
      ],
-     "ref_high": 161,
+     "ref_high": 83,
      "curadoria": {
       "por_que": "",
       "testado": "",
@@ -436,13 +440,13 @@
       "resumo": "Sérum da Sallve com peptídeos e ácido hialurônico, para usar de dia e de noite. Textura leve, que absorve rápido."
      },
      "pix_price": null,
-     "available": false,
-     "lowest_30d": true,
+     "available": true,
+     "lowest_30d": false,
      "img_ml": "830533-MLA108801808596_032026",
      "official": true,
-     "link": "https://www.mercadolivre.com.br/up/MLBU4035509252?pdp_filters=item_id:MLB4722273317&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB67293216?pdp_filters=item_id:MLB4755014293&matt_word=prendinicaio&matt_tool=34589480",
      "comissao": 20,
-     "vendidos": 5,
+     "vendidos": 10000,
      "momento": "5h00",
      "momento_2": "7h30",
      "marca": "Sallve"
@@ -10653,6 +10657,345 @@
      "ref_high": 97,
      "vendidos": 100,
      "lowest_30d": false
+    },
+    {
+     "n": "Hidrabene Retinal Shot 15 g",
+     "marca": "Hidrabene",
+     "s": "Noite",
+     "f": "Tratamento",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Sérum noturno com retinal, da mesma família do retinol. Use à noite e passe protetor solar na manhã seguinte."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU5569599448?pdp_filters=item_id:MLB5408295945&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5569599448?pdp_filters=item_id:MLB5408295945&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "870750-MLB119755260590_112026",
+     "price": 61.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 61.0
+      }
+     ],
+     "ref_high": 61,
+     "lowest_30d": false,
+     "vendidos": 500
+    },
+    {
+     "n": "Hidrabene Sérum GHK-Cu 30 ml",
+     "marca": "Hidrabene",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Sérum com GHK-Cu, o peptídeo de cobre. Vai no rosto limpo, antes do hidratante."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB80049150?pdp_filters=item_id:MLB5363006051&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB80049150?pdp_filters=item_id:MLB5363006051&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "632569-MLA118440138206_102026",
+     "price": 59.02,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 59.02
+      }
+     ],
+     "ref_high": 60,
+     "lowest_30d": false,
+     "vendidos": 5000
+    },
+    {
+     "n": "Hidrabene Sérum PDRN 30 ml",
+     "marca": "Hidrabene",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "PDRN em sérum de marca brasileira, para quem quer conhecer o ativo sem importar."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB78229311?pdp_filters=item_id:MLB5545168981&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB78229311?pdp_filters=item_id:MLB5545168981&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "873373-MLA119939801068_112026",
+     "price": 62.36,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 62.36
+      }
+     ],
+     "ref_high": 63,
+     "lowest_30d": false,
+     "vendidos": 1000
+    },
+    {
+     "n": "La Roche-Posay Effaclar Alta Tolerância 70 g",
+     "marca": "La Roche-Posay",
+     "s": "Manhã e noite",
+     "f": "Limpeza",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Limpeza da linha Effaclar para pele oleosa que também é sensível."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU731179335?pdp_filters=item_id:MLB1695795737&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU731179335?pdp_filters=item_id:MLB1695795737&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "609700-MLB107256999368_032026",
+     "price": 68.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 68.9
+      }
+     ],
+     "ref_high": 69,
+     "lowest_30d": false,
+     "vendidos": 100
+    },
+    {
+     "n": "Principia Protetor Solar PS-01 FPS 40, 40 ml",
+     "marca": "Principia",
+     "s": "Manhã",
+     "f": "Proteção",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Protetor facial da Principia com FPS 40. O mais em conta da linha PS-01."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB51381434?pdp_filters=item_id:MLB6186901378&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB51381434?pdp_filters=item_id:MLB6186901378&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "783010-MLA86343290819_062025",
+     "price": 44.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 44.0
+      }
+     ],
+     "ref_high": 44,
+     "lowest_30d": false,
+     "vendidos": 5000
+    },
+    {
+     "n": "Sallve Tônico Renovador 120 ml",
+     "marca": "Sallve",
+     "s": "Noite",
+     "f": "Tratamento",
+     "momento": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Tônico com 7% de AHA, os ácidos que esfoliam sem grãos. Entra à noite, e de manhã o protetor é obrigatório."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB24379493?pdp_filters=item_id:MLB5719882189&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB24379493?pdp_filters=item_id:MLB5719882189&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "833711-MLA113216357640_072026",
+     "price": 78.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 78.9
+      }
+     ],
+     "ref_high": 79,
+     "lowest_30d": false,
+     "vendidos": 5000
+    },
+    {
+     "n": "Sallve Limpador Antiacne 150 ml",
+     "marca": "Sallve",
+     "s": "Manhã e noite",
+     "f": "Limpeza",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Limpador facial com ácido salicílico, para pele oleosa e com acne."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB29815380?pdp_filters=item_id:MLB5726219415&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB29815380?pdp_filters=item_id:MLB5726219415&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "807598-MLA87303869546_072025",
+     "price": 54.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 54.9
+      }
+     ],
+     "ref_high": 55,
+     "lowest_30d": false,
+     "vendidos": 5000
+    },
+    {
+     "n": "Sallve Hidratante Facial 40 g",
+     "marca": "Sallve",
+     "s": "Manhã e noite",
+     "f": "Hidratação",
+     "momento": "5h00",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Hidratante de rosto da Sallve com beta-glucana. Um básico para usar todo dia, antes do protetor."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB29832789?pdp_filters=item_id:MLB3590054169&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB29832789?pdp_filters=item_id:MLB3590054169&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "722963-MLU74077778442_012024",
+     "price": 42.96,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 42.96
+      }
+     ],
+     "ref_high": 43,
+     "lowest_30d": false,
+     "vendidos": 10000
+    },
+    {
+     "n": "Gua sha de quartzo rosa",
+     "s": "Manhã e noite",
+     "f": "Tratamento",
+     "momento": "5h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Pedra para massagear o rosto, sempre com óleo ou sérum para deslizar."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB2071678175?pdp_filters=item_id:MLB4322297799&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB2071678175?pdp_filters=item_id:MLB4322297799&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "758455-MLB99224948433_112025",
+     "price": 35.99,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 35.99
+      }
+     ],
+     "ref_high": 36,
+     "lowest_30d": false,
+     "vendidos": 1000
     }
    ]
   },
@@ -17642,6 +17985,80 @@
      "lowest_30d": false,
      "opcoes": "tamanhos",
      "vendidos": 25
+    },
+    {
+     "n": "Short de corrida Lupo com bolso duplo",
+     "marca": "Lupo",
+     "s": "Treino",
+     "f": "Leggings e shorts",
+     "momento": "6h00",
+     "tratamento": "arco",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Short leve de corrida com dois bolsos, para levar a chave e o gel."
+     },
+     "url": "https://produto.mercadolivre.com.br/MLB-3933031387-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://produto.mercadolivre.com.br/MLB-3933031387-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "853029-MLB108117101955_032026",
+     "price": 139.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 139.9
+      }
+     ],
+     "ref_high": 140,
+     "lowest_30d": false,
+     "vendidos": 500
+    },
+    {
+     "n": "Pochete de corrida Gulavi",
+     "marca": "Gulavi",
+     "s": "Treino",
+     "f": "Acessórios de treino",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Leva celular e chave na corrida sem segurar na mão. Tem faixa refletiva, saída para fone e alça que ajusta. Em preto ou rosa."
+     },
+     "url": "https://produto.mercadolivre.com.br/MLB-4279112155-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://produto.mercadolivre.com.br/MLB-4279112155-_JM?matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "708640-MLB96191106512_102025",
+     "price": 29.69,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:35:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:35:55Z",
+       "p": 29.69
+      }
+     ],
+     "ref_high": 30,
+     "lowest_30d": false,
+     "vendidos": 5000
     }
    ]
   },
@@ -23982,6 +24399,272 @@
      ],
      "ref_high": 140,
      "lowest_30d": false
+    },
+    {
+     "n": "Caffeine Army Supercoffee Creme de Avelã 220 g",
+     "marca": "Caffeine Army",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Café solúvel com cafeína e sabor de creme de avelã. Mistura na água ou no leite, quente ou gelado."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB85547479?pdp_filters=item_id:MLB8165425252&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB85547479?pdp_filters=item_id:MLB8165425252&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "949342-MLA122952147735_122026",
+     "price": 144.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 144.9
+      }
+     ],
+     "ref_high": 145,
+     "lowest_30d": false,
+     "vendidos": 500
+    },
+    {
+     "n": "Whey Protein +Mu Paçoquita 450 g",
+     "marca": "+Mu",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "5h20",
+     "momento_2": "7h30",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Whey sabor paçoquita, para bater com leite ou misturar na aveia."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU3300655307?pdp_filters=item_id:MLB5507064010&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3300655307?pdp_filters=item_id:MLB5507064010&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "875178-MLB93451218366_102025",
+     "price": 147.3,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 147.3
+      }
+     ],
+     "ref_high": 148,
+     "lowest_30d": false,
+     "vendidos": 25
+    },
+    {
+     "n": "Caffeine Army Supercoffee Vanilla Latte 220 g",
+     "marca": "Caffeine Army",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Café solúvel com cafeína e sabor de baunilha. Com leite gelado, fica com cara de café de cafeteria."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU3175822315?pdp_filters=item_id:MLB5390245462&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3175822315?pdp_filters=item_id:MLB5390245462&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "942124-MLB92254364193_092025",
+     "price": 129.97,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 129.97
+      }
+     ],
+     "ref_high": 130,
+     "lowest_30d": false,
+     "vendidos": 5
+    },
+    {
+     "n": "Caffeine Army Supercoffee Doce de Leite 220 g",
+     "marca": "Caffeine Army",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Café solúvel com cafeína e sabor de doce de leite, para quem gosta da xícara mais doce."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB52103855?pdp_filters=item_id:MLB7535948692&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB52103855?pdp_filters=item_id:MLB7535948692&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "658798-MLA99995904615_112025",
+     "price": 130.4,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 130.4
+      }
+     ],
+     "ref_high": 131,
+     "lowest_30d": false,
+     "vendidos": 100000
+    },
+    {
+     "n": "Caffeine Army Supercoffee Original 220 g",
+     "marca": "Caffeine Army",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "O sabor tradicional do Supercoffee, café solúvel com cafeína. Ponto de partida para quem nunca provou."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB18218388?pdp_filters=item_id:MLB4052723717&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB18218388?pdp_filters=item_id:MLB4052723717&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "830462-MLA99533779378_122025",
+     "price": 144.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 144.9
+      }
+     ],
+     "ref_high": 145,
+     "lowest_30d": false,
+     "vendidos": 100000
+    },
+    {
+     "n": "Caffeine Army Supercoffee Lajotinha 220 g",
+     "marca": "Caffeine Army",
+     "s": "Antes do treino",
+     "f": "Café e energia",
+     "momento": "5h20",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Café solúvel com cafeína e sabor de lajotinha. É dos mais doces da linha."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU3820277948?pdp_filters=item_id:MLB6311064200&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3820277948?pdp_filters=item_id:MLB6311064200&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "663324-MLB107799821461_022026",
+     "price": 139.21,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 139.21
+      }
+     ],
+     "ref_high": 140,
+     "lowest_30d": false,
+     "vendidos": 5
+    },
+    {
+     "n": "Essential Nutrition Cappuccino Whey, sachê 30 g",
+     "marca": "Essential Nutrition",
+     "s": "Depois do treino",
+     "f": "Proteína",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Whey com sabor de cappuccino em dose única. Dá para provar antes de comprar o pote."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB36321999?pdp_filters=item_id:MLB5719653957&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB36321999?pdp_filters=item_id:MLB5719653957&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "840762-MLA100084438963_122025",
+     "price": 26.3,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 26.3
+      }
+     ],
+     "ref_high": 27,
+     "lowest_30d": false,
+     "vendidos": 1000
     }
    ]
   },
@@ -28230,6 +28913,727 @@
      "ref_high": 179,
      "lowest_30d": true,
      "vendidos": 500
+    },
+    {
+     "n": "Nutrata Dark Caramel Protein, caixa com 12",
+     "marca": "Nutrata",
+     "s": "Depois do treino",
+     "f": "Barrinhas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Barrinha de caramelo da Nutrata com 10 g de proteína por unidade. A caixa sai mais em conta para quem come toda semana."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB36242661?pdp_filters=item_id:MLB3856223321&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB36242661?pdp_filters=item_id:MLB3856223321&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "782144-MLA99465927952_112025",
+     "price": 69.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 69.9
+      }
+     ],
+     "ref_high": 70,
+     "lowest_30d": false,
+     "vendidos": 10000
+    },
+    {
+     "n": "Snack de parmesão +Mu e Scala, 8 unidades",
+     "marca": "+Mu",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Parmesão crocante para quem prefere lanche salgado. O pacotinho cabe na bolsa."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU3904467108?pdp_filters=item_id:MLB6611278196&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3904467108?pdp_filters=item_id:MLB6611278196&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "730968-MLB109288768805_032026",
+     "price": 89.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 89.0
+      }
+     ],
+     "ref_high": 89,
+     "lowest_30d": false,
+     "vendidos": 500
+    },
+    {
+     "n": "Naked Nuts Pasta de Amendoim com Chocolate Branco 300 g",
+     "marca": "Naked Nuts",
+     "s": "Depois do treino",
+     "f": "Pastas",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Pasta de amendoim com chocolate branco. Vai na torrada, na banana ou na colher."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB24745706?pdp_filters=item_id:MLB5453145761&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB24745706?pdp_filters=item_id:MLB5453145761&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "701470-MLA99389747552_112025",
+     "price": 37.88,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 37.88
+      }
+     ],
+     "ref_high": 38,
+     "lowest_30d": false,
+     "vendidos": 1000
+    },
+    {
+     "n": "Jungle Electrolytes Maracujá 500 ml",
+     "marca": "Jungle",
+     "s": "Durante o treino",
+     "f": "Eletrólitos",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Isotônico pronto da linha Electrolytes, a low carb da Jungle, sabor maracujá. É só gelar e levar."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB62887445?pdp_filters=item_id:MLB7990928146&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB62887445?pdp_filters=item_id:MLB7990928146&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "894465-MLA100499667169_122025",
+     "price": 8.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 8.0
+      }
+     ],
+     "ref_high": 8,
+     "lowest_30d": false,
+     "vendidos": 1000
+    },
+    {
+     "n": "Isotônico Jungle Low Carb Uva 500 ml",
+     "marca": "Jungle",
+     "s": "Durante o treino",
+     "f": "Eletrólitos",
+     "momento": "6h00",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Isotônico pronto da Jungle, sabor uva, na versão com menos carboidrato. É só gelar e levar."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB18308761?pdp_filters=item_id:MLB4796377556&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB18308761?pdp_filters=item_id:MLB4796377556&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "614710-MLA119341760201_102026",
+     "price": 8.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 8.0
+      }
+     ],
+     "ref_high": 8,
+     "lowest_30d": false,
+     "vendidos": 10000
+    },
+    {
+     "n": "Atlhetica Best Whey Bar Cookies & Cream 49 g",
+     "marca": "Atlhetica",
+     "s": "Depois do treino",
+     "f": "Barrinhas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Barrinha de proteína sabor cookies & cream, vendida por unidade. Prove uma antes de levar a caixa."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB32446478?pdp_filters=item_id:MLB5446539515&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB32446478?pdp_filters=item_id:MLB5446539515&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "994381-MLU74463964247_022024",
+     "price": 12.87,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 12.87
+      }
+     ],
+     "ref_high": 13,
+     "lowest_30d": false,
+     "vendidos": 5
+    },
+    {
+     "n": "Granola Australia Keto Morango e Vanilla 300 g",
+     "marca": "Australia",
+     "s": "Depois do treino",
+     "f": "Lanches",
+     "momento": "7h30",
+     "momento_2": "5h20",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Granola com pouco carboidrato, sabor morango e baunilha. Vai no iogurte ou na fruta."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB20570476?pdp_filters=item_id:MLB4307043927&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB20570476?pdp_filters=item_id:MLB4307043927&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "767248-MLA107308687286_032026",
+     "price": 42.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 42.0
+      }
+     ],
+     "ref_high": 42,
+     "lowest_30d": false,
+     "vendidos": 10000
+    },
+    {
+     "n": "Belive Protein Brownie Caramelo Salgado, 10 unidades",
+     "marca": "Belive",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Brownie de caramelo salgado com proteína, sem glúten e sem adição de açúcar. Vem embalado um a um."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB2090419947?pdp_filters=item_id:MLB7046051154&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB2090419947?pdp_filters=item_id:MLB7046051154&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "935735-MLB112638241642_062026",
+     "price": 78.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 78.9
+      }
+     ],
+     "ref_high": 79,
+     "lowest_30d": false
+    },
+    {
+     "n": "Bold Tube Avelã, caixa com 12",
+     "marca": "Bold",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Tubinho de chocolate com avelã e 10 g de proteína. Parece mais bombom do que barrinha."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB40339761?pdp_filters=item_id:MLB4563787845&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB40339761?pdp_filters=item_id:MLB4563787845&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "940640-MLA115356090312_082026",
+     "price": 98.8,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 98.8
+      }
+     ],
+     "ref_high": 99,
+     "lowest_30d": false,
+     "vendidos": 5000
+    },
+    {
+     "n": "DUX Whey Protein Shake Doce de Leite, 4 garrafas",
+     "marca": "DUX",
+     "s": "Depois do treino",
+     "f": "Bebidas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Shake de whey pronto, sabor doce de leite, em garrafa de 250 ml. Resolve o pós-treino de quem sai direto para o trabalho."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB32033725?pdp_filters=item_id:MLB3645788925&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB32033725?pdp_filters=item_id:MLB3645788925&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "693011-MLA99610399706_122025",
+     "price": 44.73,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 44.73
+      }
+     ],
+     "ref_high": 45,
+     "lowest_30d": false,
+     "vendidos": 5000
+    },
+    {
+     "n": "Lowy Biscoito Proteico Doce de Leite, caixa 500 g",
+     "marca": "Lowy",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Biscoito recheado de doce de leite com proteína, em pacotinho individual. Vai bem com o café da tarde."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB47759981?pdp_filters=item_id:MLB4293781443&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB47759981?pdp_filters=item_id:MLB4293781443&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "951431-MLA83284240942_042025",
+     "price": 129.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 129.0
+      }
+     ],
+     "ref_high": 129,
+     "lowest_30d": false,
+     "vendidos": 100
+    },
+    {
+     "n": "Moving Hydro Protein Tangerina, 4 garrafas de 500 ml",
+     "marca": "Moving",
+     "s": "Depois do treino",
+     "f": "Bebidas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Bebida pronta com proteína e gosto de tangerina. Leve, para quem não gosta de shake cremoso."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU5456922737?pdp_filters=item_id:MLB5379457677&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5456922737?pdp_filters=item_id:MLB5379457677&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "843986-MLB119223477703_102026",
+     "price": 34.13,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 34.13
+      }
+     ],
+     "ref_high": 35,
+     "lowest_30d": false,
+     "vendidos": 100
+    },
+    {
+     "n": "Naked Wafer Cinnamon, caixa com 12",
+     "marca": "Naked Nuts",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Wafer da Naked Nuts sabor canela, crocante e fininho. Combina com um café sem açúcar."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU5176849974?pdp_filters=item_id:MLB5221204965&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU5176849974?pdp_filters=item_id:MLB5221204965&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "619865-MLB116056893648_092026",
+     "price": 78.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 78.9
+      }
+     ],
+     "ref_high": 79,
+     "lowest_30d": false,
+     "vendidos": 50
+    },
+    {
+     "n": "Nutrata ProtoBar Creme de Avelã 70 g, caixa com 9",
+     "marca": "Nutrata",
+     "s": "Depois do treino",
+     "f": "Barrinhas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Barra de proteína maior, de 70 g, sabor creme de avelã. Para o lanche entre o treino e o almoço."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU2906043309?pdp_filters=item_id:MLB5229249836&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU2906043309?pdp_filters=item_id:MLB5229249836&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "956382-MLB81513677953_122024",
+     "price": 161.09,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 161.09
+      }
+     ],
+     "ref_high": 162,
+     "lowest_30d": false,
+     "vendidos": 50
+    },
+    {
+     "n": "Nutrata Bacio di Latte Pistache, caixa com 12",
+     "marca": "Nutrata",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Barrinha de proteína da Nutrata em parceria com a Bacio di Latte, sabor pistache."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU3407742145?pdp_filters=item_id:MLB5681496568&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU3407742145?pdp_filters=item_id:MLB5681496568&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "768382-MLB96058119216_102025",
+     "price": 99.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 99.9
+      }
+     ],
+     "ref_high": 100,
+     "lowest_30d": false,
+     "vendidos": 50
+    },
+    {
+     "n": "Winstage Barra Banana com Chocolate, caixa com 12",
+     "marca": "Winstage",
+     "s": "Depois do treino",
+     "f": "Barrinhas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Barra de proteína sabor banana com chocolate, 54 g cada. Boa para deixar na gaveta do trabalho."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB35964924?pdp_filters=item_id:MLB5336232428&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB35964924?pdp_filters=item_id:MLB5336232428&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "612459-MLA99350182178_112025",
+     "price": 144.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 144.9
+      }
+     ],
+     "ref_high": 145,
+     "lowest_30d": false,
+     "vendidos": 1000
+    },
+    {
+     "n": "Zaytas Protein Chocolate 35 g, 3 pacotes",
+     "marca": "Zaytas",
+     "s": "Qualquer hora",
+     "f": "Lanches",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Snack assado de chocolate com proteína, em pacote individual. É para beliscar, como um salgadinho."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB65709728?pdp_filters=item_id:MLB4819067451&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB65709728?pdp_filters=item_id:MLB4819067451&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "892739-MLA107350972785_022026",
+     "price": 39.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 39.9
+      }
+     ],
+     "ref_high": 40,
+     "lowest_30d": false,
+     "vendidos": 25
+    },
+    {
+     "n": "Nutrata Prestígio, caixa com 12",
+     "marca": "Nutrata",
+     "s": "Qualquer hora",
+     "f": "Barrinhas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Barrinha de proteína da Nutrata com o sabor do Prestígio: coco e chocolate."
+     },
+     "url": "https://www.mercadolivre.com.br/up/MLBU6083830342?pdp_filters=item_id:MLB8128971252&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/up/MLBU6083830342?pdp_filters=item_id:MLB8128971252&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "854765-MLB120597054604_112026",
+     "price": 134.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 134.9
+      }
+     ],
+     "ref_high": 135,
+     "lowest_30d": false,
+     "vendidos": 100
+    },
+    {
+     "n": "Nutrata Charge, caixa com 12",
+     "marca": "Nutrata",
+     "s": "Depois do treino",
+     "f": "Barrinhas",
+     "momento": "7h30",
+     "momento_2": "dia-todo",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Barrinha de proteína da Nutrata com o sabor do Charge: caramelo e amendoim."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB66118880?pdp_filters=item_id:MLB4998348467&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB66118880?pdp_filters=item_id:MLB4998348467&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "681541-MLA117818262035_092026",
+     "price": 89.92,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:35:55Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:35:55Z",
+       "p": 89.92
+      }
+     ],
+     "ref_high": 90,
+     "lowest_30d": false,
+     "vendidos": 5000
     }
    ]
   },
@@ -31477,6 +32881,265 @@
      "ref_high": 43,
      "lowest_30d": false,
      "vendidos": 10000
+    },
+    {
+     "n": "Caneleiras de peso Fokus Fit 5 kg, o par",
+     "marca": "Fokus",
+     "s": "Treino",
+     "f": "Treino em casa",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Peso no tornozelo para exercícios de perna e glúteo em casa."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB65089579?pdp_filters=item_id:MLB6215680922&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB65089579?pdp_filters=item_id:MLB6215680922&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "604197-MLA107121139804_022026",
+     "price": 68.32,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 68.32
+      }
+     ],
+     "ref_high": 69,
+     "lowest_30d": false,
+     "vendidos": 1000
+    },
+    {
+     "n": "Kit de halteres ajustáveis com barra Consport 10 kg",
+     "marca": "Consport",
+     "s": "Treino",
+     "f": "Treino em casa",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Dois halteres com anilhas que também viram barra. A carga sobe ou desce conforme o exercício."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB73572636?pdp_filters=item_id:MLB7619973730&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB73572636?pdp_filters=item_id:MLB7619973730&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "635782-MLA114544389748_082026",
+     "price": 219.96,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 219.96
+      }
+     ],
+     "ref_high": 220,
+     "lowest_30d": false,
+     "vendidos": 100
+    },
+    {
+     "n": "Anel de pilates Nala",
+     "marca": "Nala",
+     "s": "Treino",
+     "f": "Treino em casa",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Anel para dar resistência aos exercícios de pilates no solo."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB46520979?pdp_filters=item_id:MLB4182998125&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB46520979?pdp_filters=item_id:MLB4182998125&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "892763-MLA94382824069_102025",
+     "price": 37.6,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 37.6
+      }
+     ],
+     "ref_high": 38,
+     "lowest_30d": false,
+     "vendidos": 10000
+    },
+    {
+     "n": "Faixa elástica longa Acte Sports, leve",
+     "marca": "Acte Sports",
+     "s": "Treino",
+     "f": "Treino em casa",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Faixa de 1,5 m com resistência leve, para pilates e alongamento."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB36745575?pdp_filters=item_id:MLB5159055714&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB36745575?pdp_filters=item_id:MLB5159055714&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "950794-MLA97018364415_112025",
+     "price": 25.9,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 25.9
+      }
+     ],
+     "ref_high": 26,
+     "lowest_30d": false,
+     "vendidos": 100
+    },
+    {
+     "n": "Bloco de yoga lilás Acte Sports",
+     "marca": "Acte Sports",
+     "s": "Treino",
+     "f": "Treino em casa",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Apoio para as posturas em que a mão ainda não chega no chão. Vendido por unidade."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB26119876?pdp_filters=item_id:MLB7251693772&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB26119876?pdp_filters=item_id:MLB7251693772&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "743590-MLA109752635633_032026",
+     "price": 34.67,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 34.67
+      }
+     ],
+     "ref_high": 35,
+     "lowest_30d": false,
+     "vendidos": 50
+    },
+    {
+     "n": "Cinto de yoga Tapu2You",
+     "marca": "Tapu2You",
+     "s": "Treino",
+     "f": "Treino em casa",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Cinto com fivela de metal, para alongar com apoio."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB74072032?pdp_filters=item_id:MLB4795821767&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB74072032?pdp_filters=item_id:MLB4795821767&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": true,
+     "img_ml": "925549-MLA113473479909_062026",
+     "price": 19.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 19.0
+      }
+     ],
+     "ref_high": 19,
+     "lowest_30d": false,
+     "vendidos": 100
+    },
+    {
+     "n": "Saco de areia para treino 10 kg",
+     "marca": "Infinity",
+     "s": "Treino",
+     "f": "Treino em casa",
+     "momento": "6h00",
+     "tratamento": "recorte",
+     "curadoria": {
+      "por_que": "",
+      "testado": "",
+      "notas": {},
+      "checou": [],
+      "resumo": "Peso com alças para agachamento, avanço e caminhada com carga."
+     },
+     "url": "https://www.mercadolivre.com.br/p/MLB42247436?pdp_filters=item_id:MLB4150317801&matt_word=prendinicaio&matt_tool=34589480",
+     "link": "https://www.mercadolivre.com.br/p/MLB42247436?pdp_filters=item_id:MLB4150317801&matt_word=prendinicaio&matt_tool=34589480",
+     "store": "Mercado Livre",
+     "official": false,
+     "img_ml": "823381-MLA100032662563_122025",
+     "price": 265.0,
+     "original_price": null,
+     "pix_price": null,
+     "price_note": "",
+     "event": null,
+     "available": true,
+     "checked_at": "2027-01-01T21:30:51Z",
+     "price_source": "navegador",
+     "seen": [
+      {
+       "t": "2027-01-01T21:30:51Z",
+       "p": 265.0
+      }
+     ],
+     "ref_high": 265,
+     "lowest_30d": false,
+     "vendidos": 50
     }
    ]
   }
